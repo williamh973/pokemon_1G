@@ -5,14 +5,14 @@ export const MEDITATE_MOVE = {
   class: ["STATUS"],
   pp: 40,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Yoga augmente d'un niveau l'Attaque du lanceur.",
-  selfTarget: true,
 
   effect: {
     type: "STAT_STAGE",
     stat: "attack",
     amount: 1,
     percentage: 100,
+    selfTarget: true,
   },
 };

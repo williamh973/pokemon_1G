@@ -12,5 +12,6 @@ export const SHADOWBALL_MOVE = {
     type: "STAT_STAGE",
     volatile: "specialDef",
     percentage: 20,
+    selfTarget: false,
   },
 };

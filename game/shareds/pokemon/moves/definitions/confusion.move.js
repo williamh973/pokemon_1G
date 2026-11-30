@@ -12,5 +12,6 @@ export const CONFUSION_MOVE = {
     type: "VOLATILE",
     volatile: "CONFUSION",
     percentage: 10,
+    selfTarget: false,
   },
 };

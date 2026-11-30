@@ -10,5 +10,6 @@ export const FISSURE_MOVE = {
 
   effect: {
     type: "OHKO",
+    selfTarget: false,
   },
 };

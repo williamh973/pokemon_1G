@@ -14,5 +14,6 @@ export const DRAGONASCENT_MOVE = {
     stats: ["defense", "specialDef"],
     amount: 1,
     percentage: 100,
+    selfTarget: true,
   },
 };

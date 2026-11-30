@@ -12,5 +12,6 @@ export const TOXIC_MOVE = {
     type: "STATUS",
     status: "POISON",
     percentage: 100,
+    selfTarget: false,
   },
 };

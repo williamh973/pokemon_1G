@@ -13,5 +13,6 @@ export const STRINGSHOT_MOVE = {
     stat: "speed",
     amount: -1,
     percentage: 100,
+    selfTarget: false,
   },
 };

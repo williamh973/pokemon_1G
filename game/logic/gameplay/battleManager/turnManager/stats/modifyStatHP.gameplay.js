@@ -1,5 +1,7 @@
-export const modifyStatHP = (damage, move, pokemon) => {
+export const modifyStatHP = (damage, action) => {
   let healAmount = null;
+  const move = action.move;
+  const pokemon = move.effect.selfTarget ? action.pokemon : action.target;
 
   damage > 0
     ? (healAmount = Math.floor((damage * move.effect.amount) / 100))

@@ -15,7 +15,7 @@ export const applyMoveEffect = (damages, action) => {
 
     case "DRAIN":
       if (random(action.move.effect?.percentage))
-        return modifyStatHP(damages, action.move, action.pokemon);
+        return modifyStatHP(damages, action);
       break;
 
     case "VOLATILE":

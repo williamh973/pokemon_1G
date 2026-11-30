@@ -5,14 +5,14 @@ export const IRONDEFENSE_MOVE = {
   class: ["STATUT"],
   pp: 15,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "L'épiderme du lanceur devient dur comme du fer, ce qui augmente beaucoup sa Défense.",
-  selfTarget: true,
 
   effect: {
     type: "STAT_STAGE",
     stat: "defense",
     amount: 2,
     percentage: 100,
+    selfTarget: true,
   },
 };

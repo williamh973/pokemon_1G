@@ -12,5 +12,6 @@ export const SLEEPPOWDER_MOVE = {
     type: "STATUS",
     status: "SLEEP",
     percentage: 100,
+    selfTarget: false,
   },
 };

@@ -12,5 +12,6 @@ export const LICK_MOVE = {
     type: "STATUS",
     status: "PARALYSIS",
     percentage: 30,
+    selfTarget: false,
   },
 };

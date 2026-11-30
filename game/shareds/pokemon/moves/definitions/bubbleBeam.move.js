@@ -13,5 +13,6 @@ export const BUBBLEBEAM_MOVE = {
     stat: "speed",
     amount: -1,
     percentage: 10,
+    selfTarget: false,
   },
 };

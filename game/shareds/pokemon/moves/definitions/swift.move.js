@@ -5,6 +5,6 @@ export const SWIFT_MOVE = {
   class: ["SPECIAL"],
   pp: 20,
   power: 60,
-  precision: 100,
+  precision: null,
   desc: "Le lanceur envoie des rayons d'étoiles. Touche toujours l'ennemi.",
 };

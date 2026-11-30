@@ -10,5 +10,6 @@ export const GUILLOTINE_MOVE = {
 
   effect: {
     type: "OHKO",
+    selfTarget: false,
   },
 };

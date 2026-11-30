@@ -18,7 +18,7 @@ export const modifyVolatile = (action, volatile) => {
 
       target.volatils.disabledMove = target.lastMove;
       target.volatils.disabledMove.enabled = false;
-      target.volatils.disabledTurns = 2;
+      target.volatils.disabledTurns = 4;
 
       return {
         isAffected: true,

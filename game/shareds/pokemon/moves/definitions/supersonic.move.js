@@ -12,5 +12,6 @@ export const SUPERSONIC_MOVE = {
     type: "VOLATILE",
     volatile: "CONFUSION",
     percentage: 100,
+    selfTarget: false,
   },
 };

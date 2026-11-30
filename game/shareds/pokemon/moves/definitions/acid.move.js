@@ -13,5 +13,6 @@ export const ACID_MOVE = {
     stat: "specialDef",
     amount: -1,
     percentage: 10,
+    selfTarget: false,
   },
 };

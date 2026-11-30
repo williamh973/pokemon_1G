@@ -12,5 +12,6 @@ export const WATERFALL_MOVE = {
     type: "VOLATILE",
     volatile: "FRIGHTEN",
     percentage: 20,
+    selfTarget: false,
   },
 };

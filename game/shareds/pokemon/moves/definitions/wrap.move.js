@@ -10,5 +10,8 @@ export const WRAP_MOVE = {
 
   effect: {
     type: "MULTI_HIT",
+    minCount: 2,
+    maxCount: 5,
+    selfTarget: false,
   },
 };

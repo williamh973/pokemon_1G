@@ -12,5 +12,6 @@ export const SMOG_MOVE = {
     type: "STATUS",
     status: "POISON",
     percentage: 40,
+    selfTarget: false,
   },
 };

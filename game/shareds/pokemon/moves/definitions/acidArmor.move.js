@@ -5,14 +5,14 @@ export const ACIDARMOR_MOVE = {
   class: ["STATUS"],
   pp: 20,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Le lanceur modifie sa structure moléculaire pour se liquéfier et beaucoup augmenter sa Défense.",
-  selfTarget: true,
 
   effect: {
     type: "STAT_STAGE",
     stat: "defense",
     amount: 2,
     percentage: 100,
+    selfTarget: true,
   },
 };

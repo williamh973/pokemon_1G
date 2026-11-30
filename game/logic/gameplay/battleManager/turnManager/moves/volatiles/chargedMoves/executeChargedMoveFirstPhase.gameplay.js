@@ -20,7 +20,7 @@ export const executeChargedMoveFirstPhase = (
 
   handleChargedMoveDialogs(turnManager, chargedMove, pokemon);
 
-  sequence.startMoveSequence(action);
+  sequence.startPokemonActionEffectSequence(action, "MOVE", action.move.id);
 
   turnManager.waitForAction(() => {
     // console.log("Le joueur a validé, onActionFinished s'éxécute");

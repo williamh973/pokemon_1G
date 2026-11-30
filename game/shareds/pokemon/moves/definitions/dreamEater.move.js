@@ -13,5 +13,11 @@ export const DREAMEATER_MOVE = {
     stat: "hp",
     amount: 50,
     percentage: 100,
+    selfTarget: true,
+
+    condition: {
+      status: "SLEEP",
+      selfTarget: false,
+    },
   },
 };

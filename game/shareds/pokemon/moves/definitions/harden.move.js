@@ -5,14 +5,14 @@ export const HARDEN_MOVE = {
   class: ["STATUT"],
   pp: 30,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Augmente la Défense du lanceur d'un niveau.",
-  selfTarget: true,
 
   effect: {
     type: "STAT_STAGE",
     stat: "defense",
     amount: 1,
     percentage: 100,
+    selfTarget: true,
   },
 };

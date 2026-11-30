@@ -12,5 +12,6 @@ export const PSYBEAM_MOVE = {
     type: "VOLATILE",
     volatile: "CONFUSION",
     percentage: 10,
+    selfTarget: false,
   },
 };

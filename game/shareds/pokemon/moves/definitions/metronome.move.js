@@ -5,10 +5,11 @@ export const METRONOME_MOVE = {
   class: ["STATUT"],
   pp: 10,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Le lanceur agite un doigt et stimule son cerveau pour utiliser presque n'importe quelle capacité au hasard.",
 
   effect: {
     type: "RANDOM_MOVE",
+    selfTarget: true,
   },
 };

@@ -5,6 +5,6 @@ export const REST_MOVE = {
   class: ["STATUS"],
   pp: 5,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Le lanceur regagne tous ses PV et soigne ses altérations de statut, puis il dort pendant deux tours.",
 };

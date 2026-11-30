@@ -12,5 +12,6 @@ export const UPPERCUT_MOVE = {
     type: "VOLATILE",
     volatile: "CONFUSION",
     percentage: 20,
+    selfTarget: false,
   },
 };

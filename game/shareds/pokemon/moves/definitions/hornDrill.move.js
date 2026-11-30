@@ -10,5 +10,6 @@ export const HORNDRILL_MOVE = {
 
   effect: {
     type: "OHKO",
+    selfTarget: false,
   },
 };

@@ -12,12 +12,6 @@ export const TWINEEDLE_MOVE = {
     type: "MULTI_HIT",
     minCount: 2,
     maxCount: 2,
+    selfTarget: false,
   },
-
-  // Mais peut aussi empoisonner la cible
-  // effect: {
-  //   type: "STATUS",
-  //   status: "POISON",
-  //   percentage: 20,
-  // },
 };

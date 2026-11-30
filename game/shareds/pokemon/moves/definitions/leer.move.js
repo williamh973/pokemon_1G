@@ -13,5 +13,6 @@ export const LEER_MOVE = {
     stat: "defense",
     amount: -1,
     percentage: 100,
+    selfTarget: false,
   },
 };

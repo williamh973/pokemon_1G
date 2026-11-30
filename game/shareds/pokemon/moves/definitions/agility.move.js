@@ -5,14 +5,14 @@ export const AGILITY_MOVE = {
   class: ["STATUS"],
   pp: 30,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Le lanceur se relaxe et allège son corps pour beaucoup augmenter sa Vitesse.",
-  selfTarget: true,
 
   effect: {
     type: "STAT_STAGE",
     stat: "speed",
     amount: 2,
     percentage: 100,
+    selfTarget: true,
   },
 };

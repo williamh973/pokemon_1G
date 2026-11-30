@@ -9,6 +9,9 @@ export const BIND_MOVE = {
   desc: "Ligote la cible pour lui infliger les même dégats que le premier coup à la fin de chaque tour pendant 2 à 5 tours.",
 
   effect: {
-    type: "TRAPPED",
+    type: "MULTI_HIT",
+    minCount: 2,
+    maxCount: 5,
+    selfTarget: false,
   },
 };

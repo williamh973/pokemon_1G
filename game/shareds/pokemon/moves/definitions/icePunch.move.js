@@ -12,5 +12,6 @@ export const ICEPUNCH_MOVE = {
     type: "STATUS",
     status: "FREEZE",
     percentage: 10,
+    selfTarget: false,
   },
 };

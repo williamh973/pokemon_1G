@@ -5,7 +5,7 @@ export const RECOVER_MOVE = {
   class: ["STATUT"],
   pp: 5,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Le lanceur se soigne en régénérant ses cellules afin de récupérer des PV.",
 
   effect: {
@@ -13,5 +13,6 @@ export const RECOVER_MOVE = {
     stat: "hp",
     amount: 50,
     percentage: 100,
+    selfTarget: true,
   },
 };

@@ -12,5 +12,6 @@ export const DISABLE_MOVE = {
     type: "VOLATILE",
     volatile: "DISABLED_LAST_MOVE",
     percentage: 55,
+    selfTarget: false,
   },
 };

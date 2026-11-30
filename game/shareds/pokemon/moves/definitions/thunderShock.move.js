@@ -12,5 +12,6 @@ export const THUNDERSHOCK_MOVE = {
     type: "STATUS",
     status: "PARALYSIS",
     percentage: 10,
+    selfTarget: false,
   },
 };

@@ -1,14 +1,10 @@
-import { getMoveAnimationById } from "../../../../../shareds/utils/battle/moves.utils.js";
-
-export class PokemonUseMoveSequence {
-  constructor(game, viewers, turnAction) {
+export class PokemonActionEffectSequence {
+  constructor(game, viewers, turnAction, AnimationClass) {
     this.game = game;
     this.viewers = viewers;
     this.turnAction = turnAction;
     this.animation = null;
     this.isFinished = false;
-
-    const AnimationClass = getMoveAnimationById(this.turnAction.move.id);
 
     this.animation = new AnimationClass(
       this.game,

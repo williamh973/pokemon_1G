@@ -12,5 +12,6 @@ export const BODYSLAM_MOVE = {
     type: "STATUS",
     status: "PARALYSIS",
     percentage: 30,
+    selfTarget: false,
   },
 };

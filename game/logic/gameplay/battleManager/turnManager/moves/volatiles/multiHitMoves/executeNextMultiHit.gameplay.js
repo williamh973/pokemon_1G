@@ -5,7 +5,7 @@ export const executeNextMultiHit = (turnManager, sequence, action) => {
   turnManager.wait(
     40,
     () => {
-      sequence.startMoveSequence(action);
+      sequence.startPokemonActionEffectSequence(action, "MOVE", action.move.id);
     },
     turnManager.state
   );

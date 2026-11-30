@@ -10,5 +10,6 @@ export const EXPLOSION_MOVE = {
 
   consequence: {
     type: "K.O",
+    selfTarget: true,
   },
 };

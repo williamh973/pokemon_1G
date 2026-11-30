@@ -12,5 +12,6 @@ export const MAWASHIGERI_MOVE = {
     type: "VOLATILE",
     volatile: "FRIGHTEN",
     percentage: 30,
+    selfTarget: false,
   },
 };

@@ -9,5 +9,6 @@ export const SOLARBEAM_MOVE = {
 
   effect: {
     volatile: "CHARGED_MOVE",
+    selfTarget: true,
   },
 };

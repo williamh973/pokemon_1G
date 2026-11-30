@@ -13,5 +13,6 @@ export const SCREECH_MOVE = {
     stat: "defense",
     amount: -2,
     percentage: 100,
+    selfTarget: false,
   },
 };

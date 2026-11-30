@@ -12,5 +12,6 @@ export const ICEBEAM_MOVE = {
     type: "STATUS",
     status: "FREEZE",
     percentage: 10,
+    selfTarget: false,
   },
 };

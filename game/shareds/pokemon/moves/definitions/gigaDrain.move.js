@@ -13,5 +13,6 @@ export const GIGADRAIN_MOVE = {
     stat: "hp",
     amount: 50,
     percentage: 100,
+    selfTarget: true,
   },
 };

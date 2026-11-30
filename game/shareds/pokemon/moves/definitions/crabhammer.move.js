@@ -10,5 +10,6 @@ export const CRABHAMMER_MOVE = {
 
   effect: {
     type: "HIGH_CC_RATE",
+    selfTarget: false,
   },
 };

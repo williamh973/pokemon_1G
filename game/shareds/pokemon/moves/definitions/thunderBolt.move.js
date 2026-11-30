@@ -12,5 +12,6 @@ export const THUNDERBOLT_MOVE = {
     type: "STATUS",
     status: "PARALYSIS",
     percentage: 10,
+    selfTarget: false,
   },
 };

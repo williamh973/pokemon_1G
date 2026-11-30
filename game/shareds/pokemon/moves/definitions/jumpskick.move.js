@@ -10,7 +10,8 @@ export const JUMPSKICK_MOVE = {
 
   effect: {
     type: "VOLATILE",
-    volatile: "SCARE",
+    volatile: "FRIGHTEN",
     percentage: 30,
+    selfTarget: false,
   },
 };

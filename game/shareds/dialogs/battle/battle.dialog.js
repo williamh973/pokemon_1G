@@ -1,4 +1,7 @@
 export const BATTLE_DIALOGS = {
+  dreamEaterNoEffect: (pokemon, trainerId) =>
+    `Mais ${pokemon} ${trainerId ? "\n" : "ennemi\n"}n'est pas endormis.`,
+
   enabledMove: (move, pokemon, trainerId) =>
     `${move} de ${pokemon}\n${trainerId ? "" : "ennemi "}n'est plus entravé.`,
 
@@ -79,9 +82,9 @@ export const BATTLE_DIALOGS = {
     `${pokemon} ${trainerId ? "" : "ennemi "}\nest ${status} !`,
 
   statStageChanged: (stat, pokemon, trainerId, direction, intensity = "") =>
-    `${stat} de ${pokemon} ${
-      trainerId ? "" : "ennemi "
-    }\n${direction} ${intensity} !`,
+    `${stat}\nde ${pokemon} ${
+      trainerId ? "" : "\nennemi "
+    } ${direction} ${intensity} !`,
 
   statStageChangedNoMore: (stat, pokemon, trainerId, direction) =>
     `Mais ${stat} de ${pokemon}\n${

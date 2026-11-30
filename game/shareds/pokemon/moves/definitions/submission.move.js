@@ -11,5 +11,6 @@ export const SUBMISSION_MOVE = {
   consequence: {
     type: "BACKWARD",
     rate: 20,
+    selfTarget: true,
   },
 };

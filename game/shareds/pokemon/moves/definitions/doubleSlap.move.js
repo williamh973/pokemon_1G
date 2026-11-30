@@ -12,5 +12,6 @@ export const DOUBLESLAP_MOVE = {
     type: "MULTI_HIT",
     minCount: 2,
     maxCount: 5,
+    selfTarget: false,
   },
 };

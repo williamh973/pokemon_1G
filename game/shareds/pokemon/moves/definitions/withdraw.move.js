@@ -7,12 +7,12 @@ export const WITHDRAW_MOVE = {
   power: 0,
   precision: 100,
   desc: "Le lanceur se recroqueville dans sa carapace, ce qui augmente sa Défense.",
-  selfTarget: true,
 
   effect: {
     type: "STAT_STAGE",
     stat: "defense",
     amount: 1,
     percentage: 100,
+    selfTarget: true,
   },
 };

@@ -10,5 +10,6 @@ export const ROAR_MOVE = {
 
   effect: {
     type: "FLEE",
+    selfTarget: false,
   },
 };

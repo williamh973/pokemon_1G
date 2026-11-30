@@ -5,6 +5,6 @@ export const LIGHTSCREEN_MOVE = {
   class: ["STATUS"],
   pp: 30,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Crée un fabuleux mur de lumière qui réduit les dégâts causés par les capacités spéciales pendant cinq tours.",
 };

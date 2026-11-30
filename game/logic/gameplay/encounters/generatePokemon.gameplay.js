@@ -83,7 +83,7 @@ const getMoves = (learnsets, level) => {
       effect: set.move.effect ?? null,
       consequence: set.move.consequence ?? null,
       priority: set.move.priority ?? null,
-      selfTarget: set.move.selfTarget ?? null,
+      // selfTarget: set.move.selfTarget ?? null, n'a plus besoin d'être présent car selfTarget est dans l'effect
       enabled: true,
     }));
 };

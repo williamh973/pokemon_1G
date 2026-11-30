@@ -9,8 +9,7 @@ export const FIRESPIN_MOVE = {
   desc: "Un tourbillon de flammes emprisonne la cible pendant quatre à cinq tours.",
 
   effect: {
-    type: "STATUS",
-    status: "BURN",
-    percentage: 10,
+    type: "TRAPPED",
+    selfTarget: false,
   },
 };

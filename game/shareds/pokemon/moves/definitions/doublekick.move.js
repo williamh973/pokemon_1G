@@ -12,5 +12,6 @@ export const DOUBLEKICK_MOVE = {
     type: "MULTI_HIT",
     minCount: 2,
     maxCount: 2,
+    selfTarget: false,
   },
 };

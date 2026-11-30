@@ -10,5 +10,6 @@ export const SELFDESTRUC_MOVE = {
 
   consequence: {
     type: "K.O",
+    selfTarget: true,
   },
 };

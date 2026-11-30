@@ -1,12 +1,13 @@
 import { DIALOGS_DATABASE } from "../../../../shareds/dialogs/dialogs.database.js";
+import { getBattleEffectAnimationByType } from "../../../../shareds/utils/battle/animation/effect/effectAnimation.utils.js";
 import { BattleCatchSequence } from "../sequences/BattleCatchSequence/BattleCatchSequence.model.js";
 import { BattleIntroSequence } from "../sequences/BattleIntroSequence/BattleIntroSequence.model.js";
 import { BattlePlayerThrowSequence } from "../sequences/BattlePlayerThrowSequence/BattlePlayerThrowSequence.model.js";
 import { BattleSwitchSequence } from "../sequences/BattleSwitchSequence/BattleSwitchSequence.model.js";
+import { PokemonActionEffectSequence } from "../sequences/PokemonActionEffectSequence/PokemonActionEffectSequence.model.js";
 import { PokemonAppearsSequence } from "../sequences/PokemonAppearsSequence/PokemonAppearsSequence.model.js";
 import { PokemonDisappearsSequence } from "../sequences/PokemonDisappearsSequence/PokemonDisappearsSequence.model.js";
 import { PokemonFaintSequence } from "../sequences/PokemonFaintSequence/PokemonFaintSequence.model.js";
-import { PokemonUseMoveSequence } from "../sequences/PokemonUseMoveSequence/PokemonUseMoveSequence.model.js";
 
 export class BattleSequenceManager {
   constructor(context) {
@@ -17,6 +18,7 @@ export class BattleSequenceManager {
     // this.currentPlayerPokemon = context.currentPlayerPokemon;
     this.battleMenu = context.battleMenu;
 
+    this.pokemonActionEffectSequence = null;
     this.pokemonAppearsSequence = null;
     this.pokemonDisappearsSequence = null;
     this.pokemonFaintSequence = null;
@@ -90,11 +92,17 @@ export class BattleSequenceManager {
     this.battleSwitchSequence.start();
   }
 
-  startMoveSequence(turnAction) {
-    this.pokemonUseMoveSequence = new PokemonUseMoveSequence(
+  startPokemonActionEffectSequence(turnAction, animationType, animationId) {
+    const AnimationClass = getBattleEffectAnimationByType(
+      animationType,
+      animationId
+    );
+
+    this.pokemonActionEffectSequence = new PokemonActionEffectSequence(
       this.game,
       this.viewers,
-      turnAction
+      turnAction,
+      AnimationClass
     );
   }
 
@@ -128,8 +136,8 @@ export class BattleSequenceManager {
     if (!this.battleSwitchSequence?.isFinished)
       this.battleSwitchSequence?.update(context);
 
-    if (!this.pokemonUseMoveSequence?.isFinished)
-      this.pokemonUseMoveSequence?.update(context);
+    if (!this.pokemonActionEffectSequence?.isFinished)
+      this.pokemonActionEffectSequence?.update(context);
 
     if (!this.pokemonFaintSequence?.isFinished)
       this.pokemonFaintSequence?.update();

@@ -13,7 +13,8 @@ export const processActionStatus = (turnManager, sequence, action) => {
       `status=${action.pokemon.status} | ` +
       `sleepTurns=${action.pokemon.sleepTurns} | ` +
       `canUseMove=${processStatusResult.canUseMove} | ` +
-      `hasParalized=${processStatusResult.hasParalized} `
+      `hasParalized=${processStatusResult.hasParalized} ` +
+      `hasWokenUp=${processStatusResult.hasWokenUp} `
   );
 
   if (processStatusResult.hasWokenUp) {
@@ -43,6 +44,12 @@ export const processActionStatus = (turnManager, sequence, action) => {
   }
 
   if (!processStatusResult.statusProcessed) return false;
+
+  sequence.startPokemonActionEffectSequence(
+    action,
+    "STATUS",
+    processStatusResult.pokemon.status
+  );
 
   handlerStatusProcessDialogs(turnManager.battleManager, processStatusResult);
 

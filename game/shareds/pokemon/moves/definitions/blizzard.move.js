@@ -12,5 +12,6 @@ export const BLIZZARD_MOVE = {
     type: "STATUS",
     stat: "FREEZE",
     percentage: 10,
+    selfTarget: false,
   },
 };

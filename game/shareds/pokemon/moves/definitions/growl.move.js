@@ -13,5 +13,6 @@ export const GROWL_MOVE = {
     stat: "attack",
     amount: -1,
     percentage: 100,
+    selfTarget: false,
   },
 };

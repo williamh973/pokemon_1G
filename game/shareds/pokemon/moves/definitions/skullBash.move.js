@@ -11,5 +11,6 @@ export const SKULLBASH_MOVE = {
   effect: {
     type: "VOLATILE",
     volatile: "CHARGED_MOVE",
+    selfTarget: true,
   },
 };

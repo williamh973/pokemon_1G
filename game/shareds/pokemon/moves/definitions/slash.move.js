@@ -10,5 +10,6 @@ export const SLASH_MOVE = {
 
   effect: {
     type: "HIGH_CC_RATE",
+    selfTarget: true,
   },
 };

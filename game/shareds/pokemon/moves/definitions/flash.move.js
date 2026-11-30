@@ -5,7 +5,7 @@ export const FLASH_MOVE = {
   class: ["STATUT"],
   pp: 20,
   power: 0,
-  precision: 100,
+  precision: null,
   desc: "Une explosion lumineuse qui baisse la Précision de l'ennemi. Permet aussi d'éclairer les grottes trop sombres.",
 
   effect: {
@@ -13,5 +13,6 @@ export const FLASH_MOVE = {
     stat: "accuracy",
     amount: -1,
     percentage: 100,
+    selfTarget: false,
   },
 };

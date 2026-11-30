@@ -7,9 +7,11 @@ export const FOCUS_ENERGY_MOVE = {
   power: 0,
   precision: 100,
   desc: "augmente les chances de coups critiques.",
+
   effect: {
     type: "VOLATILE",
     volatile: "FOCUS_ENERGY",
     percentage: 100,
+    selfTarget: true,
   },
 };

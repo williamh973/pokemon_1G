@@ -12,5 +12,6 @@ export const HEADBUTT_MOVE = {
     type: "VOLATILE",
     volatile: "FRIGHTEN",
     percentage: 30,
+    selfTarget: false,
   },
 };

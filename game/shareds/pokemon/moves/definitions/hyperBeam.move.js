@@ -11,5 +11,6 @@ export const HYPERBEAM_MOVE = {
 
   consequence: {
     type: "RECHARGE",
+    selfTarget: true,
   },
 };

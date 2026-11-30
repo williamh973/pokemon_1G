@@ -6,6 +6,5 @@ export const ROCKTHROW_MOVE = {
   pp: 15,
   power: 50,
   precision: 90,
-  priority: 0,
   desc: "Le lanceur projette un rocher",
 };

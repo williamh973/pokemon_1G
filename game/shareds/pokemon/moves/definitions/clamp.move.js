@@ -12,5 +12,6 @@ export const CLAMP_MOVE = {
     type: "MULTI_HIT",
     minCount: 4,
     maxCount: 5,
+    selfTarget: false,
   },
 };

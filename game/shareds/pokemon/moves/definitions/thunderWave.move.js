@@ -12,5 +12,6 @@ export const THUNDERWAVE_MOVE = {
     type: "STATUS",
     status: "PARALYSIS",
     percentage: 100,
+    selfTarget: false,
   },
 };

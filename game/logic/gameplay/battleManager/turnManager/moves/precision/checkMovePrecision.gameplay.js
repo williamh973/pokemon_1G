@@ -13,7 +13,7 @@ const canHitTargetDuringChargedMove = (action) => {
 };
 
 export const checkMovePrecision = (action) => {
-  if (action.move?.selfTarget) return true;
+  if (action.move?.precision === null) return true;
 
   if (!canHitTargetDuringChargedMove(action)) return false;
 

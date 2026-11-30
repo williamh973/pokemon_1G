@@ -12,5 +12,6 @@ export const BONECLUB_MOVE = {
     type: "VOLATILE",
     volatile: "FRIGHTEN",
     percentage: 10,
+    selfTarget: false,
   },
 };

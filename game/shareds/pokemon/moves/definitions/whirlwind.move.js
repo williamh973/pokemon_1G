@@ -10,5 +10,6 @@ export const WHIRLWIND_MOVE = {
 
   effect: {
     type: "END_BATTLE",
+    selfTarget: false,
   },
 };

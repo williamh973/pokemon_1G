@@ -12,5 +12,6 @@ export const FIREPUNCH_MOVE = {
     type: "STATUS",
     status: "BURN",
     percentage: 10,
+    selfTarget: false,
   },
 };

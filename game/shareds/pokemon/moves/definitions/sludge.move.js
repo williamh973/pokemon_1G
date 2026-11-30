@@ -12,5 +12,6 @@ export const SLUDGE_MOVE = {
     type: "STATUS",
     status: "poison",
     percentage: 30,
+    selfTarget: false,
   },
 };

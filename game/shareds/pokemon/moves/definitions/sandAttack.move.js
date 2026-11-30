@@ -13,5 +13,6 @@ export const SANDATTACK_MOVE = {
     stat: "accuracy",
     amount: -1,
     percentage: 100,
+    selfTarget: false,
   },
 };

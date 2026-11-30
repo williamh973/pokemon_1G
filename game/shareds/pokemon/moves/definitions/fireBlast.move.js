@@ -12,5 +12,6 @@ export const FIREBLAST_MOVE = {
     type: "STATUS",
     status: "BURN",
     percentage: 10,
+    selfTarget: false,
   },
 };

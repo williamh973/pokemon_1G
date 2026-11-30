@@ -21,6 +21,7 @@ import { executeNextMultiHit } from "../../../../logic/gameplay/battleManager/tu
 import { waitForAction } from "../../../../logic/gameplay/battleManager/turnManager/turn/waitForAction.gameplay.js";
 import { handleMoveDamageDialogs } from "../../../../logic/gameplay/battleManager/turnManager/handlerDialogs/handleMoveDamageDialogs.gameplay.js";
 import { handlerDisableTurns } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/disabledMoves/handlerDisableTurns.gameplay.js";
+import { checkMoveFailure } from "../../../../logic/gameplay/battleManager/turnManager/moves/failureCheck/checkMoveFailure.gameplay.js";
 
 export class TurnManager {
   constructor(battleManager) {
@@ -65,7 +66,7 @@ export class TurnManager {
 
   isActionAnimationFinished(sequence, action) {
     return (
-      sequence.pokemonUseMoveSequence?.isFinished &&
+      sequence.pokemonActionEffectSequence?.isFinished &&
       this.battleManager.isHpAnimationFinished(action.target)
     );
   }
@@ -179,12 +180,20 @@ export class TurnManager {
     handlerDisableTurns(this);
   }
 
+  checkMoveFailure(sequence) {
+    return checkMoveFailure(this, sequence);
+  }
+
   attemptMove(sequence, action) {
+    const move = action.move;
+
+    if (move.effect?.condition && this.checkMoveFailure(sequence)) return;
+
     if (!this.isPPDeducted) this.deductMovePP(action);
 
-    const isMoveSuccessful = this.checkMovePrecision(action);
+    const isPrecisionSuccessful = this.checkMovePrecision(action);
 
-    if (!isMoveSuccessful) {
+    if (!isPrecisionSuccessful) {
       console.log(`${action.pokemon.name} rate son attaque !`);
 
       this.battleManager.openDialogBox(
@@ -205,7 +214,7 @@ export class TurnManager {
       return;
     }
 
-    sequence.startMoveSequence(action);
+    sequence.startPokemonActionEffectSequence(action, "MOVE", action.move.id);
   }
 
   isCurrentActionChargedContinuation() {
@@ -223,7 +232,7 @@ export class TurnManager {
   }
 
   onActionFinished(sequence) {
-    sequence.pokemonUseMoveSequence = null;
+    sequence.pokemonActionEffectSequence = null;
     console.log({
       "turn state : ": this.state + " | ",
       "isChargedMoveContinuation : ": this.isChargedMoveContinuation + " | ",
@@ -318,7 +327,10 @@ export class TurnManager {
   }
 
   checkMoveSequenceFinished(sequence, action) {
-    if (!sequence.pokemonUseMoveSequence?.isFinished || this.isDamageApplied)
+    if (
+      !sequence.pokemonActionEffectSequence?.isFinished ||
+      this.isDamageApplied
+    )
       return false;
 
     if (action.move.power <= 0) {

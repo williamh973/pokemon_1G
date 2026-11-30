@@ -12,5 +12,6 @@ export const POISONSTING_MOVE = {
     type: "STATUS",
     status: "POISON",
     percentage: 30,
+    selfTarget: false,
   },
 };

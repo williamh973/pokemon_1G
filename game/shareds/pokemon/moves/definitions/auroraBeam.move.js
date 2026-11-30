@@ -13,5 +13,6 @@ export const AURORABEAM_MOVE = {
     stat: "attack",
     amount: -1,
     percentage: 10,
+    selfTarget: false,
   },
 };

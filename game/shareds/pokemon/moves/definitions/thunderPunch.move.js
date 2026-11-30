@@ -12,5 +12,6 @@ export const THUNDERPUNCH_MOVE = {
     type: "STATUS",
     status: "PARALYSIS",
     percentage: 10,
+    selfTarget: false,
   },
 };
