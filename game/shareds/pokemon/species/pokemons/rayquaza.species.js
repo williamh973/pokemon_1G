@@ -28,10 +28,10 @@ export const RAYQUAZA_SPECIES = {
   evolutions: [],
   learnset: {
     levelUp: [
-      { level: 1, move: MOVES_DATABASE.doubleEdge },
-      { level: 1, move: MOVES_DATABASE.bite },
-      { level: 1, move: MOVES_DATABASE.hypnosis },
-      { level: 1, move: MOVES_DATABASE.dreamEater },
+      { level: 1, move: MOVES_DATABASE.doubleTeam },
+      { level: 1, move: MOVES_DATABASE.growl },
+      { level: 1, move: MOVES_DATABASE.agility },
+      { level: 1, move: MOVES_DATABASE.growth },
 
       // { level: 1, move: MOVES_DATABASE.twister },
       // { level: 5, move: MOVES_DATABASE.scaryFace },

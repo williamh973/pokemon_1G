@@ -5,6 +5,5 @@ export const createStatStages = () => ({
   specialDef: 0,
   speed: 0,
   accuracy: 0,
-  evasion: 0,
   dodge: 0,
 });

@@ -4,14 +4,14 @@ import { modifyStatHP } from "../stats/modifyStatHP.gameplay.js";
 import { modifyVolatile } from "./volatiles/modifyVolatile.gameplay.js";
 import { createMultiHitTurns } from "./volatiles/multiHitMoves/createMultiHitTurns.gameplay.js";
 
-export const applyMoveEffect = (damages, action) => {
+export const applyMoveEffect = (damages, action, sequence) => {
   switch (action.move.effect?.type) {
     case "STAT_STAGE":
       const effect = action.move.effect;
 
       if (!random(effect.percentage)) return null;
 
-      return handlerStatStagesEffect(effect, action);
+      return handlerStatStagesEffect(effect, action, sequence);
 
     case "DRAIN":
       if (random(action.move.effect?.percentage))

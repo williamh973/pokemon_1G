@@ -7,7 +7,7 @@ import { applyMoveEffect } from "./applyMoveEffect.gameplay.js";
 
 export const processMovesEffect = (turnManager, damages, action, sequence) => {
   if (turnManager.isMoveEffectProcessed) return false;
-  const moveEffectResult = applyMoveEffect(damages, action);
+  const moveEffectResult = applyMoveEffect(damages, action, sequence);
 
   if (action.move.effect?.type === "STAT_STAGE" && moveEffectResult === null) {
     turnManager.isMoveEffectProcessed = true;
@@ -16,7 +16,7 @@ export const processMovesEffect = (turnManager, damages, action, sequence) => {
 
   if (moveEffectResult) {
     turnManager.isMoveEffectProcessed = true;
-    console.log(moveEffectResult);
+
     switch (action.move.effect?.type) {
       case "STAT_STAGE": {
         const results = Array.isArray(moveEffectResult)
