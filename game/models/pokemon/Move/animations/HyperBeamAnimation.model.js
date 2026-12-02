@@ -21,6 +21,9 @@ export class HyperBeamAnimation {
     this.target = turnAction.target;
     this.move = turnAction.move;
 
+    this.battleBackgroundEffectManager =
+      this.game.battleManager.battleRenderer.battleBackgroundEffectManager;
+
     // --------------------------------------------------
     // VIEWERS
     // --------------------------------------------------
@@ -146,6 +149,8 @@ export class HyperBeamAnimation {
     // --------------------------------------------------
 
     this.isFinished = false;
+
+    this.battleBackgroundEffectManager.startColorChange("black", 0.9);
   }
 
   // --------------------------------------------------
@@ -220,6 +225,7 @@ export class HyperBeamAnimation {
   // --------------------------------------------------
 
   updateImpact() {
+    this.game.canvas.startShake(700, 15);
     this.impactElapsed += 16;
 
     const progress = Math.min(this.impactElapsed / this.impactDuration, 1);
@@ -238,7 +244,6 @@ export class HyperBeamAnimation {
     // --------------------------------------------------
     // SECOUSSE DE LA CIBLE
     // --------------------------------------------------
-
     const sprite = this.targetViewer.sprite;
 
     sprite.position.x += this.impactShakeSpeed * this.impactShakeDirection;
@@ -254,6 +259,7 @@ export class HyperBeamAnimation {
     if (progress >= 1) {
       sprite.position.x = this.targetInitialPositionX;
       this.isFinished = true;
+      this.battleBackgroundEffectManager.stopColorChange();
     }
   }
 

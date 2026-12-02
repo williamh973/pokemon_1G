@@ -81,10 +81,12 @@ export const BATTLE_DIALOGS = {
   statusChanged: (pokemon, trainerId, status) =>
     `${pokemon} ${trainerId ? "" : "ennemi "}\nest ${status} !`,
 
+  statStageReseted: () => `Tout changement de stat\nest annulé.`,
+
   statStageChanged: (stat, pokemon, trainerId, direction, intensity = "") =>
     `${stat}\nde ${pokemon} ${
-      trainerId ? "" : "\nennemi "
-    } ${direction} ${intensity} !`,
+      trainerId ? "" : "ennemi "
+    }${direction} ${intensity} !`,
 
   statStageChangedNoMore: (stat, pokemon, trainerId, direction) =>
     `Mais ${stat} de ${pokemon}\n${

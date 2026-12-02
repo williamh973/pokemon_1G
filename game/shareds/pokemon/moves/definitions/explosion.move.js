@@ -9,7 +9,6 @@ export const EXPLOSION_MOVE = {
   desc: "Le lanceur explose et inflige des dégâts à tous les Pokémon autour de lui. Met K.O. le lanceur.",
 
   consequence: {
-    type: "K.O",
-    selfTarget: true,
+    type: "SELF_DESTRUCT",
   },
 };

@@ -9,7 +9,7 @@ export const SELFDESTRUC_MOVE = {
   desc: "Le lanceur explose en blessant tous les Pokémon autour de lui. Le lanceur tombe K.O.",
 
   consequence: {
-    type: "K.O",
+    type: "SELF_DESTRUCT",
     selfTarget: true,
   },
 };

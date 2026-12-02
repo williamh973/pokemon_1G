@@ -1,17 +1,34 @@
 import { TURN_STATES } from "../states/turnManager.states.js";
 
 export const handleTargetKO = (turnManager, action) => {
-  if (action.target.stats.hp <= 0) {
+  const isSelfDestruct = action.move.consequence?.type === "SELF_DESTRUCT";
+
+  const attacker = action.pokemon;
+  const target = action.target;
+
+  if (target.stats.hp <= 0) {
     turnManager.koAction = {
       ...action,
-      active: action.pokemon,
-      fainted: action.target,
+      active: attacker,
+      fainted: target,
     };
-
-    turnManager.state = TURN_STATES.DETERMINE_KO;
-
-    console.log(`${turnManager.koAction.fainted.name} est KO`);
-
-    return true;
+  } else if (isSelfDestruct && attacker.stats.hp <= 0) {
+    turnManager.koAction = {
+      ...action,
+      active: target,
+      fainted: attacker,
+    };
+  } else {
+    return false;
   }
+
+  turnManager.state = TURN_STATES.DETERMINE_KO;
+
+  console.log(
+    `${turnManager.koAction.fainted.name} ${
+      turnManager.koAction.fainted.trainerId ? "" : "ennemi "
+    }est KO`
+  );
+
+  return true;
 };

@@ -8,15 +8,11 @@ export const handleMoveDamageDialogs = (
   sequence
 ) => {
   const { moveDamagesResult, criticalHitResult, efficiency } = damageResult;
+  const { move } = action;
 
   if (moveDamagesResult.wasHitByOHKO && efficiency !== 0) {
     turnManager.waitForAction(() => {
-      processMovesEffect(
-        turnManager,
-        moveDamagesResult.damages,
-        action,
-        sequence
-      );
+      processMovesEffect(turnManager, moveDamagesResult, action, sequence);
     }, turnManager.state);
 
     turnManager.battleManager.openDialogBox(
@@ -30,20 +26,6 @@ export const handleMoveDamageDialogs = (
   }
 
   const dialogs = [];
-  const pokemon = action.pokemon;
-
-  if (pokemon.volatils.backward) {
-    dialogs.push(() => {
-      turnManager.battleManager.openDialogBox(
-        DIALOGS_DATABASE.BATTLE_DIALOGS.backward(
-          pokemon.name,
-          pokemon.trainerId
-        )
-      );
-    });
-
-    pokemon.volatils.backward = false;
-  }
 
   if (criticalHitResult.isCriticalHit && efficiency !== 0) {
     dialogs.push(() => {
@@ -78,12 +60,7 @@ export const handleMoveDamageDialogs = (
         return;
       }
 
-      processMovesEffect(
-        turnManager,
-        moveDamagesResult.damages,
-        action,
-        sequence
-      );
+      processMovesEffect(turnManager, moveDamagesResult, action, sequence);
     }, turnManager.state);
   };
 

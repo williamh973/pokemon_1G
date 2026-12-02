@@ -22,6 +22,7 @@ import { waitForAction } from "../../../../logic/gameplay/battleManager/turnMana
 import { handleMoveDamageDialogs } from "../../../../logic/gameplay/battleManager/turnManager/handlerDialogs/handleMoveDamageDialogs.gameplay.js";
 import { handlerDisableTurns } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/disabledMoves/handlerDisableTurns.gameplay.js";
 import { checkMoveFailure } from "../../../../logic/gameplay/battleManager/turnManager/moves/failureCheck/checkMoveFailure.gameplay.js";
+import { deductStatHP } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/deductStatHP.gameplay.js";
 
 export class TurnManager {
   constructor(battleManager) {
@@ -345,21 +346,12 @@ export class TurnManager {
       this.battleManager.weather
     );
 
-    processMoveConsequence(
-      this,
-      action,
-      sequence,
-      applyMoveDamageResult.moveDamagesResult
-    );
-
     if (handleMoveDamageDialogs(this, applyMoveDamageResult, action, sequence))
       return true;
 
-    console.log("log entre processMoveConsequence et processMovesEffect");
-
     return processMovesEffect(
       this,
-      applyMoveDamageResult.moveDamagesResult.damages,
+      applyMoveDamageResult.moveDamagesResult,
       action,
       sequence
     );
@@ -405,6 +397,14 @@ export class TurnManager {
         if (!this.isEndOfTurnProcessed) {
           this.isEndOfTurnProcessed = true;
           this.handlerDisableTurns();
+
+          console.log(
+            "Attacker : ",
+            this.currentAction.pokemon,
+            " | ",
+            "Target : ",
+            this.currentAction.target
+          );
           break;
         }
 

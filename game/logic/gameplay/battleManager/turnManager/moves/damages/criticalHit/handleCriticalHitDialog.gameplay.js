@@ -16,12 +16,7 @@ export const handleCriticalHitDialog = (
   );
 
   turnManager.waitForAction(() => {
-    processMovesEffect(
-      turnManager,
-      moveDamagesResult.damages,
-      action,
-      sequence
-    );
+    processMovesEffect(turnManager, moveDamagesResult, action, sequence);
   }, turnManager.state);
 
   console.log(DIALOGS_DATABASE.BATTLE_DIALOGS.criticalHit());

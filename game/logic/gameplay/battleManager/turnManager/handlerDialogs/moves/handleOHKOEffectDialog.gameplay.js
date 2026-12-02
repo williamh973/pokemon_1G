@@ -11,12 +11,7 @@ export const handleOHKOEffectDialog = (
   if (!moveDamagesResult.wasHitByOHKO || efficiency === 0) return;
 
   turnManager.waitForAction(() => {
-    processMovesEffect(
-      turnManager,
-      moveDamagesResult.damages,
-      action,
-      sequence
-    );
+    processMovesEffect(turnManager, moveDamagesResult, action, sequence);
   }, turnManager.state);
 
   turnManager.battleManager.openDialogBox(
