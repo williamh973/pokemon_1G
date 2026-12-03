@@ -9,7 +9,7 @@ export const SUBMISSION_MOVE = {
   desc: "Le lanceur agrippe l'ennemi et l'écrase au sol. Blesse aussi légèrement le lanceur.",
 
   consequence: {
-    type: "BACKWARD",
+    type: "RECOIL",
     rate: 20,
     selfTarget: true,
   },

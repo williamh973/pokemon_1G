@@ -23,6 +23,8 @@ import { handleMoveDamageDialogs } from "../../../../logic/gameplay/battleManage
 import { handlerDisableTurns } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/disabledMoves/handlerDisableTurns.gameplay.js";
 import { checkMoveFailure } from "../../../../logic/gameplay/battleManager/turnManager/moves/failureCheck/checkMoveFailure.gameplay.js";
 import { deductStatHP } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/deductStatHP.gameplay.js";
+import { executeMoveDialog } from "../../../../logic/gameplay/battleManager/turnManager/handlerDialogs/moves/execute/executeMoveDialog.gameplay.js";
+import { checkCrashAfterMiss } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkCrashAfterMiss.gameplay.js";
 
 export class TurnManager {
   constructor(battleManager) {
@@ -101,6 +103,8 @@ export class TurnManager {
   }
 
   executeAction(sequence, action) {
+    this.resetActionState();
+
     this.currentAction = action;
 
     const chargedMove = action.pokemon?.chargedMove;
@@ -125,8 +129,6 @@ export class TurnManager {
       action.isMultiHitInitialized
     );
 
-    this.resetActionState();
-
     if (processActionStatus(this, sequence, action)) return;
 
     if (processActionVolatile(this, sequence, action)) return;
@@ -139,13 +141,7 @@ export class TurnManager {
   executeMove(sequence, action) {
     action.pokemon.lastMove = action.move;
 
-    this.battleManager.openDialogBox(
-      DIALOGS_DATABASE.BATTLE_DIALOGS.pokemonUseMove(
-        action.pokemon.name,
-        action.trainerId,
-        action.move.name
-      )
-    );
+    executeMoveDialog(this, action);
 
     this.wait(
       40,
@@ -185,7 +181,12 @@ export class TurnManager {
     return checkMoveFailure(this, sequence);
   }
 
+  checkCrashAfterMiss(action, sequence) {
+    return checkCrashAfterMiss(this, action, sequence);
+  }
+
   attemptMove(sequence, action) {
+    const pokemon = action.pokemon;
     const move = action.move;
 
     if (move.effect?.condition && this.checkMoveFailure(sequence)) return;
@@ -195,14 +196,21 @@ export class TurnManager {
     const isPrecisionSuccessful = this.checkMovePrecision(action);
 
     if (!isPrecisionSuccessful) {
-      console.log(`${action.pokemon.name} rate son attaque !`);
+      console.log(
+        DIALOGS_DATABASE.BATTLE_DIALOGS.pokemonMissMove(
+          pokemon.name,
+          pokemon.trainerId
+        )
+      );
 
       this.battleManager.openDialogBox(
         DIALOGS_DATABASE.BATTLE_DIALOGS.pokemonMissMove(
-          action.pokemon.name,
-          action.pokemon.trainerId
+          pokemon.name,
+          pokemon.trainerId
         )
       );
+
+      if (this.checkCrashAfterMiss(action, sequence)) return;
 
       this.wait(
         60,
@@ -234,6 +242,7 @@ export class TurnManager {
 
   onActionFinished(sequence) {
     sequence.pokemonActionEffectSequence = null;
+
     console.log({
       "turn state : ": this.state + " | ",
       "isChargedMoveContinuation : ": this.isChargedMoveContinuation + " | ",
@@ -358,9 +367,7 @@ export class TurnManager {
   }
 
   handleTargetKO(action) {
-    handleTargetKO(this, action);
-
-    return false;
+    return handleTargetKO(this, action);
   }
 
   checkActionAnimationFinished(sequence, action) {

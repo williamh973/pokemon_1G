@@ -58,7 +58,7 @@ export const generatePokemon = (
       isFrighten: false,
       hasBoostedByFocusEnergy: false,
       recharge: false,
-      backward: false,
+      recoil: false,
 
       infatuatedBy: null,
     },
@@ -82,8 +82,8 @@ const getMoves = (learnsets, level) => {
       desc: set.move.desc,
       effect: set.move.effect ?? null,
       consequence: set.move.consequence ?? null,
+      consequenceFailure: set.move.consequenceFailure ?? null,
       priority: set.move.priority ?? null,
-      // selfTarget: set.move.selfTarget ?? null, n'a plus besoin d'être présent car selfTarget est dans l'effect
       enabled: true,
     }));
 };

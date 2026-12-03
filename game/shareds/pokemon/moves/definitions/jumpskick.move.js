@@ -14,4 +14,8 @@ export const JUMPSKICK_MOVE = {
     percentage: 30,
     selfTarget: false,
   },
+
+  consequenceFailure: {
+    rate: 50,
+  },
 };

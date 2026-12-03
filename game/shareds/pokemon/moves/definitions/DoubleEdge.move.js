@@ -9,7 +9,7 @@ export const DOUBLEEDGE_MOVE = {
   desc: "Une charge dangereuse et imprudente. Blesse aussi gravement le lanceur.",
 
   consequence: {
-    type: "BACKWARD",
+    type: "RECOIL",
     rate: 25,
     selfTarget: true,
   },

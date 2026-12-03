@@ -25,7 +25,7 @@ export const processMovesEffect = (
     return false;
   }
 
-  console.log("moveEffect Result : ", moveEffectResult);
+  console.log("move effect result: ", moveEffectResult);
 
   if (moveEffectResult) {
     turnManager.isMoveEffectProcessed = true;
@@ -105,10 +105,8 @@ export const processMovesEffect = (
         break;
     }
 
-    console.log("move effect result: ", moveEffectResult);
-
     turnManager.waitForAction(() => {
-      console.log("Le jeu passe dans le waitForAction de processMovesEffect");
+      console.log("waitForAction");
 
       turnManager.checkActionAnimationFinished(sequence, action);
     }, turnManager.state);

@@ -8,8 +8,11 @@ export const BATTLE_DIALOGS = {
   disabledMove: (move, pokemon, trainerId) =>
     `${move} de ${pokemon}\n${trainerId ? "" : "ennemi "}est sous entrave.`,
 
-  backward: (pokemon, trainerId) =>
+  recoil: (pokemon, trainerId) =>
     `${pokemon} ${trainerId ? "" : "ennemi\n"}se blesse en frappant.`,
+
+  crash: (pokemon, trainerId) =>
+    `${pokemon} ${trainerId ? "" : "ennemi\n"}se blesse en tombant.`,
 
   OHKO: (pokemon, trainerId) =>
     `${pokemon} ${trainerId ? "" : "ennemi\n"}est KO en un coup !`,
@@ -101,7 +104,7 @@ export const BATTLE_DIALOGS = {
 
   playerEscape: () => `Vous prenez la fuite !`,
 
-  pokemonUseMove: (pokemon, trainerId, move) =>
+  executeMoveDialog: (pokemon, trainerId, move) =>
     `${pokemon} ${trainerId ? "" : "ennemi "}utilise\n${move} !`,
 
   pokemonKO: (pokemon, trainerId) =>

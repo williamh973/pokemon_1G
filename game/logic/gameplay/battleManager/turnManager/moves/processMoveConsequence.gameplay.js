@@ -18,21 +18,26 @@ export const processMoveConsequence = (
       pokemon.volatils.recharge = true;
       break;
 
-    case "BACKWARD":
-      const backwardRate = move.consequence?.rate;
-      const backwardDamages = Math.floor((damages * backwardRate) / 100);
+    case "RECOIL":
+      const recoilRate = move.consequence?.rate;
+      const recoilDamages = Math.max(
+        1,
+        Math.floor((damages * 10) / recoilRate)
+      );
 
-      turnManager.battleManager.openDialogBox(
-        DIALOGS_DATABASE.BATTLE_DIALOGS.backward(
-          pokemon.name,
-          pokemon.trainerId
-        )
+      console.log(
+        `pokemon subissant : ${pokemon.name} ${
+          pokemon.trainerId ? "" : "ennemi"
+        } | HP : ${pokemon.stats.hp} | Recoil Damages : ${recoilDamages}`
       );
 
       turnManager.waitForAction(() => {
-        deductStatHP(pokemon, backwardDamages);
+        deductStatHP(pokemon, recoilDamages);
       }, turnManager.state);
 
+      turnManager.battleManager.openDialogBox(
+        DIALOGS_DATABASE.BATTLE_DIALOGS.recoil(pokemon.name, pokemon.trainerId)
+      );
       break;
 
     case "SELF_DESTRUCT":

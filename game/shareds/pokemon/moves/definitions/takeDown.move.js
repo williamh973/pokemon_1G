@@ -9,7 +9,7 @@ export const TAKEDOWN_MOVE = {
   desc: "Une charge violente qui blesse aussi légèrement le lanceur.",
 
   consequence: {
-    type: "BACKWARD",
+    type: "RECOIL",
     rate: 22.5,
     selfTarget: true,
   },
