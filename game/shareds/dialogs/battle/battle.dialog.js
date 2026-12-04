@@ -1,4 +1,10 @@
 export const BATTLE_DIALOGS = {
+  alreadyInfectedByLeechSeed: (pokemon, trainerId) =>
+    `${pokemon} ${trainerId ? "\n" : "ennemi\n"}est déjà infecté.`,
+
+  infectedByLeechSeed: (pokemon, trainerId) =>
+    `${pokemon} ${trainerId ? "\n" : "ennemi\n"}est infecté.`,
+
   dreamEaterNoEffect: (pokemon, trainerId) =>
     `Mais ${pokemon} ${trainerId ? "\n" : "ennemi\n"}n'est pas endormis.`,
 

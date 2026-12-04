@@ -1,8 +1,10 @@
 import { DIALOGS_DATABASE } from "../../../../../../../shareds/dialogs/dialogs.database.js";
+import { handleTargetKO } from "../../../handleKO/handleTargetKO.gameplay.js";
 import { TURN_STATES } from "../../../states/turnManager.states.js";
 import { executeChargedMoveFirstPhase } from "../chargedMoves/executeChargedMoveFirstPhase.gameplay.js";
 import { getPendingChargedMoveAction } from "../chargedMoves/getPendingChargedMoveAction.gameplay.js";
 import { prepareChargedMove } from "../chargedMoves/prepareChargedMove.gameplay.js";
+import { applyConfusionDamages } from "./applyConfusionDamages.gameplay.js";
 
 const checkChargedMoveBeforeExecuteMove = (turnManager, sequence, action) => {
   const pendingChargedMove = getPendingChargedMoveAction(turnManager);
@@ -74,6 +76,8 @@ export const processConfusionEffect = (
     )
   );
 
+  sequence.startPokemonActionEffectSequence(action, "VOLATILE", "confusion");
+
   if (processVolatileResult.resist) {
     console.log(`CONFUS MAIS RÉSIST`);
 
@@ -93,6 +97,8 @@ export const processConfusionEffect = (
       );
 
       turnManager.waitForAction(() => {
+        applyConfusionDamages(processVolatileResult.pokemon);
+
         if (processVolatileResult.pokemon.stats.hp <= 0) {
           turnManager.koAction = {
             ...action,
@@ -101,20 +107,17 @@ export const processConfusionEffect = (
           };
 
           turnManager.state = TURN_STATES.DETERMINE_KO;
-
-          console.log(
-            `${turnManager.koAction.fainted.name} est KO à cause de la confusion`
-          );
-
           return;
         }
 
-        if (!processVolatileResult.canUseMove) {
-          turnManager.onActionFinished(sequence);
-          return;
-        }
+        turnManager.waitForAction(() => {
+          if (!processVolatileResult.canUseMove) {
+            turnManager.onActionFinished(sequence);
+            return;
+          }
 
-        checkChargedMoveBeforeExecuteMove(turnManager, sequence, action);
+          checkChargedMoveBeforeExecuteMove(turnManager, sequence, action);
+        }, turnManager.state);
       }, turnManager.state);
     }, turnManager.state);
   }

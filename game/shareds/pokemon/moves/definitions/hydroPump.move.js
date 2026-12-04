@@ -1,7 +1,7 @@
 export const HYDROPUMP_MOVE = {
   id: "hydroPump",
   name: "Hydrocanon",
-  type: ["ROCK"],
+  type: ["WATER"],
   class: ["SPECIAL"],
   pp: 5,
   power: 110,

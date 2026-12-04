@@ -1,5 +1,3 @@
-import { applyConfusionDamages } from "./applyConfusionDamages.gameplay.js";
-
 export const processConfusionTurn = (pokemon, canUseMove) => {
   pokemon.volatils.confusionTurns -= 1;
 
@@ -24,7 +22,7 @@ export const processConfusionTurn = (pokemon, canUseMove) => {
       canUseMove,
     };
 
-  applyConfusionDamages(pokemon);
+  // applyConfusionDamages(pokemon);
 
   return {
     isAffected: true,

@@ -10,7 +10,6 @@ import { processStatusEffect } from "../../../../logic/gameplay/battleManager/tu
 import { checkMovePrecision } from "../../../../logic/gameplay/battleManager/turnManager/moves/precision/checkMovePrecision.gameplay.js";
 import { handleTargetKO } from "../../../../logic/gameplay/battleManager/turnManager/handleKO/handleTargetKO.gameplay.js";
 import { processActionVolatile } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/processActionVolatils.gameplay.js";
-import { processMoveConsequence } from "../../../../logic/gameplay/battleManager/turnManager/moves/processMoveConsequence.gameplay.js";
 import { processActionConsequence } from "../../../../logic/gameplay/battleManager/turnManager/moves/consequences/processActionConsequence.gameplay.js";
 import { resetChargedMoveState } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/chargedMoves/resetChargedMoveState.gameplay.js";
 import { wait } from "../../../../logic/gameplay/battleManager/turnManager/turn/wait.gameplay.js";
@@ -22,9 +21,9 @@ import { waitForAction } from "../../../../logic/gameplay/battleManager/turnMana
 import { handleMoveDamageDialogs } from "../../../../logic/gameplay/battleManager/turnManager/handlerDialogs/handleMoveDamageDialogs.gameplay.js";
 import { handlerDisableTurns } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/disabledMoves/handlerDisableTurns.gameplay.js";
 import { checkMoveFailure } from "../../../../logic/gameplay/battleManager/turnManager/moves/failureCheck/checkMoveFailure.gameplay.js";
-import { deductStatHP } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/deductStatHP.gameplay.js";
 import { executeMoveDialog } from "../../../../logic/gameplay/battleManager/turnManager/handlerDialogs/moves/execute/executeMoveDialog.gameplay.js";
 import { checkCrashAfterMiss } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkCrashAfterMiss.gameplay.js";
+import { processLeechSeedEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/leechSeek/processLeechSeekEffect.gameplay.js";
 
 export class TurnManager {
   constructor(battleManager) {
@@ -50,6 +49,7 @@ export class TurnManager {
     this.isMoveEffectProcessed = false;
     this.isStatusEffectProcessed = false;
     this.isEndOfTurnProcessed = false;
+
     this.isFinished = false;
 
     this.isExecutingChargedMove = false;
@@ -382,6 +382,10 @@ export class TurnManager {
     this.onActionFinished(sequence);
   }
 
+  processLeechSeedEffect(sequence) {
+    processLeechSeedEffect(this, sequence);
+  }
+
   update(sequence, actionInput) {
     switch (this.state) {
       case TURN_STATES.FIRST_ACTION:
@@ -404,6 +408,7 @@ export class TurnManager {
         if (!this.isEndOfTurnProcessed) {
           this.isEndOfTurnProcessed = true;
           this.handlerDisableTurns();
+          this.processLeechSeedEffect(sequence);
 
           console.log(
             "Attacker : ",

@@ -1,5 +1,6 @@
 import { handlerStatStagesEffectDialogs } from "../handlerDialogs/handlerStatStagesEffectDialogs.gameplay.js";
 import { handleDisableLastMoveEffectDialogs } from "../handlerDialogs/moves/handleDisableLastMoveEffectDialogs.gameplay.js";
+import { handleLeechEffectDialog } from "../handlerDialogs/moves/handleLeechEffectDialog.gameplay.js";
 import { handleNegateStatStageChangeDialog } from "../handlerDialogs/moves/handleNegateStatStageChangeDialog.gameplay.js";
 import { handlerConfusionEffectDialogs } from "../handlerDialogs/moves/handlerConfusionEffectDialogs.gameplay.js";
 import { handlerDrainEffectDialogs } from "../handlerDialogs/moves/handlerDrainEffectDialogs.gameplay.js";
@@ -72,6 +73,12 @@ export const processMovesEffect = (
 
       case "VOLATILE":
         switch (moveEffectResult.volatile) {
+          case "LEECH":
+            if (moveEffectResult.isAffected)
+              handleLeechEffectDialog(turnManager, target);
+
+            break;
+
           case "DISABLED_LAST_MOVE":
             handleDisableLastMoveEffectDialogs(
               turnManager,

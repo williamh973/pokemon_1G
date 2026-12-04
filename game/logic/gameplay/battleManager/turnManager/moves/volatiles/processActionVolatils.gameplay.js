@@ -1,23 +1,30 @@
 import { processConfusionEffect } from "./confusion/processConfusionEffect.gameplay.js";
 import { executeChargedMoveFirstPhase } from "./chargedMoves/executeChargedMoveFirstPhase.gameplay.js";
 import { processVolatileEffect } from "./processVolatileEffect.gameplay.js";
-import { DIALOGS_DATABASE } from "../../../../../../shareds/dialogs/dialogs.database.js";
+import { processFrightenEffect } from "./frighten/processFrightenEffect.gameplay.js";
 
 export const processActionVolatile = (turnManager, sequence, action) => {
-  const processVolatileResult = processVolatileEffect(action);
+  const processVolatileResult = processVolatileEffect(turnManager, action);
 
   if (!processVolatileResult.isAffected) return false;
 
+  const pokemon = action.pokemon;
+
   console.log(
-    `[VOLATILE] ${action.pokemon.name} | ` +
-      `confusionTurns = ${action.pokemon.volatils.confusionTurns} | ` +
-      `isFrighten = ${action.pokemon.volatils.isFrighten} | ` +
-      `chargedMove = ${action.pokemon.chargedMove.move?.id} , ` +
-      `chargedMoveAnimationPhase = ${action.pokemon.chargedMove.animationPhase} | ` +
+    `[VOLATILE] ${pokemon.name} | ` +
+      `isLeeched = ${pokemon.volatils.isLeeched} | ` +
+      `confusionTurns = ${pokemon.volatils.confusionTurns} | ` +
+      `isFrighten = ${pokemon.volatils.isFrighten} | ` +
+      `chargedMove = ${pokemon.chargedMove.move?.id} , ` +
+      `chargedMoveAnimationPhase = ${pokemon.chargedMove.animationPhase} | ` +
       `canUseMove=${processVolatileResult.canUseMove}`
   );
 
   switch (processVolatileResult.volatile) {
+    case "FRIGHTEN":
+      processFrightenEffect(turnManager, pokemon, action, sequence);
+      break;
+
     case "CONFUSION":
       processConfusionEffect(
         turnManager,
@@ -25,21 +32,6 @@ export const processActionVolatile = (turnManager, sequence, action) => {
         action,
         processVolatileResult
       );
-      break;
-
-    case "FRIGHTEN":
-      turnManager.battleManager.openDialogBox(
-        DIALOGS_DATABASE.BATTLE_DIALOGS.isFrighten(
-          action.pokemon.name,
-          action.pokemon.trainerId
-        )
-      );
-
-      turnManager.waitForAction(() => {
-        turnManager.onActionFinished(sequence);
-
-        action.pokemon.volatils.isFrighten = false;
-      }, turnManager.state);
       break;
 
     case "CHARGED_MOVE":

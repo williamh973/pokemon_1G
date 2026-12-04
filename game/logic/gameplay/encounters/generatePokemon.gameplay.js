@@ -59,6 +59,7 @@ export const generatePokemon = (
       hasBoostedByFocusEnergy: false,
       recharge: false,
       recoil: false,
+      isLeeched: false,
 
       infatuatedBy: null,
     },

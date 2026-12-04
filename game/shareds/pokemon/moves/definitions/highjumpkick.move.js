@@ -5,7 +5,7 @@ export const HIGHJUMPKICK_MOVE = {
   class: ["PHYSICAL"],
   pp: 10,
   power: 85,
-  precision: 10,
+  precision: 90,
   desc: "Le lanceur s'élance pour effectuer un coup de genou sauté. S'il échoue, le lanceur se blesse.",
 
   effect: {

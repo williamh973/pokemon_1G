@@ -1,4 +1,6 @@
 import { DIALOGS_DATABASE } from "../../../../../../shareds/dialogs/dialogs.database.js";
+import { dreamEaterFailure } from "./moves/dreamEaterFailure.gameplay.js";
+import { leechSeekFailure } from "./moves/leechSeekFailure.gameplay.js";
 
 export const checkMoveFailure = (turnManager, sequence) => {
   const action = turnManager.currentAction;
@@ -8,20 +10,9 @@ export const checkMoveFailure = (turnManager, sequence) => {
     ? action.pokemon
     : action.target;
 
-  if (target.status !== move.effect?.condition?.status) {
-    turnManager.battleManager.openDialogBox(
-      DIALOGS_DATABASE.BATTLE_DIALOGS.dreamEaterNoEffect(
-        target.name,
-        target.trainerId
-      )
-    );
+  if (dreamEaterFailure(turnManager, sequence, move, target)) return true;
 
-    turnManager.waitForAction(() => {
-      turnManager.onActionFinished(sequence);
-    }, turnManager.state);
-
-    return true;
-  }
+  if (leechSeekFailure(turnManager, sequence, move, target)) return true;
 
   return false;
 };

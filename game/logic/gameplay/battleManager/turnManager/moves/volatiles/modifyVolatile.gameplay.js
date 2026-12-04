@@ -8,6 +8,17 @@ export const modifyVolatile = (action, volatile) => {
   const target = action.target;
 
   switch (volatile) {
+    case "LEECH":
+      if (target.volatils.isLeeched) return;
+
+      target.volatils.isLeeched = true;
+
+      return {
+        isAffected: true,
+        target,
+        volatile,
+      };
+
     case "DISABLED_LAST_MOVE":
       if (!target.lastMove || !target.lastMove.enabled)
         return {
@@ -34,7 +45,7 @@ export const modifyVolatile = (action, volatile) => {
           volatile,
         };
 
-      target.volatils.confusionTurns = randomBetween(1, 4);
+      target.volatils.confusionTurns = randomBetween(2, 5);
       break;
 
     case "FRIGHTEN":

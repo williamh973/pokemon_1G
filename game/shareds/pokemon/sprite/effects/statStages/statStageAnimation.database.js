@@ -1,4 +1,4 @@
-import { StatStageAnimation } from "../../../../../models/pokemon/sprite/effect/StatStageAnimation/StatStageAnimation.model.js";
+import { StatStageAnimation } from "../../../../../models/pokemon/sprite/effect/StatStage/StatStageAnimation.model.js";
 
 export const STAT_STAGE_ANIMATIONS_DATABASE = {
   attack: StatStageAnimation,
