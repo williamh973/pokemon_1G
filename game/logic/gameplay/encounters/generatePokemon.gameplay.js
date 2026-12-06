@@ -1,3 +1,4 @@
+import { POKEDEX_DATABASE } from "../../../shareds/pokedex/pokedex.database.js";
 import { SPECIES_DATABASE } from "../../../shareds/pokemon/species/species.database.js";
 import { getExpForLevel } from "../../../shareds/utils/pokemon/experience/experience.utils.js";
 import { createStatStages } from "../battleManager/turnManager/statStages/createStatStages.gameplay.js";
@@ -20,6 +21,7 @@ export const generatePokemon = (
     name: species.name,
     types: species.types,
     gender: generateGender(species),
+    weight: getWeight(species),
     exp: getExpForLevel(target.level, species.growthRate),
     nextLevelExp: getExpForLevel(target.level + 1, species.growthRate),
     item: generateItem(),
@@ -89,9 +91,14 @@ const getMoves = (learnsets, level) => {
     }));
 };
 
+const getWeight = (pokemon) => {
+  return POKEDEX_DATABASE.find((species) => species.id === pokemon.id).weight;
+};
+
 const generateItem = () => {
   return "aucun";
 };
+
 const generateGender = (species) => {
   const random100 = Math.floor(Math.random() * 100);
   const femaleRate = species.femaleRate;

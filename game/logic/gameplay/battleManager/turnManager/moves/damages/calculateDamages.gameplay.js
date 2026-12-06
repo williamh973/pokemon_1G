@@ -6,19 +6,29 @@ export const calculateMoveDamages = (action, CC, weather) => {
   let damages = null;
   let wasHitByOHKO = false;
 
+  const move = action.move;
+  const moveEffect = move?.effect;
   const target = action.target;
 
-  const OHKO = action.move.effect?.type === "OHKO";
+  const OHKO = move.effect?.type === "OHKO";
 
   const TYPE1 = calculateType(action, target.types[0]);
   const TYPE2 = calculateType(action, target.types[1]);
 
-  const getBasicDamages = calculateBasicDamage(action, CC, weather);
-  const getSpecialDamages = calculateSpecialDamage(action);
+  const getBasicDamages = calculateBasicDamage(action, CC, weather, moveEffect);
 
-  getSpecialDamages
-    ? (damages = getSpecialDamages)
-    : (damages = getBasicDamages / 4);
+  const isVariableDamage = moveEffect?.type === "VARIABLE_DAMAGE";
+  const isStaticDamage = moveEffect?.type === "STATIC_DAMAGE";
+
+  const isLevelBased = isVariableDamage && moveEffect.specificity === "LEVEL";
+
+  const getSpecialDamages =
+    isLevelBased || isStaticDamage
+      ? calculateSpecialDamage(action, moveEffect)
+      : null;
+
+  if (getSpecialDamages !== null) damages = getSpecialDamages;
+  else damages = getBasicDamages;
 
   if (OHKO) {
     wasHitByOHKO = true;

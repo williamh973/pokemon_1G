@@ -10,6 +10,6 @@ export const METRONOME_MOVE = {
 
   effect: {
     type: "RANDOM_MOVE",
-    selfTarget: true,
+    selfTarget: false,
   },
 };

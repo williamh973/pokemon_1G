@@ -1,15 +1,23 @@
 import { randomBetween } from "../../../../../../../../shareds/utils/math/math.utils.js";
 import { getStatStageMultiplier } from "../../../../statStages/getStatStageMultiplier.gameplay.js";
+import { calculateSpecialDamage } from "../../variable/calculateSpecialDamage.gameplay.js";
 import { calculateMod1 } from "./calculateMod1.gameplay.js";
 import { calculateMod3 } from "./calculateMod3.gameplay.js";
 import { calculateType } from "./calculateType.gameplay.js";
 import { checkStab } from "./checkStab.gameplay.js";
 
-export const calculateBasicDamage = (action, CC, weather) => {
+const getMovePower = (action, moveEffect) => {
+  if (moveEffect?.type === "VARIABLE_DAMAGE")
+    return calculateSpecialDamage(action, moveEffect);
+
+  return action.move.power;
+};
+
+export const calculateBasicDamage = (action, CC, weather, moveEffect) => {
   const pokemon = action.pokemon;
   const pokemonLevel = action.pokemon.level;
   const move = action.move;
-  const movePower = move.power;
+  const movePower = getMovePower(action, moveEffect);
   const target = action.target;
 
   const MOD1 = calculateMod1(action, weather);

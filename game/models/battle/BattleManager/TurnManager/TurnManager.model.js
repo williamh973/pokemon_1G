@@ -24,6 +24,8 @@ import { checkMoveFailure } from "../../../../logic/gameplay/battleManager/turnM
 import { executeMoveDialog } from "../../../../logic/gameplay/battleManager/turnManager/handlerDialogs/moves/execute/executeMoveDialog.gameplay.js";
 import { checkCrashAfterMiss } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkCrashAfterMiss.gameplay.js";
 import { processLeechSeedEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/leechSeek/processLeechSeekEffect.gameplay.js";
+import { MOVES_DATABASE } from "../../../../shareds/pokemon/moves/moves.database.js";
+import { checkMoveTypeRandomEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkMoveTypeRandomEffect.gameplay.js";
 
 export class TurnManager {
   constructor(battleManager) {
@@ -48,6 +50,7 @@ export class TurnManager {
     this.isPPDeducted = false;
     this.isMoveEffectProcessed = false;
     this.isStatusEffectProcessed = false;
+    this.isRandomMoveEffectProcessed = false;
     this.isEndOfTurnProcessed = false;
 
     this.isFinished = false;
@@ -138,6 +141,10 @@ export class TurnManager {
     this.executeMove(sequence, action);
   }
 
+  checkMoveTypeRandomEffect(sequence, action) {
+    checkMoveTypeRandomEffect(this, sequence, action);
+  }
+
   executeMove(sequence, action) {
     action.pokemon.lastMove = action.move;
 
@@ -188,6 +195,10 @@ export class TurnManager {
   attemptMove(sequence, action) {
     const pokemon = action.pokemon;
     const move = action.move;
+
+    this.checkMoveTypeRandomEffect(sequence, action);
+
+    this.isRandomMoveEffectProcessed = false;
 
     if (move.effect?.condition && this.checkMoveFailure(sequence)) return;
 

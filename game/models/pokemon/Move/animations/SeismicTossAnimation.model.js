@@ -400,7 +400,6 @@ export class SeismicTossAnimation {
       this.drawImpactFlash(context);
     }
 
-    this.drawTargetClone(context);
     this.drawShockwaves(context);
     this.drawParticles(context);
     this.drawDebris(context);

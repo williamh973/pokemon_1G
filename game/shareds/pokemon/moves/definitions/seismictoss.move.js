@@ -10,6 +10,7 @@ export const SEISMICTOSS_MOVE = {
 
   effect: {
     type: "VARIABLE_DAMAGE",
+    specificity: "LEVEL",
     selfTarget: false,
   },
 };
