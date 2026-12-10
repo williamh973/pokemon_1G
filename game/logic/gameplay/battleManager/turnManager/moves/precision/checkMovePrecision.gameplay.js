@@ -30,7 +30,7 @@ export const checkMovePrecision = (action) => {
   const isSuccessful = random100 <= accuracy;
 
   console.log(
-    `${action.pokemon.name} utilise ${action.move.name}`,
+    `[PRECISION] ${action.move.name} `,
     `| random: ${random100}`,
     `| précision de base: ${action.move.precision}`,
     `| précision réelle: ${accuracy}`,

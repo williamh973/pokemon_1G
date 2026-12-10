@@ -4,7 +4,7 @@ import { deductStatHP } from "../deductStatHP.gameplay.js";
 
 export const processLeechSeedEffect = (turnManager, sequence) => {
   const pokemon = turnManager.currentAction.pokemon;
-  console.log(pokemon);
+
   if (!pokemon.volatils.isLeeched) return;
 
   const action = turnManager.currentAction;

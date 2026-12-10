@@ -26,7 +26,14 @@ export const processMovesEffect = (
     return false;
   }
 
-  console.log("move effect result: ", moveEffectResult);
+  console.log(
+    "[EFFECT] ",
+    move.name,
+    " | type ",
+    move.effect?.type,
+    " | résultat de l'application ",
+    moveEffectResult
+  );
 
   if (moveEffectResult) {
     turnManager.isMoveEffectProcessed = true;
@@ -112,8 +119,11 @@ export const processMovesEffect = (
         break;
     }
 
+    if (moveEffectResult.volatile === "RAMPAGE")
+      return turnManager.checkActionAnimationFinished(sequence, action);
+
     turnManager.waitForAction(() => {
-      console.log("waitForAction");
+      console.log("Le joueur a validé");
 
       turnManager.checkActionAnimationFinished(sequence, action);
     }, turnManager.state);

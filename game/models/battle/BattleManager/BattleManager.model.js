@@ -134,10 +134,32 @@ export class BattleManager {
     this.game.state = GAME_STATES.BATTLE_LEARN_MOVES_MENU;
   }
 
+  isPokemonRamping() {
+    const playerPokemon = this.currentPlayerPokemon;
+    const rampageTurns = playerPokemon.volatils.rampageTurns;
+    const lockedMove = playerPokemon.volatils.lockedMove;
+
+    if (rampageTurns > 0)
+      return {
+        turns: rampageTurns,
+        move: lockedMove,
+      };
+    else return false;
+  }
+
   openBattleMovesMenu() {
     this.battleMovesMenu.currentPlayerPokemon = this.currentPlayerPokemon;
-    this.battleMovesMenu.open();
-    this.game.state = GAME_STATES.BATTLE_MOVES_MENU;
+    const isPokemonRampingResult = this.isPokemonRamping();
+
+    if (isPokemonRampingResult) {
+      this.selectedMove = isPokemonRampingResult.move;
+      this.wildPokemonSelectMove();
+
+      this.phaseManager.setPhase(BATTLE_PHASES.EXECUTE_TURN);
+    } else {
+      this.battleMovesMenu.open();
+      this.game.state = GAME_STATES.BATTLE_MOVES_MENU;
+    }
   }
 
   selecteMove(moveData) {

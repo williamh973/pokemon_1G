@@ -15,7 +15,14 @@ export const calculateMoveDamages = (action, CC, weather) => {
   const TYPE1 = calculateType(action, target.types[0]);
   const TYPE2 = calculateType(action, target.types[1]);
 
-  const getBasicDamages = calculateBasicDamage(action, CC, weather, moveEffect);
+  const getBasicDamages = calculateBasicDamage(
+    action,
+    CC,
+    weather,
+    moveEffect,
+    TYPE1,
+    TYPE2
+  );
 
   const isVariableDamage = moveEffect?.type === "VARIABLE_DAMAGE";
   const isStaticDamage = moveEffect?.type === "STATIC_DAMAGE";
@@ -34,6 +41,8 @@ export const calculateMoveDamages = (action, CC, weather) => {
     wasHitByOHKO = true;
     damages = target.stats.hp;
   }
+
+  damages = 3; // ONLY DEV
 
   return {
     basicDamage: getBasicDamages,

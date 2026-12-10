@@ -30,8 +30,8 @@ export const RAYQUAZA_SPECIES = {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.growl },
       { level: 1, move: MOVES_DATABASE.acidArmor },
-      { level: 1, move: MOVES_DATABASE.metronome },
-      { level: 1, move: MOVES_DATABASE.harden },
+      { level: 1, move: MOVES_DATABASE.tackle },
+      { level: 1, move: MOVES_DATABASE.thrash },
 
       // { level: 1, move: MOVES_DATABASE.twister },
       // { level: 5, move: MOVES_DATABASE.scaryFace },

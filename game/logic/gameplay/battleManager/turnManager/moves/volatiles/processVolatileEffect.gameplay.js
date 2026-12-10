@@ -18,6 +18,10 @@ export const processVolatileEffect = (turnManager, action) => {
     return processConfusionTurn(pokemon, canUseMove);
   }
 
+  if (pokemon.volatils.rampageTurns > 0) {
+    pokemon.volatils.rampageTurns--;
+  }
+
   if (
     pokemon.chargedMove?.move?.effect?.volatile === "CHARGED_MOVE" ||
     move.effect?.volatile === "CHARGED_MOVE"

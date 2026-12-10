@@ -8,7 +8,6 @@ export const handleMoveDamageDialogs = (
   sequence
 ) => {
   const { moveDamagesResult, criticalHitResult, efficiency } = damageResult;
-  const { move } = action;
 
   if (moveDamagesResult.wasHitByOHKO && efficiency !== 0) {
     turnManager.waitForAction(() => {
@@ -16,6 +15,13 @@ export const handleMoveDamageDialogs = (
     }, turnManager.state);
 
     turnManager.battleManager.openDialogBox(
+      DIALOGS_DATABASE.BATTLE_DIALOGS.OHKO(
+        action.target.name,
+        action.target.trainerId
+      )
+    );
+
+    console.log(
       DIALOGS_DATABASE.BATTLE_DIALOGS.OHKO(
         action.target.name,
         action.target.trainerId
@@ -53,7 +59,7 @@ export const handleMoveDamageDialogs = (
 
   const showNextDialog = (index) => {
     dialogs[index]();
-
+    console.log(dialogs);
     turnManager.waitForAction(() => {
       if (index + 1 < dialogs.length) {
         showNextDialog(index + 1);

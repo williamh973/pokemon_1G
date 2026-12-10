@@ -24,8 +24,9 @@ import { checkMoveFailure } from "../../../../logic/gameplay/battleManager/turnM
 import { executeMoveDialog } from "../../../../logic/gameplay/battleManager/turnManager/handlerDialogs/moves/execute/executeMoveDialog.gameplay.js";
 import { checkCrashAfterMiss } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkCrashAfterMiss.gameplay.js";
 import { processLeechSeedEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/leechSeek/processLeechSeekEffect.gameplay.js";
-import { MOVES_DATABASE } from "../../../../shareds/pokemon/moves/moves.database.js";
 import { checkMoveTypeRandomEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkMoveTypeRandomEffect.gameplay.js";
+import { checkMoveMirrorEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkMoveMirrorEffect.gameplay.js";
+import { resetRampingVolatile } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/rampage/resetRampingVolatile.gameplay.js";
 
 export class TurnManager {
   constructor(battleManager) {
@@ -51,6 +52,7 @@ export class TurnManager {
     this.isMoveEffectProcessed = false;
     this.isStatusEffectProcessed = false;
     this.isRandomMoveEffectProcessed = false;
+    this.isMirrorMoveEffectProcessed = false;
     this.isEndOfTurnProcessed = false;
 
     this.isFinished = false;
@@ -145,6 +147,10 @@ export class TurnManager {
     checkMoveTypeRandomEffect(this, sequence, action);
   }
 
+  checkMoveMirrorEffect(sequence, action) {
+    checkMoveMirrorEffect(this, sequence, action);
+  }
+
   executeMove(sequence, action) {
     action.pokemon.lastMove = action.move;
 
@@ -200,6 +206,10 @@ export class TurnManager {
 
     this.isRandomMoveEffectProcessed = false;
 
+    this.checkMoveMirrorEffect(sequence, action);
+
+    this.isMirrorMoveEffectProcessed = false;
+
     if (move.effect?.condition && this.checkMoveFailure(sequence)) return;
 
     if (!this.isPPDeducted) this.deductMovePP(action);
@@ -254,11 +264,11 @@ export class TurnManager {
   onActionFinished(sequence) {
     sequence.pokemonActionEffectSequence = null;
 
-    console.log({
-      "turn state : ": this.state + " | ",
-      "isChargedMoveContinuation : ": this.isChargedMoveContinuation + " | ",
-      "isExecutingChargedMove : ": this.isExecutingChargedMove + " | ",
-    });
+    // console.log({
+    //   "turn state : ": this.state + " | ",
+    //   "isChargedMoveContinuation : ": this.isChargedMoveContinuation + " | ",
+    //   "isExecutingChargedMove : ": this.isExecutingChargedMove + " | ",
+    // });
 
     const isChargedContinuation = this.isCurrentActionChargedContinuation();
 
@@ -342,7 +352,6 @@ export class TurnManager {
 
         console.log("SECOND_ACTION est fini, le tour est fini");
         this.state = TURN_STATES.END;
-        console.log("turn state : ", this.state);
         break;
     }
   }
@@ -416,6 +425,7 @@ export class TurnManager {
       }
 
       case TURN_STATES.END:
+        const pokemon = this.currentAction.pokemon;
         if (!this.isEndOfTurnProcessed) {
           this.isEndOfTurnProcessed = true;
           this.handlerDisableTurns();

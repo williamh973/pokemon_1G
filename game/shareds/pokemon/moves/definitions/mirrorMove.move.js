@@ -7,4 +7,8 @@ export const MIRRORMOVE_MOVE = {
   power: 0,
   precision: null,
   desc: "Mimique utilise la dernière capacité qui a ciblé le lanceur et qui a été utilisée par un Pokémon qui est toujours sur le terrain.",
+
+  effect: {
+    type: "MIRROR",
+  },
 };

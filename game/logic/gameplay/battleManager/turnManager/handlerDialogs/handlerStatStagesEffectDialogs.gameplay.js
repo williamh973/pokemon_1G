@@ -37,4 +37,23 @@ export const handlerStatStagesEffectDialogs = (
           moveEffectResult.amount > 0 ? "monter" : "baisser"
         )
       );
+
+  moveEffectResult.isAffected
+    ? console.log(
+        DIALOGS_DATABASE.BATTLE_DIALOGS.statStageChanged(
+          getStatLabel(moveEffectResult.stat),
+          moveEffectResult.pokemon.name,
+          moveEffectResult.pokemon.trainerId,
+          moveEffectResult.amount > 0 ? "monte" : "baisse",
+          intensity
+        )
+      )
+    : console.log(
+        DIALOGS_DATABASE.BATTLE_DIALOGS.statStageChangedNoMore(
+          getStatLabel(moveEffectResult.stat),
+          moveEffectResult.pokemon.name,
+          moveEffectResult.pokemon.trainerId,
+          moveEffectResult.amount > 0 ? "monter" : "baisser"
+        )
+      );
 };

@@ -22,8 +22,6 @@ export const processConfusionTurn = (pokemon, canUseMove) => {
       canUseMove,
     };
 
-  // applyConfusionDamages(pokemon);
-
   return {
     isAffected: true,
     volatile: "CONFUSION",

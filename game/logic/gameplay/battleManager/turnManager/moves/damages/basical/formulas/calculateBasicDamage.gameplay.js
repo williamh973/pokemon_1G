@@ -13,7 +13,14 @@ const getMovePower = (action, moveEffect) => {
   return action.move.power;
 };
 
-export const calculateBasicDamage = (action, CC, weather, moveEffect) => {
+export const calculateBasicDamage = (
+  action,
+  CC,
+  weather,
+  moveEffect,
+  type1,
+  type2
+) => {
   const pokemon = action.pokemon;
   const pokemonLevel = action.pokemon.level;
   const move = action.move;
@@ -25,8 +32,6 @@ export const calculateBasicDamage = (action, CC, weather, moveEffect) => {
   const MOD3 = calculateMod3();
   const STAB = checkStab(move, pokemon);
   const RAND = randomBetween(217, 255);
-  const TYPE1 = calculateType(action, target.types[0]);
-  const TYPE2 = calculateType(action, target.types[1]);
 
   const isPhysical = move.class.includes("PHYSICAL");
 
@@ -43,7 +48,7 @@ export const calculateBasicDamage = (action, CC, weather, moveEffect) => {
     target.stats[isPhysical ? "defense" : "specialDef"] *
     getStatStageMultiplier(defenseStage);
 
-  console.log("BASICAL DAMAGES DETAILS : ", {
+  console.log("[DÉGATS] ", move.name, " | détails formule basique : ", {
     level: pokemonLevel,
     power: movePower,
     attack,
@@ -53,8 +58,8 @@ export const calculateBasicDamage = (action, CC, weather, moveEffect) => {
     MOD2,
     RAND,
     STAB,
-    TYPE1,
-    TYPE2,
+    type1,
+    type2,
     MOD3,
     weather,
   });
@@ -68,8 +73,8 @@ export const calculateBasicDamage = (action, CC, weather, moveEffect) => {
       RAND) /
       100) *
       STAB *
-      TYPE1 *
-      TYPE2 *
+      type1 *
+      type2 *
       MOD3
   );
 };

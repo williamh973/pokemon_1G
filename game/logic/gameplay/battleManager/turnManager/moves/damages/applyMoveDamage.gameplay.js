@@ -28,11 +28,26 @@ export const applyMoveDamage = (turnManager, action, weather) => {
     );
 
   console.log(
-    "moveDamagesResult : ",
-    moveDamagesResult,
-    "| CC : ",
+    `[EFFICACITÉ] ${action.move.name} | sur TYPE1 : ${moveDamagesResult.efficiencies.TYPE1} | TYPE2 : ${moveDamagesResult.efficiencies.TYPE2} | résultat : ${efficiency}`
+  );
+  console.log(
+    "[DÉGATS] ",
+    action.move.name,
+    " | dommages infligés ",
+    moveDamagesResult.damages,
+    " | résultat formule basique ",
+    moveDamagesResult.basicDamage,
+    " | dommages spéciaux ",
+    moveDamagesResult.variableDamage,
+    " | cible touché par un OHKO ? ",
+    moveDamagesResult.wasHitByOHKO
+  );
+
+  console.log(
+    "[Coup Critique] ",
+    "taux : ",
     criticalHitResult.CC,
-    "| isCriticalHit : ",
+    "| Coup Critique ? ",
     criticalHitResult.isCriticalHit
   );
 

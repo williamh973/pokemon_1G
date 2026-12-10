@@ -7,4 +7,10 @@ export const NIGHTSHADE_MOVE = {
   power: 1,
   precision: 100,
   desc: "Le lanceur invoque un mirage. Inflige des dégâts équivalents au niveau du lanceur.",
+
+  effect: {
+    type: "STATIC_DAMAGE",
+    specificity: "LEVEL",
+    selfTarget: false,
+  },
 };

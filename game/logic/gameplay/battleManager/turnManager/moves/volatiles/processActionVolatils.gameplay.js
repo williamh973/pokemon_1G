@@ -11,8 +11,10 @@ export const processActionVolatile = (turnManager, sequence, action) => {
   const pokemon = action.pokemon;
 
   console.log(
-    `[VOLATILE] ${pokemon.name} | ` +
+    `[VOLATILE] ${pokemon.name} ${pokemon.trainerId ? "" : "ennemi "}| ` +
       `isLeeched = ${pokemon.volatils.isLeeched} | ` +
+      `isRamping = ${pokemon.volatils.isRamping} | ` +
+      `rampageTurns = ${pokemon.volatils.rampageTurns} | ` +
       `confusionTurns = ${pokemon.volatils.confusionTurns} | ` +
       `isFrighten = ${pokemon.volatils.isFrighten} | ` +
       `chargedMove = ${pokemon.chargedMove.move?.id} , ` +

@@ -14,9 +14,15 @@ const simpleType = (moveType, targetType, database, value) => {
 };
 
 export const calculateType = (action, targetType) => {
+  const move = action.move;
+  const target = action.target;
   const moveType = action.move.type[0];
 
-  console.log("moveType : ", moveType, "targetType : ", targetType);
+  console.log(
+    `[TYPES] ${move.name} ${moveType} | ${target.name} ${
+      target.trainerId ? "" : "ennemi "
+    } ${targetType}`
+  );
 
   const simpleResistanceResult = simpleType(
     moveType,

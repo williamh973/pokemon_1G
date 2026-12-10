@@ -24,6 +24,7 @@ export class BattlePhaseManager {
 
   onEnterPhase(phase) {
     const sequence = this.sequenceManager;
+    const playerPokemon = this.battleManager.currentPlayerPokemon; // J'aimerais comprendre pourquoi elle n'est jamais lu
 
     switch (phase) {
       case BATTLE_PHASES.PLAYER_THROW_POKEBALL:
@@ -59,10 +60,6 @@ export class BattlePhaseManager {
         this.battleManager.battleMovesMenu.close();
         this.battleManager.openBattleMenu();
         console.log("BattleMenu ouvert");
-        break;
-
-      case BATTLE_PHASES.BATTLE_MOVES_MENU:
-        this.battleManager.openBattleMovesMenu();
         break;
 
       case BATTLE_PHASES.PLAYER_TRY_CATCH_POKEMON:
@@ -141,7 +138,6 @@ export class BattlePhaseManager {
         break;
 
       case BATTLE_PHASES.PLAYER_TRY_USE_DISABLED_MOVE:
-        const playerPokemon = this.battleManager.currentPlayerPokemon;
         const disabledMove = playerPokemon.volatils.disabledMove;
 
         this.battleManager.openDialogBox(
@@ -314,7 +310,6 @@ export class BattlePhaseManager {
 
       case BATTLE_PHASES.PLAYER_TRY_USE_DISABLED_MOVE:
         if (action === INPUT_STATE.ACTION) {
-          console.log("[DISABLED MOVE] Retour au menu");
           this.setPhase(BATTLE_PHASES.BATTLE_MENU);
         }
         break;
@@ -334,10 +329,7 @@ export class BattlePhaseManager {
 
           if (chargedMove?.move && chargedMove.animationPhase === "SECOND") {
             this.battleManager.turnManager.startTurn(sequence);
-          } else {
-            console.log("BATTLE_MENU OUVERT");
-            this.setPhase(BATTLE_PHASES.BATTLE_MENU);
-          }
+          } else this.setPhase(BATTLE_PHASES.BATTLE_MENU);
         }
 
         break;

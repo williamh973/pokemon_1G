@@ -1,4 +1,5 @@
 import { DIALOGS_DATABASE } from "../../../../../../../shareds/dialogs/dialogs.database.js";
+import { resetRampingVolatile } from "../rampage/resetRampingVolatile.gameplay.js";
 
 const deduceConfusionTurn = (pokemon) => {
   pokemon.volatils.confusionTurns -= 1;
@@ -29,6 +30,8 @@ export const processFrightenEffect = (
       deduceConfusionTurn(pokemon);
       checkConfusionNoMore(turnManager, pokemon, action, sequence);
     }
+
+    if (pokemon.volatils.isRamping) resetRampingVolatile(pokemon);
 
     turnManager.onActionFinished(sequence);
   }, turnManager.state);

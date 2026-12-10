@@ -256,7 +256,7 @@ export const MOVES_DATABASE = {
   mirrorMove: MIRRORMOVE_MOVE,
   nightShade: NIGHTSHADE_MOVE,
   originpulse: ORIGINPULSE_MOVE,
-  payday: PAYDAY_MOVE,
+  payday: PAYDAY_MOVE, // à faire
   peck: PECK_MOVE,
   petalDance: PETALDANCE_MOVE,
   pinMissile: PINMISSILE_MOVE,

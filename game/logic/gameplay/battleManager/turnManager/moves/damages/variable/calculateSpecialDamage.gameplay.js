@@ -27,7 +27,15 @@ export const calculateSpecialDamage = (action, moveEffect) => {
       break;
 
     case "STATIC_DAMAGE":
-      return moveEffect.amount;
+      if (moveEffect.amount) return moveEffect.amount;
+
+      switch (moveEffect.specificity) {
+        case "LEVEL":
+          return pokemonLevel;
+
+        default:
+          break;
+      }
     default:
       break;
   }
