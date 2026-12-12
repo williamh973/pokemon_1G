@@ -2,7 +2,7 @@ import { calculateBasicDamage } from "./basical/formulas/calculateBasicDamage.ga
 import { calculateType } from "./basical/formulas/calculateType.gameplay.js";
 import { calculateSpecialDamage } from "./variable/calculateSpecialDamage.gameplay.js";
 
-export const calculateMoveDamages = (action, CC, weather) => {
+export const calculateMoveDamages = (turnManager, action, CC, weather) => {
   let damages = null;
   let wasHitByOHKO = false;
 
@@ -16,6 +16,7 @@ export const calculateMoveDamages = (action, CC, weather) => {
   const TYPE2 = calculateType(action, target.types[1]);
 
   const getBasicDamages = calculateBasicDamage(
+    turnManager,
     action,
     CC,
     weather,

@@ -117,6 +117,22 @@ export class TurnManager {
     this.isStatusEffectProcessed = false;
   }
 
+  deductTeamProtectTurn() {
+    const screens = ["reflect", "lightScreen"];
+
+    for (const side of Object.values(this.sides)) {
+      for (const screen of screens) {
+        if (side[screen] > 0) {
+          side[screen]--;
+
+          console.log(
+            `[TEAM PROTECT] ${screen} : ${side[screen]} tours restants`
+          );
+        }
+      }
+    }
+  }
+
   executeAction(sequence, action) {
     this.resetActionState();
 
@@ -462,6 +478,7 @@ export class TurnManager {
           this.isEndOfTurnProcessed = true;
           this.handlerDisableTurns();
           this.processLeechSeedEffect(sequence);
+          this.deductTeamProtectTurn();
 
           console.log("[", this.state, " TURN", "]");
           console.log(

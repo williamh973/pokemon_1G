@@ -11,6 +11,6 @@ export const LIGHTSCREEN_MOVE = {
   effect: {
     type: "TEAM_PROTECT",
     stat: "specialDef",
-    count: 5,
+    count: 6,
   },
 };

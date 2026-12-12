@@ -5,9 +5,14 @@ const determineBNR = (status) => {
   return status === POKEMON_STATUS.BURN ? 0.5 : 1;
 };
 
-const determineRL = (moveId) => {
-  if (moveId === "protection" || moveId === "murLumière") return 0.5;
-  else return 1;
+const getTeamProtect = (turnManager, target, screenKey) => {
+  const sideKey = target.trainerId ? "player" : "enemy";
+
+  return turnManager.sides[sideKey][screenKey] > 0 ? 0.5 : 1;
+};
+
+const determineRL = (turnManager, target, screenKey) => {
+  return getTeamProtect(turnManager, target, screenKey);
 };
 
 const determineFF = (moveType, weatherState) => {
@@ -26,12 +31,13 @@ const determineFF = (moveType, weatherState) => {
   return 1;
 };
 
-export const calculateMod1 = (action, weather) => {
+export const calculateMod1 = (action, weather, turnManager, screenKey) => {
   const move = action.move;
   const pokemon = action.pokemon;
+  const target = action.target;
 
   const BRN = determineBNR(pokemon.status);
-  const RL = determineRL(move.id);
+  const RL = determineRL(turnManager, target, screenKey);
   const TVT = 1;
   const SR = 1;
   const FF = determineFF(move.type, weather);

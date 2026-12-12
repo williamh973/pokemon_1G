@@ -41,17 +41,19 @@ export const processMovesEffect = (
 
     switch (move.effect?.type) {
       case "TEAM_PROTECT":
-        const isPlayerPokemon = Boolean(moveEffectResult.pokemon?.trainerId);
+        const STAT_TO_SCREEN = {
+          defense: "reflect",
+          specialDef: "lightScreen",
+        };
 
-        if (moveEffectResult.stat === "defense" && isPlayerPokemon)
-          turnManager.sides.player.reflect = moveEffectResult.turns;
-        else if (moveEffectResult.stat === "defense" && !isPlayerPokemon)
-          turnManager.sides.enemy.reflect = moveEffectResult.turns;
+        const pokemon = action.pokemon;
+        const sideKey = pokemon?.trainerId ? "player" : "enemy";
+        const screenKey =
+          STAT_TO_SCREEN[moveEffectResult.stat ?? move?.effect?.stat];
 
-        if (moveEffectResult.stat === "specialDef" && isPlayerPokemon)
-          turnManager.sides.player.lightScreen = moveEffectResult.turns;
-        else if (moveEffectResult.stat === "specialDef" && !isPlayerPokemon)
-          turnManager.sides.enemy.lightScreen = moveEffectResult.turns;
+        if (screenKey) {
+          turnManager.sides[sideKey][screenKey] = moveEffectResult.turns;
+        }
 
         handlerTeamProtectDialogs(turnManager, moveEffectResult, move);
         break;

@@ -3,7 +3,6 @@ import { getStatStageMultiplier } from "../../../../statStages/getStatStageMulti
 import { calculateSpecialDamage } from "../../variable/calculateSpecialDamage.gameplay.js";
 import { calculateMod1 } from "./calculateMod1.gameplay.js";
 import { calculateMod3 } from "./calculateMod3.gameplay.js";
-import { calculateType } from "./calculateType.gameplay.js";
 import { checkStab } from "./checkStab.gameplay.js";
 
 const getMovePower = (action, moveEffect) => {
@@ -14,6 +13,7 @@ const getMovePower = (action, moveEffect) => {
 };
 
 export const calculateBasicDamage = (
+  turnManager,
   action,
   CC,
   weather,
@@ -27,13 +27,14 @@ export const calculateBasicDamage = (
   const movePower = getMovePower(action, moveEffect);
   const target = action.target;
 
-  const MOD1 = calculateMod1(action, weather);
+  const isPhysical = move.class.includes("PHYSICAL");
+  const screenKey = isPhysical ? "reflect" : "lightScreen";
+
+  const MOD1 = calculateMod1(action, weather, turnManager, screenKey);
   const MOD2 = 1;
   const MOD3 = calculateMod3();
   const STAB = checkStab(move, pokemon);
   const RAND = randomBetween(217, 255);
-
-  const isPhysical = move.class.includes("PHYSICAL");
 
   const attackStage =
     pokemon.statStages[isPhysical ? "attack" : "specialAtt"] ?? 0;

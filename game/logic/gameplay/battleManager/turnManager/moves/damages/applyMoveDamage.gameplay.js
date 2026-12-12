@@ -6,6 +6,7 @@ import { calculateCriticalHit } from "./criticalHit/calculateCriticalHit.gamepla
 export const applyMoveDamage = (turnManager, action, weather) => {
   const criticalHitResult = calculateCriticalHit(action);
   const moveDamagesResult = calculateMoveDamages(
+    turnManager,
     action,
     criticalHitResult.CC,
     weather

@@ -11,6 +11,6 @@ export const REFLECT_MOVE = {
   effect: {
     type: "TEAM_PROTECT",
     stat: "defense",
-    count: 5,
+    count: 6,
   },
 };
