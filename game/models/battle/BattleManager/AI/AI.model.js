@@ -8,6 +8,13 @@ export class AI {
   chooseMove(wildPokemon) {
     if (wildPokemon.chargedMove?.move) return wildPokemon.chargedMove.move;
 
+    if (
+      wildPokemon.volatils.isRamping &&
+      wildPokemon.volatils.rampageTurns > 0 &&
+      wildPokemon.volatils.lockedMove
+    )
+      return wildPokemon.volatils.lockedMove;
+
     const availableMoves = wildPokemon.moves.filter(
       (move) => move.enabled && move.currentPP > 0
     );

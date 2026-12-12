@@ -5,6 +5,7 @@ import { handleNegateStatStageChangeDialog } from "../handlerDialogs/moves/handl
 import { handlerConfusionEffectDialogs } from "../handlerDialogs/moves/handlerConfusionEffectDialogs.gameplay.js";
 import { handlerDrainEffectDialogs } from "../handlerDialogs/moves/handlerDrainEffectDialogs.gameplay.js";
 import { handlerFocusEnergyEffectDialogs } from "../handlerDialogs/moves/handlerFocusEnergyEffectDialogs.gameplay.js";
+import { handlerTeamProtectDialogs } from "../handlerDialogs/moves/handlerTeamProtectDialogs.gameplay.js";
 import { applyMoveEffect } from "./applyMoveEffect.gameplay.js";
 import { processMoveConsequence } from "./processMoveConsequence.gameplay.js";
 
@@ -39,6 +40,22 @@ export const processMovesEffect = (
     turnManager.isMoveEffectProcessed = true;
 
     switch (move.effect?.type) {
+      case "TEAM_PROTECT":
+        const isPlayerPokemon = Boolean(moveEffectResult.pokemon?.trainerId);
+
+        if (moveEffectResult.stat === "defense" && isPlayerPokemon)
+          turnManager.sides.player.reflect = moveEffectResult.turns;
+        else if (moveEffectResult.stat === "defense" && !isPlayerPokemon)
+          turnManager.sides.enemy.reflect = moveEffectResult.turns;
+
+        if (moveEffectResult.stat === "specialDef" && isPlayerPokemon)
+          turnManager.sides.player.lightScreen = moveEffectResult.turns;
+        else if (moveEffectResult.stat === "specialDef" && !isPlayerPokemon)
+          turnManager.sides.enemy.lightScreen = moveEffectResult.turns;
+
+        handlerTeamProtectDialogs(turnManager, moveEffectResult, move);
+        break;
+
       case "NEGATES_STAT_STAGE_CHANGE":
         handleNegateStatStageChangeDialog(turnManager);
         break;

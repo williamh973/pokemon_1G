@@ -26,7 +26,6 @@ import { checkCrashAfterMiss } from "../../../../logic/gameplay/battleManager/tu
 import { processLeechSeedEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/leechSeek/processLeechSeekEffect.gameplay.js";
 import { checkMoveTypeRandomEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkMoveTypeRandomEffect.gameplay.js";
 import { checkMoveMirrorEffect } from "../../../../logic/gameplay/battleManager/turnManager/moves/checkMoveMirrorEffect.gameplay.js";
-import { resetRampingVolatile } from "../../../../logic/gameplay/battleManager/turnManager/moves/volatiles/rampage/resetRampingVolatile.gameplay.js";
 
 export class TurnManager {
   constructor(battleManager) {
@@ -62,6 +61,17 @@ export class TurnManager {
 
     this.waitTimer = 0;
     this.waitCooldown = 0;
+
+    this.sides = {
+      player: {
+        reflect: 0,
+        lightScreen: 0,
+      },
+      enemy: {
+        reflect: 0,
+        lightScreen: 0,
+      },
+    };
   }
 
   wait(duration, callbackFn, nextState) {
@@ -122,17 +132,21 @@ export class TurnManager {
       chargedMove.turnAction = this.state;
     }
 
+    console.log("[", this.state, "]");
+    console.log("Move utilisé ", action.move);
     console.log(
-      this.state,
-      "| Move utilisé : ",
-      action.move,
-      "| Lanceur : ",
-      action.pokemon,
-      "| Cible : ",
-      action.target,
-      "| Multi Hit Initialisé : ",
-      action.isMultiHitInitialized
+      "Lanceur ",
+      action.pokemon.name,
+      action.pokemon.trainerId ? "" : "ennemi",
+      action.pokemon
     );
+    console.log(
+      "Cible ",
+      action.target.name,
+      action.target.trainerId ? "" : "ennemi",
+      action.target
+    );
+    console.log("Multi Hit Initialisé ? ", action.isMultiHitInitialized);
 
     if (processActionStatus(this, sequence, action)) return;
 
@@ -174,10 +188,19 @@ export class TurnManager {
   }
 
   deductMovePP(action) {
-    if (this.isPPDeducted) return;
+    const move = action.move;
+    const pokemon = action.pokemon;
+    const isRamping = pokemon.volatils.lockedMove;
+    const isMultiHitProgress = pokemon.volatils.multiHitTurns > 0;
 
-    action.move.currentPP = Math.max(0, action.move.currentPP - 1);
+    if (this.isPPDeducted || isRamping || isMultiHitProgress)
+      return console.log(
+        `[PP] ${move.name} | ${move.currentPP}/${move.maxPP} `
+      );
+
+    move.currentPP = Math.max(0, move.currentPP - 1);
     this.isPPDeducted = true;
+    console.log(`[PP] ${move.name} | ${move.currentPP}/${move.maxPP} `);
   }
 
   deductMultiHitTurns(action) {
@@ -210,9 +233,9 @@ export class TurnManager {
 
     this.isMirrorMoveEffectProcessed = false;
 
-    if (move.effect?.condition && this.checkMoveFailure(sequence)) return;
+    if (this.checkMoveFailure(sequence)) return;
 
-    if (!this.isPPDeducted) this.deductMovePP(action);
+    this.deductMovePP(action);
 
     const isPrecisionSuccessful = this.checkMovePrecision(action);
 
@@ -393,7 +416,13 @@ export class TurnManager {
   checkActionAnimationFinished(sequence, action) {
     if (!this.isActionAnimationFinished(sequence, action)) return;
 
-    console.log("move séquence est fini");
+    console.log(
+      `Séquence d'animation de ${
+        action.move.name
+      } et déduction potentielle des PV de ${action.target.name} ${
+        action.target.trainerId ? "" : "ennemi "
+      }est terminé.`
+    );
 
     if (this.handleTargetKO(action)) return;
 
@@ -425,19 +454,30 @@ export class TurnManager {
       }
 
       case TURN_STATES.END:
+        const move = this.currentAction.move;
         const pokemon = this.currentAction.pokemon;
+        const target = this.currentAction.target;
+
         if (!this.isEndOfTurnProcessed) {
           this.isEndOfTurnProcessed = true;
           this.handlerDisableTurns();
           this.processLeechSeedEffect(sequence);
 
+          console.log("[", this.state, " TURN", "]");
           console.log(
-            "Attacker : ",
-            this.currentAction.pokemon,
-            " | ",
-            "Target : ",
-            this.currentAction.target
+            "Lanceur ",
+            pokemon.name,
+            pokemon.trainerId ? "" : "ennemi",
+            pokemon
           );
+          console.log(
+            "Cible ",
+            target.name,
+            target.trainerId ? "" : "ennemi",
+            target
+          );
+
+          console.log(`[TEAM PROTECT] `, this.sides);
           break;
         }
 

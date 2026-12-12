@@ -23,4 +23,11 @@ export const handlerStatusEffectDialogs = (
       getStatusLabel(statusEffectResult.status)
     )
   );
+  console.log(
+    DIALOGS_DATABASE.BATTLE_DIALOGS.statusChanged(
+      statusEffectResult.pokemon.name,
+      statusEffectResult.pokemon.trainerId,
+      getStatusLabel(statusEffectResult.status)
+    )
+  );
 };

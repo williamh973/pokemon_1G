@@ -4,6 +4,10 @@ import {
 } from "../../../../../../shareds/utils/math/math.utils.js";
 import { resetRampingVolatile } from "./rampage/resetRampingVolatile.gameplay.js";
 
+const applyConfusion = (pokemon) => {
+  pokemon.volatils.confusionTurns = randomBetween(2, 5);
+};
+
 export const modifyVolatile = (action, volatile) => {
   const pokemon = action.pokemon;
   const target = action.target;
@@ -12,7 +16,9 @@ export const modifyVolatile = (action, volatile) => {
   switch (volatile) {
     case "RAMPAGE":
       if (pokemon.volatils.isRamping && pokemon.volatils.rampageTurns === 0) {
+        applyConfusion(pokemon);
         resetRampingVolatile(pokemon);
+
         return {
           isAffected: false,
           turns: pokemon.volatils.rampageTurns,
@@ -82,7 +88,7 @@ export const modifyVolatile = (action, volatile) => {
           volatile,
         };
 
-      target.volatils.confusionTurns = randomBetween(2, 5);
+      applyConfusion(target);
       break;
 
     case "FRIGHTEN":

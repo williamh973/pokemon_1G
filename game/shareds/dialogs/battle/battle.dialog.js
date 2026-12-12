@@ -1,4 +1,9 @@
 export const BATTLE_DIALOGS = {
+  sideProtectedBy: (isPlayerPokemon, move) =>
+    `Toute l'équipe ${
+      isPlayerPokemon ? "\n" : "adverse \n"
+    }est protégé par ${move}.`,
+
   alreadyInfectedByLeechSeed: (pokemon, trainerId) =>
     `${pokemon} ${trainerId ? "\n" : "ennemi\n"}est déjà infecté.`,
 

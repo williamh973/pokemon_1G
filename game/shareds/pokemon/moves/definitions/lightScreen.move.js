@@ -7,4 +7,10 @@ export const LIGHTSCREEN_MOVE = {
   power: 0,
   precision: null,
   desc: "Crée un fabuleux mur de lumière qui réduit les dégâts causés par les capacités spéciales pendant cinq tours.",
+
+  effect: {
+    type: "TEAM_PROTECT",
+    stat: "specialDef",
+    count: 5,
+  },
 };

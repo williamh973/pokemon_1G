@@ -4,7 +4,7 @@ import { processVolatileEffect } from "./processVolatileEffect.gameplay.js";
 import { processFrightenEffect } from "./frighten/processFrightenEffect.gameplay.js";
 
 export const processActionVolatile = (turnManager, sequence, action) => {
-  const processVolatileResult = processVolatileEffect(turnManager, action);
+  const processVolatileResult = processVolatileEffect(action);
 
   if (!processVolatileResult.isAffected) return false;
 

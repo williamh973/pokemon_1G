@@ -7,4 +7,10 @@ export const REFLECT_MOVE = {
   power: 0,
   precision: null,
   desc: "Crée un fabuleux mur de lumière qui réduit les dégâts causés par les capacités physiques pendant cinq tours.",
+
+  effect: {
+    type: "TEAM_PROTECT",
+    stat: "defense",
+    count: 5,
+  },
 };

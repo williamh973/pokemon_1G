@@ -1,7 +1,7 @@
 import { processConfusionTurn } from "./confusion/processConfusionTurn.gameplay.js";
 import { prepareChargedMove } from "./chargedMoves/prepareChargedMove.gameplay.js";
 
-export const processVolatileEffect = (turnManager, action) => {
+export const processVolatileEffect = (action) => {
   const { pokemon, move } = action;
   let canUseMove = true;
 

@@ -39,6 +39,7 @@ export const handleMoveDamageDialogs = (
         DIALOGS_DATABASE.BATTLE_DIALOGS.criticalHit()
       );
     });
+    console.log(DIALOGS_DATABASE.BATTLE_DIALOGS.criticalHit());
   }
 
   if (efficiency < 1) {
@@ -46,6 +47,7 @@ export const handleMoveDamageDialogs = (
       turnManager.battleManager.openDialogBox(
         DIALOGS_DATABASE.BATTLE_DIALOGS.notVeryEffective()
       );
+      console.log(DIALOGS_DATABASE.BATTLE_DIALOGS.notVeryEffective());
     });
   } else if (efficiency > 1) {
     dialogs.push(() => {
@@ -53,13 +55,14 @@ export const handleMoveDamageDialogs = (
         DIALOGS_DATABASE.BATTLE_DIALOGS.superEffective()
       );
     });
+    console.log(DIALOGS_DATABASE.BATTLE_DIALOGS.superEffective());
   }
 
   if (dialogs.length === 0) return false;
 
   const showNextDialog = (index) => {
     dialogs[index]();
-    console.log(dialogs);
+
     turnManager.waitForAction(() => {
       if (index + 1 < dialogs.length) {
         showNextDialog(index + 1);

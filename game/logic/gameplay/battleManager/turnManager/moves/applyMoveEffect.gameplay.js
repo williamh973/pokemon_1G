@@ -8,9 +8,26 @@ import { createMultiHitTurns } from "./volatiles/multiHitMoves/createMultiHitTur
 export const applyMoveEffect = (damages, action, sequence) => {
   const pokemon = action.pokemon;
   const target = action.target;
-  const effect = action.move.effect;
+  const move = action.move;
+  const effect = move.effect;
 
-  switch (action.move.effect?.type) {
+  switch (effect?.type) {
+    case "TEAM_PROTECT":
+      if (effect?.stat === "defense")
+        return {
+          stat: "defense",
+          turns: effect?.count,
+          pokemon,
+        };
+
+      if (effect?.stat === "specialDef")
+        return {
+          stat: "specialDef",
+          turns: effect?.count,
+          pokemon,
+        };
+      break;
+
     case "NEGATES_STAT_STAGE_CHANGE":
       pokemon.statStages = createStatStages();
       target.statStages = createStatStages();
