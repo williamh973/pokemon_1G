@@ -53,7 +53,7 @@ export class BubbleBeamAnimation {
     this.beamProgress = 0;
     this.beamSpeed = 9;
 
-    this.maxBubbles = 65;
+    this.maxBubbles = 365;
     this.bubblesCreated = 0;
 
     this.createRings();
@@ -110,12 +110,9 @@ export class BubbleBeamAnimation {
       for (let i = 0; i < 3; i++) {
         this.createBubble();
         this.bubblesCreated++;
+        this.game.canvas.startShake(5000, 3);
       }
-    }
-
-    if (this.beamProgress >= this.distance && this.bubbles.length === 0) {
-      this.setState("IMPACT");
-    }
+    } else this.setState("IMPACT");
   }
 
   updateImpact() {

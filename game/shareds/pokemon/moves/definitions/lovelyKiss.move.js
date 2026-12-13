@@ -12,6 +12,8 @@ export const LOVELYKISS_MOVE = {
     type: "STATUS",
     status: "SLEEP",
     percentage: 100,
+    minCount: 2,
+    maxCount: 5,
     selfTarget: false,
   },
 };

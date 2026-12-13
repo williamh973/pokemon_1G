@@ -1,28 +1,35 @@
-import { randomBetween } from "../../../../../shareds/utils/math/math.utils.js";
 import { POKEMON_STATUS } from "../../../pokemon/status/pokemonStatus.state.js";
 
-export const applyStatusEffect = (action) => {
+const canTargetAlteredStatus = (moveEffect, target) => {
+  return moveEffect?.type === "STATUS" && target.status === POKEMON_STATUS.NONE;
+};
+
+const isFallAsleepResultOfMoveEffect = (effectConsequence) => {
+  return (
+    effectConsequence?.type === "STATUS" &&
+    effectConsequence?.status === "SLEEP"
+  );
+};
+
+export const applyStatusEffect = (moveEffect, target, effectConsequence) => {
   if (
-    action.move.effect?.type === "STATUS" &&
-    action.target.status === POKEMON_STATUS.NONE
+    canTargetAlteredStatus(moveEffect, target) ||
+    isFallAsleepResultOfMoveEffect(effectConsequence)
   ) {
     const random100 = Math.floor(Math.random() * 100) + 1;
-    if (random100 > action.move.effect.percentage) return;
 
-    action.target.status = action.move.effect.status;
-
-    if (action.target.status === POKEMON_STATUS.SLEEP)
-      action.target.sleepTurns = randomBetween(1, 4);
+    if (random100 > (moveEffect?.percentage ?? effectConsequence?.percentage))
+      return;
 
     return {
       isAffected: true,
-      status: action.move.effect.status,
-      pokemon: action.target,
+      status: moveEffect.status ?? effectConsequence.status,
+      pokemon: target,
     };
   } else
     return {
       isAffected: false,
       reason: "ALREADY_STATUS",
-      pokemon: action.target,
+      pokemon: target,
     };
 };

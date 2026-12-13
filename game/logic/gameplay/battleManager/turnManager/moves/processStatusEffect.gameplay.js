@@ -1,4 +1,5 @@
 import { DIALOGS_DATABASE } from "../../../../../shareds/dialogs/dialogs.database.js";
+import { randomBetween } from "../../../../../shareds/utils/math/math.utils.js";
 import { POKEMON_STATUS } from "../../../pokemon/status/pokemonStatus.state.js";
 import { handlerStatusEffectDialogs } from "../handlerDialogs/status/handlerStatusEffectDialogs.gameplay.js";
 import { applyStatusEffect } from "./applyStatusEffect.gameplay.js";
@@ -6,10 +7,30 @@ import { applyStatusEffect } from "./applyStatusEffect.gameplay.js";
 export const processStatusEffect = (turnManager, sequence, action) => {
   if (turnManager.isStatusEffectProcessed) return false;
 
-  const statusEffectResult = applyStatusEffect(action);
+  const moveEffect = action.move.effect;
+  const effectConsequence = moveEffect?.consequence;
+
+  const target = moveEffect?.selfTarget ? action.pokemon : action.target;
+
+  const statusEffectResult = applyStatusEffect(
+    moveEffect,
+    target,
+    effectConsequence
+  );
 
   if (statusEffectResult?.isAffected) {
     turnManager.isStatusEffectProcessed = true;
+
+    target.status = statusEffectResult.status;
+
+    if (target.status === POKEMON_STATUS.SLEEP) {
+      target.status = statusEffectResult.status;
+
+      target.sleepTurns = randomBetween(
+        moveEffect.minCount ?? effectConsequence.minCount,
+        moveEffect.maxCount ?? effectConsequence.maxCount
+      );
+    }
 
     handlerStatusEffectDialogs(turnManager.battleManager, statusEffectResult);
 

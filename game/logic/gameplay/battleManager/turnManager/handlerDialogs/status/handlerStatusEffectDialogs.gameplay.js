@@ -5,7 +5,7 @@ const getStatusLabel = (status) => {
     BURN: "brûlé",
     PARALYSIS: "paralysé,\n il peut ne pas attaquer",
     POISON: "empoisonné",
-    SLEEP: "endormis",
+    SLEEP: "en train de s'endormir",
     FREEZE: "gelé",
   };
 
