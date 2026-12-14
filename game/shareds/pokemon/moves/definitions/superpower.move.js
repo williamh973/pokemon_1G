@@ -11,7 +11,7 @@ export const SUPERPOWER_MOVE = {
   effect: {
     type: "STAT_STAGE",
     stats: ["attack", "defense"],
-    amount: 1,
+    amount: -1,
     percentage: 100,
     selfTarget: true,
   },

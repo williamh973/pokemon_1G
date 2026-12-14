@@ -1,3 +1,4 @@
+import { DIALOGS_DATABASE } from "../../../../../shareds/dialogs/dialogs.database.js";
 import { handlerStatStagesEffectDialogs } from "../handlerDialogs/handlerStatStagesEffectDialogs.gameplay.js";
 import { handleDisableLastMoveEffectDialogs } from "../handlerDialogs/moves/handleDisableLastMoveEffectDialogs.gameplay.js";
 import { handleLeechEffectDialog } from "../handlerDialogs/moves/handleLeechEffectDialog.gameplay.js";
@@ -6,6 +7,7 @@ import { handlerConfusionEffectDialogs } from "../handlerDialogs/moves/handlerCo
 import { handlerDrainEffectDialogs } from "../handlerDialogs/moves/handlerDrainEffectDialogs.gameplay.js";
 import { handlerFocusEnergyEffectDialogs } from "../handlerDialogs/moves/handlerFocusEnergyEffectDialogs.gameplay.js";
 import { handlerTeamProtectDialogs } from "../handlerDialogs/moves/handlerTeamProtectDialogs.gameplay.js";
+import { TURN_STATES } from "../states/turnManager.states.js";
 import { applyMoveEffect } from "./applyMoveEffect.gameplay.js";
 import { processMoveConsequence } from "./processMoveConsequence.gameplay.js";
 
@@ -40,6 +42,17 @@ export const processMovesEffect = (
     turnManager.isMoveEffectProcessed = true;
 
     switch (move.effect?.type) {
+      case "FLEE":
+        if (turnManager.battleManager.battleType === "WILD") {
+          turnManager.battleManager.openDialogBox(
+            DIALOGS_DATABASE.BATTLE_DIALOGS.flee(
+              moveEffectResult.pokemon.name,
+              moveEffectResult.pokemon?.trainerId
+            )
+          );
+        }
+        break;
+
       case "TEAM_PROTECT":
         const STAT_TO_SCREEN = {
           defense: "reflect",
@@ -143,8 +156,8 @@ export const processMovesEffect = (
 
     turnManager.waitForAction(() => {
       console.log("Le joueur a validé");
-
-      turnManager.checkActionAnimationFinished(sequence, action);
+      if (move.effect?.type === "FLEE") return turnManager.checkPokemonFled();
+      else turnManager.checkActionAnimationFinished(sequence, action);
     }, turnManager.state);
 
     return true;

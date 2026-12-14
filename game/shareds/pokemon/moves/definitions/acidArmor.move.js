@@ -2,7 +2,7 @@ export const ACIDARMOR_MOVE = {
   id: "acidArmor",
   name: "Acidarmure",
   type: ["POISON"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 20,
   power: 0,
   precision: null,

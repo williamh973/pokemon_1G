@@ -287,7 +287,7 @@ export const MOVES_DATABASE = {
   shadowBall: SHADOWBALL_MOVE,
   sing: SING_MOVE,
   skullBash: SKULLBASH_MOVE,
-  slam: SLAM_MOVE,
+  slam: SLAM_MOVE, // souplesse
   slash: SLASH_MOVE,
   sleepPowder: SLEEPPOWDER_MOVE,
   sludge: SLUDGE_MOVE,

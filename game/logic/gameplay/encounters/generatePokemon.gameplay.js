@@ -87,6 +87,7 @@ const getMoves = (learnsets, level) => {
       precision: set.move.precision,
       desc: set.move.desc,
       effect: set.move.effect ?? null,
+      effects: set.move.effects ?? null,
       consequence: set.move.consequence ?? null,
       consequenceFailure: set.move.consequenceFailure ?? null,
       priority: set.move.priority ?? null,

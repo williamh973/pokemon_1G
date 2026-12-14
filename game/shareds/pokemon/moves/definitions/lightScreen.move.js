@@ -2,7 +2,7 @@ export const LIGHTSCREEN_MOVE = {
   id: "lightScreen",
   name: "Mur Lumière",
   type: ["PSYCHIC"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 30,
   power: 0,
   precision: null,

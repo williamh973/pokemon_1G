@@ -2,7 +2,7 @@ export const STUNSPORE_MOVE = {
   id: "stunSpore",
   name: "Para-Spore",
   type: ["GRASS"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 30,
   power: 0,
   precision: 75,

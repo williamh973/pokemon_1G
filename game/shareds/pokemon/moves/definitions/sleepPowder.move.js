@@ -2,7 +2,7 @@ export const SLEEPPOWDER_MOVE = {
   id: "sleepPowder",
   name: "Poudre Dodo",
   type: ["GRASS"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 15,
   power: 0,
   precision: 75,

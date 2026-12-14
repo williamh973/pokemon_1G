@@ -2,7 +2,7 @@ export const REST_MOVE = {
   id: "rest",
   name: "Repos",
   type: ["PSYCHIC"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 5,
   power: 0,
   precision: null,

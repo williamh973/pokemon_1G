@@ -8,12 +8,14 @@ export const processStatusEffect = (turnManager, sequence, action) => {
   if (turnManager.isStatusEffectProcessed) return false;
 
   const moveEffect = action.move.effect;
-  const effectConsequence = moveEffect?.consequence;
+  const moveEffects = action.move?.effects ?? null;
 
+  const effectConsequence = moveEffect?.consequence;
   const target = moveEffect?.selfTarget ? action.pokemon : action.target;
 
   const statusEffectResult = applyStatusEffect(
     moveEffect,
+    moveEffects,
     target,
     effectConsequence
   );

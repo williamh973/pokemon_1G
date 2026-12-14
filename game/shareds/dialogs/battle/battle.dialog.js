@@ -1,4 +1,6 @@
 export const BATTLE_DIALOGS = {
+  flee: (pokemon, trainerId) =>
+    `${pokemon} ${trainerId ? "" : "ennemi\n"} s'enfuit.`,
   sideProtectedBy: (isPlayerPokemon, move) =>
     `Toute l'équipe ${
       isPlayerPokemon ? "\n" : "adverse \n"

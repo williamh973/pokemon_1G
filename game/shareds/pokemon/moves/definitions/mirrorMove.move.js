@@ -2,7 +2,7 @@ export const MIRRORMOVE_MOVE = {
   id: "mirrorMove",
   name: "Mimique",
   type: ["FLYING"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 20,
   power: 0,
   precision: null,

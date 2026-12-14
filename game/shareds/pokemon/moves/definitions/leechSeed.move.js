@@ -2,7 +2,7 @@ export const LEECHSEED_MOVE = {
   id: "leechSeed",
   name: "Vampigraine",
   type: ["GRASS"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 10,
   power: 0,
   precision: 90,

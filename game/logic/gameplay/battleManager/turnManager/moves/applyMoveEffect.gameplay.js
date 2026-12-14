@@ -12,6 +12,11 @@ export const applyMoveEffect = (damages, action, sequence) => {
   const effect = move.effect;
 
   switch (effect?.type) {
+    case "FLEE":
+      return {
+        pokemon: pokemon,
+      };
+
     case "TEAM_PROTECT":
       if (effect?.stat === "defense")
         return {

@@ -317,6 +317,11 @@ export class BattlePhaseManager {
       case BATTLE_PHASES.EXECUTE_TURN:
         this.battleManager.turnManager.update(sequence, action);
 
+        if (this.battleManager.turnManager.state === TURN_STATES.FLEE) {
+          this.setPhase(BATTLE_PHASES.END_BATTLE);
+          break;
+        }
+
         if (this.battleManager.turnManager.state === TURN_STATES.DETERMINE_KO) {
           this.setPhase(BATTLE_PHASES.DETERMINE_KO);
           break;

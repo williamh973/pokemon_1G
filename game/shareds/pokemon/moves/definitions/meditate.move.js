@@ -2,7 +2,7 @@ export const MEDITATE_MOVE = {
   id: "meditate",
   name: "Yoga",
   type: ["PSYCHIC"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 40,
   power: 0,
   precision: null,

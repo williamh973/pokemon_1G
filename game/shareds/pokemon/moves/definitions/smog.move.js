@@ -2,7 +2,7 @@ export const SMOG_MOVE = {
   id: "smog",
   name: "Purédpois",
   type: ["POISON"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 20,
   power: 20,
   precision: 70,

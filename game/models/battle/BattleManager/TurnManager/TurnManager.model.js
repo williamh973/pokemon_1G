@@ -447,6 +447,10 @@ export class TurnManager {
     this.onActionFinished(sequence);
   }
 
+  checkPokemonFled() {
+    this.state = TURN_STATES.FLEE;
+  }
+
   processLeechSeedEffect(sequence) {
     processLeechSeedEffect(this, sequence);
   }
@@ -470,7 +474,6 @@ export class TurnManager {
       }
 
       case TURN_STATES.END:
-        const move = this.currentAction.move;
         const pokemon = this.currentAction.pokemon;
         const target = this.currentAction.target;
 
@@ -526,8 +529,6 @@ export class TurnManager {
 
           callback?.();
         }
-
-        break;
     }
   }
 }

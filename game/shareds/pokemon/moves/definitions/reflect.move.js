@@ -2,7 +2,7 @@ export const REFLECT_MOVE = {
   id: "reflect",
   name: "Protection",
   type: ["PSYCHIC"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 20,
   power: 0,
   precision: null,

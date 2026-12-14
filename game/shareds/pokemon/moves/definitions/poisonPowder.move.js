@@ -2,7 +2,7 @@ export const POISONPOWDER_MOVE = {
   id: "poisonPowder",
   name: "Poudre Toxik",
   type: ["POISON"],
-  class: ["STATUS"],
+  class: ["STATUT"],
   pp: 35,
   power: 0,
   precision: 75,
