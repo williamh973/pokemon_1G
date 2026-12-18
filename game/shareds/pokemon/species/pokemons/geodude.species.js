@@ -10,7 +10,6 @@ export const GEODUDE_SPECIES = {
   catchRate: 255,
   growthRate: GROWTH_RATES_DATABASE.MEDIUM_SLOW,
   baseExp: 86,
-
   baseStats: {
     hp: 40,
     attack: 80,
@@ -19,14 +18,12 @@ export const GEODUDE_SPECIES = {
     specialDef: 30,
     speed: 20,
   },
-
   animations: {
     idle: {
       front: "geodude_front_idle",
       back: "geodude_back_idle",
     },
   },
-
   evolutions: [
     {
       method: "level",
@@ -34,37 +31,31 @@ export const GEODUDE_SPECIES = {
       target: "graveler",
     },
   ],
-
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      { level: 1, move: MOVES_DATABASE.defenseCurl },
-      { level: 11, move: MOVES_DATABASE.bide },
+      { level: 1, move: MOVES_DATABASE.defensecurl },
       { level: 16, move: MOVES_DATABASE.rockThrow },
       { level: 21, move: MOVES_DATABASE.harden },
-      { level: 26, move: MOVES_DATABASE.magnitude },
       { level: 31, move: MOVES_DATABASE.selfDestruct },
-      { level: 36, move: MOVES_DATABASE.amnesia },
       { level: 41, move: MOVES_DATABASE.earthquake },
       { level: 46, move: MOVES_DATABASE.explosion },
     ],
 
     tmhm: [
-      "Ultimapoing",
-      "Mégakick",
-      "Toxik",
-      "Plaquage",
-      "Bélier",
-      "Damoclès",
-      "Séisme",
-      "Tunnel",
-      "Force",
-      "Destruction",
-      "Explosion",
-      "Repos",
-      "Clonage",
-      "Éboulement",
-      "Coup d'Boule",
+      { move: MOVES_DATABASE.megaPunch },
+      { move: MOVES_DATABASE.megaKick },
+      { move: MOVES_DATABASE.toxic },
+      { move: MOVES_DATABASE.bodySlam },
+      { move: MOVES_DATABASE.takeDown },
+      { move: MOVES_DATABASE.earthquake },
+      { move: MOVES_DATABASE.dig },
+      { move: MOVES_DATABASE.strength },
+      { move: MOVES_DATABASE.selfDestruct },
+      { move: MOVES_DATABASE.explosion },
+      { move: MOVES_DATABASE.rest },
+      { move: MOVES_DATABASE.rockSlide },
+      { move: MOVES_DATABASE.headbutt },
     ],
   },
 };

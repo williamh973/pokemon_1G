@@ -110,7 +110,7 @@ import { SOFTBOILED_MOVE } from "./definitions/softBoiled.move.js";
 import { DISABLE_MOVE } from "./definitions/disable.move.js";
 import { FLASH_MOVE } from "./definitions/flash.move.js";
 import { LOVELYKISS_MOVE } from "./definitions/lovelyKiss.move.js";
-import { SCARYFACE_MOVE } from "./definitions/scaryFace.move.js";
+import { GLARE_MOVE } from "./definitions/glare.move.js";
 import { MINIMIZE_MOVE } from "./definitions/minimize.move.js";
 import { METRONOME_MOVE } from "./definitions/metronome.move.js";
 import { SPLASH_MOVE } from "./definitions/splash.move.js";
@@ -172,36 +172,36 @@ export const MOVES_DATABASE = {
   ancientPower: ANCIENTPOWER_MOVE,
   auroraBeam: AURORABEAM_MOVE,
   barrage: BARRAGE_MOVE, //Pilonnage
-  barrier: BARRIER_MOVE,
+  barrier: BARRIER_MOVE, // Bouclier
   bite: BITE_MOVE,
-  bind: BIND_MOVE,
+  bind: BIND_MOVE, // Étreinte
   blizzard: BLIZZARD_MOVE,
-  bodySlam: BODYSLAM_MOVE,
+  bodySlam: BODYSLAM_MOVE, // Plaquage
   boneClub: BONECLUB_MOVE,
   bonemerang: BONEMERANG_MOVE,
   bubble: BUBBLE_MOVE,
   bubbleBeam: BUBBLEBEAM_MOVE,
   clamp: CLAMP_MOVE,
   confuseRay: CONFUSERAY_MOVE,
-  confusion: CONFUSION_MOVE,
+  confusion: CONFUSION_MOVE, // Choc Mental
   constrict: CONSTRICT_MOVE,
-  counter: COUNTER_MOVE,
+  counter: COUNTER_MOVE, // Riposte
   cometPunch: COMETPUNCH_MOVE,
   crabhammer: CRABHAMMER_MOVE,
   cut: CUT_MOVE,
   defensecurl: DEFENSECURL_MOVE,
   dig: DIG_MOVE,
   disable: DISABLE_MOVE,
-  doubleEdge: DOUBLEEDGE_MOVE,
+  doubleEdge: DOUBLEEDGE_MOVE, // Damoclès
   doublekick: DOUBLEKICK_MOVE,
-  doubleSlap: DOUBLESLAP_MOVE,
-  doubleTeam: DOUBLETEAM_MOVE,
+  doubleSlap: DOUBLESLAP_MOVE, // Torgnoles
+  doubleTeam: DOUBLETEAM_MOVE, // Reflet
   dragonascent: DRAGONASCENT_MOVE,
   dragonRage: DRAGONRAGE_MOVE,
   dreamEater: DREAMEATER_MOVE,
   drillPeck: DRILLPECK_MOVE,
-  earthpower: EARTHPOWER_MOVE,
-  earthquake: EARTHQUAKE_MOVE,
+  earthpower: EARTHPOWER_MOVE, // Telluriforce
+  earthquake: EARTHQUAKE_MOVE, // Séisme
   eggBomb: EGGBOMB_MOVE,
   ember: EMBER_MOVE,
   extremespeed: EXTREMESPEED_MOVE,
@@ -256,30 +256,29 @@ export const MOVES_DATABASE = {
   mirrorMove: MIRRORMOVE_MOVE,
   nightShade: NIGHTSHADE_MOVE,
   originpulse: ORIGINPULSE_MOVE,
-  payday: PAYDAY_MOVE, // à faire
+  payday: PAYDAY_MOVE,
   peck: PECK_MOVE,
   petalDance: PETALDANCE_MOVE,
   pinMissile: PINMISSILE_MOVE,
   poisonGas: POISONGAS_MOVE,
   poisonPowder: POISONPOWDER_MOVE,
   poisonSting: POISONSTING_MOVE,
-  psybeam: PSYBEAM_MOVE,
   pound: POUND_MOVE,
   precipiceblades: PRECIPICEBLADE_MOVE,
   psychic: PSYCHIC_MOVE,
   psybeam: PSYBEAM_MOVE,
   psywave: PSYWAVE_MOVE,
   quickAttack: QUICKATTACK_MOVE,
-  razorLeaf: RAZORLEAF_MOVE,
-  razorWind: RAZORWIND_MOVE,
+  razorLeaf: RAZORLEAF_MOVE, // Tranch'Herbe
+  razorWind: RAZORWIND_MOVE, // Coupe-Vent
   recover: RECOVER_MOVE,
-  reflect: REFLECT_MOVE,
+  reflect: REFLECT_MOVE, // Protection
   rest: REST_MOVE,
   roar: ROAR_MOVE,
   rockSlide: ROCKSLIDE_MOVE,
   rockThrow: ROCKTHROW_MOVE,
   sandAttack: SANDATTACK_MOVE,
-  scaryFace: SCARYFACE_MOVE,
+  glare: GLARE_MOVE, // Intimidation
   scratch: SCRATCH_MOVE,
   screech: SCREECH_MOVE,
   seismictoss: SEISMICTOSS_MOVE,
@@ -290,19 +289,19 @@ export const MOVES_DATABASE = {
   slam: SLAM_MOVE, // souplesse
   slash: SLASH_MOVE,
   sleepPowder: SLEEPPOWDER_MOVE,
-  sludge: SLUDGE_MOVE,
+  sludge: SLUDGE_MOVE, // Détritus
   smog: SMOG_MOVE,
   smokescreen: SMOKESCREEN_MOVE,
   spikeCannon: SPIKECANNON_MOVE,
-  softBoiled: SOFTBOILED_MOVE,
-  solarBeam: SOLARBEAM_MOVE,
+  softBoiled: SOFTBOILED_MOVE, // E-Coque
+  solarBeam: SOLARBEAM_MOVE, // Lance-Soleil
   sonicBoom: SONICBOOM_MOVE,
   splash: SPLASH_MOVE,
-  stomp: STOMP_MOVE,
+  stomp: STOMP_MOVE, // Écrasement
   strength: STRENGTH_MOVE,
   stringShot: STRINGSHOT_MOVE,
   stunSpore: STUNSPORE_MOVE,
-  submission: SUBMISSION_MOVE,
+  submission: SUBMISSION_MOVE, // Sacrifice
   superFang: SUPERFANG_MOVE,
   superpower: SUPERPOWER_MOVE,
   supersonic: SUPERSONIC_MOVE,

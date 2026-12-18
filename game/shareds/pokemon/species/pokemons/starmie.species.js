@@ -28,37 +28,38 @@ export const STARMIE_SPECIES = {
   evolutions: [],
   learnset: {
     levelUp: [
-      { level: 1, move: MOVES_DATABASE.waterGun },
-      { level: 1, move: MOVES_DATABASE.rapidSpin },
-      { level: 1, move: MOVES_DATABASE.recover },
-      { level: 1, move: MOVES_DATABASE.swift },
-      { level: 33, move: MOVES_DATABASE.confuseRay },
+      { level: 1, move: MOVES_DATABASE.harden },
+      { level: 1, move: MOVES_DATABASE.tackle },
+      { level: 6, move: MOVES_DATABASE.watergun },
+      { level: 15, move: MOVES_DATABASE.recover },
+      { level: 24, move: MOVES_DATABASE.swift },
+      { level: 28, move: MOVES_DATABASE.bubbleBeam },
+      { level: 33, move: MOVES_DATABASE.minimize },
+      { level: 37, move: MOVES_DATABASE.lightScreen },
+      { level: 46, move: MOVES_DATABASE.hydroPump },
     ],
     tmhm: [
-      "Vibraqua",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Mur Lumière",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Tonnerre",
-      "Fatal-Foudre",
-      "Retour",
-      "Psyko",
-      "Reflet",
-      "Onde de Choc",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Surf",
-      "Flash",
-      "Cascade",
-      "Plongée",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.thunderBolt }, // CT24
+      { move: MOVES_DATABASE.thunder }, // CT25
+      { move: MOVES_DATABASE.psychic }, // CT29
+      { move: MOVES_DATABASE.teleport }, // CT30
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.thunderWave }, // CT45
+      { move: MOVES_DATABASE.psywave }, // CT46
+      { move: MOVES_DATABASE.triAttack }, // CT49
+      { move: MOVES_DATABASE.surf }, // CS03
+      { move: MOVES_DATABASE.flash }, // CS05
     ],
   },
 };

@@ -1,5 +1,5 @@
-export const SCARYFACE_MOVE = {
-  id: "scaryFace",
+export const GLARE_MOVE = {
+  id: "glare",
   name: "Intimidation",
   type: ["NORMAL"],
   class: ["STATUT"],

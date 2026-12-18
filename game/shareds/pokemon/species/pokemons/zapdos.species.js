@@ -29,38 +29,30 @@ export const ZAPDOS_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.acid },
-      //   { level: 1, move: MOVES_DATABASE.thunderShock },
-      //   { level: 13, move: MOVES_DATABASE.thunderWave },
-      //   { level: 25, move: MOVES_DATABASE.agility },
-      //   { level: 37, move: MOVES_DATABASE.detect },
-      //   { level: 49, move: MOVES_DATABASE.drillPeck },
-      //   { level: 61, move: MOVES_DATABASE.charge },
-      //   { level: 73, move: MOVES_DATABASE.lightScreen },
-      //   { level: 85, move: MOVES_DATABASE.thunder },
+      { level: 1, move: MOVES_DATABASE.thundershock },
+      { level: 13, move: MOVES_DATABASE.thunderWave },
+      { level: 25, move: MOVES_DATABASE.agility },
+      { level: 33, move: MOVES_DATABASE.ancientPower },
+      { level: 49, move: MOVES_DATABASE.drillPeck },
+      { level: 73, move: MOVES_DATABASE.lightScreen },
+      { level: 85, move: MOVES_DATABASE.thunder },
     ],
     tmhm: [
-      "Hurlement",
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Ultralaser",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Tonnerre",
-      "Fatal-Foudre",
-      "Retour",
-      "Reflet",
-      "Onde de Choc",
-      "Tempête de Sable",
-      "Aéropique",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Aile d'Acier",
-      "Vol",
-      "Flash",
-      "Éclate-Roc",
+      { move: MOVES_DATABASE.razorWind }, // CT02
+      { move: MOVES_DATABASE.whirlwind }, // CT04
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.thundershock }, // CT12
+      { move: MOVES_DATABASE.thunderBolt }, // CT13
+      { move: MOVES_DATABASE.thunder }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.fly }, // CS02
     ],
   },
 };

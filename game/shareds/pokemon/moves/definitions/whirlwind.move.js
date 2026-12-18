@@ -9,7 +9,7 @@ export const WHIRLWIND_MOVE = {
   desc: "Le lanceur disperse un nuage d'encre ou de fumée. Réduit la Précision de l'ennemi.",
 
   effect: {
-    type: "END_BATTLE",
+    type: "FLEE",
     selfTarget: false,
   },
 };

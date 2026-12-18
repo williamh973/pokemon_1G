@@ -30,46 +30,33 @@ export const LAPRAS_SPECIES = {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.growl },
       { level: 1, move: MOVES_DATABASE.sing },
-      { level: 1, move: MOVES_DATABASE.waterGun },
+      { level: 1, move: MOVES_DATABASE.watergun },
       { level: 7, move: MOVES_DATABASE.mist },
       { level: 13, move: MOVES_DATABASE.bodySlam },
       { level: 19, move: MOVES_DATABASE.confuseRay },
-      { level: 25, move: MOVES_DATABASE.perishSong },
       { level: 31, move: MOVES_DATABASE.iceBeam },
-      { level: 37, move: MOVES_DATABASE.rainDance },
-      { level: 43, move: MOVES_DATABASE.safeguard },
       { level: 49, move: MOVES_DATABASE.hydroPump },
-      { level: 55, move: MOVES_DATABASE.sheerCold },
     ],
     tmhm: [
-      "Vibraqua",
-      "Hurlement",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Protection",
-      "Danse Pluie",
-      "Rune Protect",
-      "Frustration",
-      "Queue de Fer",
-      "Fatal-Foudre",
-      "Tonnerre",
-      "Retour",
-      "Psyko",
-      "Reflet",
-      "Onde de Choc",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Surf",
-      "Force",
-      "Éclate-Roc",
-      "Cascade",
-      "Plongée",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.dragonRage }, // CT23
+      { move: MOVES_DATABASE.thunderBolt }, // CT24
+      { move: MOVES_DATABASE.thunder }, // CT25
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.fireBlast }, // CT38
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.surf }, // CS03
+      { move: MOVES_DATABASE.strength }, // CS04
     ],
   },
 };

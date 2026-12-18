@@ -29,42 +29,33 @@ export const PORYGON_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      { level: 1, move: MOVES_DATABASE.conversion },
-      { level: 1, move: MOVES_DATABASE.conversion2 },
+      { level: 1, move: MOVES_DATABASE.confusion },
       { level: 9, move: MOVES_DATABASE.agility },
       { level: 12, move: MOVES_DATABASE.psybeam },
+      { level: 18, move: MOVES_DATABASE.barrier },
       { level: 20, move: MOVES_DATABASE.recover },
-      { level: 24, move: MOVES_DATABASE.sharpen },
-      { level: 32, move: MOVES_DATABASE.lockOn },
       { level: 36, move: MOVES_DATABASE.triAttack },
-      { level: 44, move: MOVES_DATABASE.recycle },
-      { level: 48, move: MOVES_DATABASE.zapCannon },
     ],
     tmhm: [
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Lance-Soleil",
-      "Queue de Fer",
-      "Tonnerre",
-      "Fatal-Foudre",
-      "Retour",
-      "Psyko",
-      "Ball'Ombre",
-      "Reflet",
-      "Onde de Choc",
-      "Aéropique",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Larcin",
-      "Flash",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.thunderBolt }, // CT24
+      { move: MOVES_DATABASE.thunder }, // CT25
+      { move: MOVES_DATABASE.psychic }, // CT29
+      { move: MOVES_DATABASE.teleport }, // CT30
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.thunderWave }, // CT45
+      { move: MOVES_DATABASE.psywave }, // CT46
+      { move: MOVES_DATABASE.triAttack }, // CT49
+      { move: MOVES_DATABASE.flash }, // CS05
     ],
   },
 };

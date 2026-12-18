@@ -30,28 +30,25 @@ export const MOLTRES_SPECIES = {
       { level: 1, move: MOVES_DATABASE.ember },
       { level: 1, move: MOVES_DATABASE.fireSpin },
       { level: 28, move: MOVES_DATABASE.agility },
-      { level: 31, move: MOVES_DATABASE.endure },
       { level: 34, move: MOVES_DATABASE.flamethrower },
-      { level: 37, move: MOVES_DATABASE.safeguard },
-      { level: 40, move: MOVES_DATABASE.airSlash },
-      { level: 43, move: MOVES_DATABASE.heatWave },
+      { level: 40, move: MOVES_DATABASE.ancientPower },
     ],
     tmhm: [
-      "Danse Lames",
-      "Toxik",
-      "Plaquage",
-      "Bélier",
-      "Damoclès",
-      "Frénésie",
-      "Méga-Sangsue",
-      "Lance-Soleil",
-      "Copie",
-      "Double Équipe",
-      "Reflet",
-      "Patience",
-      "Repos",
-      "Clonage",
-      "Coupe",
+      { move: MOVES_DATABASE.razorWind }, // CT02
+      { move: MOVES_DATABASE.whirlwind }, // CT04
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.ember }, // CT12
+      { move: MOVES_DATABASE.flamethrower }, // CT13
+      { move: MOVES_DATABASE.fireBlast }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.fly }, // CS02
     ],
   },
 };

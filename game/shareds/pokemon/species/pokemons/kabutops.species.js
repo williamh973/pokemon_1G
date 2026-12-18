@@ -28,39 +28,30 @@ export const KABUTOPS_SPECIES = {
   evolutions: [],
   learnset: {
     levelUp: [
-      { level: 1, move: MOVES_DATABASE.furyCutter },
       { level: 1, move: MOVES_DATABASE.scratch },
       { level: 1, move: MOVES_DATABASE.harden },
       { level: 1, move: MOVES_DATABASE.absorb },
       { level: 1, move: MOVES_DATABASE.leer },
       { level: 13, move: MOVES_DATABASE.absorb },
       { level: 19, move: MOVES_DATABASE.leer },
-      { level: 25, move: MOVES_DATABASE.mudShot },
       { level: 31, move: MOVES_DATABASE.sandAttack },
-      { level: 37, move: MOVES_DATABASE.endure },
       { level: 40, move: MOVES_DATABASE.slash },
-      { level: 46, move: MOVES_DATABASE.metalSound },
       { level: 55, move: MOVES_DATABASE.megaDrain },
       { level: 65, move: MOVES_DATABASE.ancientPower },
     ],
     tmhm: [
-      "Vibraqua",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Larcin",
-      "Coupe",
-      "Surf",
-      "Éclate-Roc",
-      "Cascade",
-      "Plongée",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.surf }, // CS03
     ],
   },
 };

@@ -29,7 +29,6 @@ export const FLAREON_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      { level: 1, move: MOVES_DATABASE.helpingHand },
       { level: 1, move: MOVES_DATABASE.tailWhip },
       { level: 8, move: MOVES_DATABASE.sandAttack },
       { level: 16, move: MOVES_DATABASE.ember },
@@ -41,26 +40,21 @@ export const FLAREON_SPECIES = {
       { level: 52, move: MOVES_DATABASE.flamethrower },
     ],
     tmhm: [
-      "Hurlement",
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Ultralaser",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Queue de Fer",
-      "Retour",
-      "Tunnel",
-      "Ball'Ombre",
-      "Reflet",
-      "Lance-Flammes",
-      "Déflagration",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Surchauffe",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.ember }, // CT12
+      { move: MOVES_DATABASE.flamethrower }, // CT13
+      { move: MOVES_DATABASE.fireBlast }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.fireSpin }, // CS03
     ],
   },
 };

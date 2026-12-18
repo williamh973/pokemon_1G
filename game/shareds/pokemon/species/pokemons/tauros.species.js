@@ -29,45 +29,29 @@ export const TAUROS_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      //   { level: 4, move: MOVES_DATABASE.tailWhip },
-      //   { level: 8, move: MOVES_DATABASE.rage },
-      //   { level: 13, move: MOVES_DATABASE.hornAttack },
-      //   { level: 19, move: MOVES_DATABASE.scaryFace },
-      //   { level: 26, move: MOVES_DATABASE.pursuit },
-      //   { level: 34, move: MOVES_DATABASE.rest },
-      //   { level: 43, move: MOVES_DATABASE.thrash },
-      //   { level: 53, move: MOVES_DATABASE.takeDown },
+      { level: 4, move: MOVES_DATABASE.tailWhip },
+      { level: 13, move: MOVES_DATABASE.hornAttack },
+      { level: 34, move: MOVES_DATABASE.rest },
+      { level: 43, move: MOVES_DATABASE.thrash },
+      { level: 53, move: MOVES_DATABASE.takeDown },
     ],
     tmhm: [
-      "Vibraqua",
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Abri",
-      "Danse Pluie",
-      "Frustration",
-      "Lance-Soleil",
-      "Tonnerre",
-      "Fatal-Foudre",
-      "Queue de Fer",
-      "Séisme",
-      "Retour",
-      "Reflet",
-      "Onde de Choc",
-      "Lance-Flammes",
-      "Déflagration",
-      "Tempête de Sable",
-      "Tomberoche",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Surf",
-      "Force",
-      "Éclate-Roc",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.hornDrill }, // CT07
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.thunderBolt }, // CT24
+      { move: MOVES_DATABASE.thunder }, // CT25
+      { move: MOVES_DATABASE.earthquake }, // CT26
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.fireBlast }, // CT38
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.strength }, // CS04
     ],
   },
 };

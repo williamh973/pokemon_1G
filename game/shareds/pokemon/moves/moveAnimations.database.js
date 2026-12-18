@@ -109,7 +109,7 @@ import { SoftBoiledAnimation } from "../../../models/pokemon/Move/animations/Sof
 import { DisableAnimation } from "../../../models/pokemon/Move/animations/DisableAnimation.model.js";
 import { FlashAnimation } from "../../../models/pokemon/Move/animations/FlashAnimation.model.js";
 import { LovelyKissAnimation } from "../../../models/pokemon/Move/animations/LovelyKissAnimation.model.js";
-import { ScaryFaceAnimation } from "../../../models/pokemon/Move/animations/ScaryFaceAnimation.model.js";
+import { GlareAnimation } from "../../../models/pokemon/Move/animations/GlareAnimation.model.js";
 import { MinimizeAnimation } from "../../../models/pokemon/Move/animations/MinimizeAnimation.model.js";
 import { MetronomeAnimation } from "../../../models/pokemon/Move/animations/MetronomeAnimation.model.js";
 import { SplashAnimation } from "../../../models/pokemon/Move/animations/SplashAnimation.model.js";
@@ -276,7 +276,7 @@ export const MOVE_ANIMATIONS_DATABASE = {
   rockSlide: RockSlideAnimation,
   rockThrow: RockThrowAnimation,
   sandAttack: SandAttackAnimation,
-  scaryFace: ScaryFaceAnimation,
+  glare: GlareAnimation,
   scratch: ScratchAnimation,
   screech: ScreechAnimation,
   seismictoss: SeismicTossAnimation,

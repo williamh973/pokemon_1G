@@ -38,35 +38,23 @@ export const KABUTO_SPECIES = {
       { level: 1, move: MOVES_DATABASE.harden },
       { level: 13, move: MOVES_DATABASE.absorb },
       { level: 19, move: MOVES_DATABASE.leer },
-      { level: 25, move: MOVES_DATABASE.mudShot },
       { level: 31, move: MOVES_DATABASE.sandAttack },
-      { level: 37, move: MOVES_DATABASE.endure },
-      { level: 43, move: MOVES_DATABASE.metalSound },
       { level: 49, move: MOVES_DATABASE.megaDrain },
       { level: 55, move: MOVES_DATABASE.ancientPower },
     ],
     tmhm: [
-      "Ultrason",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Laser Glace",
-      "Blizzard",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Retour",
-      "Tunnel",
-      "Reflet",
-      "Onde Boréale",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Larcin",
-      "Surf",
-      "Éclate-Roc",
-      "Cascade",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.surf }, // CS03
     ],
   },
 };

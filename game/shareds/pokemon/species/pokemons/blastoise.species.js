@@ -4,21 +4,13 @@ import { MOVES_DATABASE } from "../../moves/moves.database.js";
 
 export const BLASTOISE_SPECIES = {
   id: "blastoise",
-
   pokedexId: "009",
-
   name: "TORTANK",
-
   types: ["WATER"],
-
   femaleRate: 12.5,
-
   catchRate: 45,
-
   growthRate: GROWTH_RATES_DATABASE.MEDIUM_SLOW,
-
   baseExp: 210,
-
   baseStats: {
     hp: 79,
     attack: 83,
@@ -27,64 +19,52 @@ export const BLASTOISE_SPECIES = {
     specialDef: 105,
     speed: 78,
   },
-
   animations: {
     idle: {
       front: "blastoise_front_idle",
       back: "blastoise_back_idle",
     },
   },
-
   evolutions: [],
-
   learnset: {
     levelUp: [
-      // { level: 1, move: MOVES_DATABASE.skullBash },
+      { level: 1, move: MOVES_DATABASE.tackle },
       { level: 1, move: MOVES_DATABASE.tailWhip },
-      { level: 1, move: MOVES_DATABASE.supersonic },
-      { level: 1, move: MOVES_DATABASE.harden },
-      { level: 1, move: MOVES_DATABASE.skullBash },
-      // { level: 1, move: MOVES_DATABASE.withdraw },
-
-      // { level: 4, move: MOVES_DATABASE.tailWhip },
-      // { level: 7, move: MOVES_DATABASE.bubble },
-      // { level: 10, move: MOVES_DATABASE.withdraw },
-      // { level: 13, move: MOVES_DATABASE.waterGun },
-      // { level: 19, move: MOVES_DATABASE.bite },
-      // { level: 25, move: MOVES_DATABASE.rapidSpin },
-      // { level: 31, move: MOVES_DATABASE.protect },
-      // { level: 42, move: MOVES_DATABASE.rainDance },
-      // { level: 55, move: MOVES_DATABASE.skullBash },
-      // { level: 68, move: MOVES_DATABASE.hydroPump },
+      { level: 1, move: MOVES_DATABASE.bubble },
+      { level: 1, move: MOVES_DATABASE.watergun },
+      { level: 8, move: MOVES_DATABASE.bubble },
+      { level: 15, move: MOVES_DATABASE.watergun },
+      { level: 24, move: MOVES_DATABASE.bite },
+      { level: 31, move: MOVES_DATABASE.withdraw },
+      { level: 42, move: MOVES_DATABASE.skullBash },
+      { level: 46, move: MOVES_DATABASE.irondefense },
+      { level: 52, move: MOVES_DATABASE.hydroPump },
     ],
 
     tmhm: [
-      "Poing-Focus",
-      "Vibraqua",
-      "Hurlement",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Abri",
-      "Danse Pluie",
-      "Frustration",
-      "Queue de Fer",
-      "Séisme",
-      "Retour",
-      "Tunnel",
-      "Casse-Brique",
-      "Double Team",
-      "Façade",
-      "Force",
-      "Repos",
-      "Attraction",
-      "Surf",
-      "Éclate-Roc",
-      "Cascade",
-      "Plongée",
+      { move: MOVES_DATABASE.megaPunch },
+      { move: MOVES_DATABASE.megaKick },
+      { move: MOVES_DATABASE.toxic },
+      { move: MOVES_DATABASE.bodySlam },
+      { move: MOVES_DATABASE.takeDown },
+      { move: MOVES_DATABASE.doubleEdge },
+      { move: MOVES_DATABASE.bubbleBeam },
+      { move: MOVES_DATABASE.watergun },
+      { move: MOVES_DATABASE.iceBeam },
+      { move: MOVES_DATABASE.blizzard },
+      { move: MOVES_DATABASE.hyperBeam },
+      { move: MOVES_DATABASE.submission },
+      { move: MOVES_DATABASE.counter },
+      { move: MOVES_DATABASE.seismictoss },
+      { move: MOVES_DATABASE.earthquake },
+      { move: MOVES_DATABASE.fissure },
+      { move: MOVES_DATABASE.dig },
+      { move: MOVES_DATABASE.doubleTeam },
+      { move: MOVES_DATABASE.reflect },
+      { move: MOVES_DATABASE.skullBash },
+      { move: MOVES_DATABASE.rest },
+      { move: MOVES_DATABASE.surf },
+      { move: MOVES_DATABASE.strength },
     ],
   },
 };

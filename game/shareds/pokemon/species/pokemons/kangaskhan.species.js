@@ -28,57 +28,39 @@ export const KANGASKHAN_SPECIES = {
   evolutions: [],
   learnset: {
     levelUp: [
-      { level: 1, move: MOVES_DATABASE.quickAttack },
-      { level: 1, move: MOVES_DATABASE.extremespeed },
-      // { level: 1, move: MOVES_DATABASE.focusEnergy },
-      // { level: 1, move: MOVES_DATABASE.supersonic },
-      // { level: 1, move: MOVES_DATABASE.dragonRage },
-      //   { level: 7, move: MOVES_DATABASE.bite },
-      //   { level: 13, move: MOVES_DATABASE.tailWhip },
-      //   { level: 19, move: MOVES_DATABASE.fakeOut },
-      //   { level: 25, move: MOVES_DATABASE.megaPunch },
-      //   { level: 31, move: MOVES_DATABASE.rage },
-      //   { level: 37, move: MOVES_DATABASE.endure },
-      //   { level: 43, move: MOVES_DATABASE.dizzyPunch },
-      //   { level: 49, move: MOVES_DATABASE.reversal },
+      { level: 1, move: MOVES_DATABASE.focusEnergy },
+      { level: 1, move: MOVES_DATABASE.cometPunch },
+      { level: 26, move: MOVES_DATABASE.bite },
+      { level: 31, move: MOVES_DATABASE.uppercut },
+      { level: 36, move: MOVES_DATABASE.megaPunch },
+      { level: 41, move: MOVES_DATABASE.leer },
+      { level: 49, move: MOVES_DATABASE.roar },
     ],
     tmhm: [
-      "Poing-Focus",
-      "Vibraqua",
-      "Hurlement",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Zénith",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Abri",
-      "Danse Pluie",
-      "Frustration",
-      "Lance-Soleil",
-      "Tonnerre",
-      "Fatal-Foudre",
-      "Queue de Fer",
-      "Séisme",
-      "Retour",
-      "Tunnel",
-      "Ball'Ombre",
-      "Casse-Brique",
-      "Reflet",
-      "Onde de Choc",
-      "Lance-Flammes",
-      "Déflagration",
-      "Tempête de Sable",
-      "Tomberoche",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Larcin",
-      "Surf",
-      "Force",
-      "Éclate-Roc",
+      { move: MOVES_DATABASE.megaPunch }, // CT01
+      { move: MOVES_DATABASE.megaKick }, // CT05
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.submission }, // CT17
+      { move: MOVES_DATABASE.counter }, // CT18
+      { move: MOVES_DATABASE.seismictoss }, // CT19
+      { move: MOVES_DATABASE.thunderBolt }, // CT24
+      { move: MOVES_DATABASE.thunder }, // CT25
+      { move: MOVES_DATABASE.earthquake }, // CT26
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.fireBlast }, // CT38
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.rockSlide }, // CT48
+      { move: MOVES_DATABASE.surf }, // CS03
+      { move: MOVES_DATABASE.strength }, // CS04
     ],
   },
 };

@@ -36,34 +36,27 @@ export const GOLDEEN_SPECIES = {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tailWhip },
       { level: 1, move: MOVES_DATABASE.peck },
-      { level: 1, move: MOVES_DATABASE.waterSport },
       { level: 10, move: MOVES_DATABASE.supersonic },
       { level: 15, move: MOVES_DATABASE.hornAttack },
-      { level: 24, move: MOVES_DATABASE.flail },
       { level: 29, move: MOVES_DATABASE.furyAttack },
       { level: 38, move: MOVES_DATABASE.waterfall },
       { level: 43, move: MOVES_DATABASE.hornDrill },
       { level: 52, move: MOVES_DATABASE.agility },
-      { level: 57, move: MOVES_DATABASE.megahorn },
     ],
     tmhm: [
-      "Onde Boréale",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Laser Glace",
-      "Blizzard",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Retour",
-      "Reflet",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Surf",
-      "Cascade",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.hornDrill }, // CT07
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.surf }, // CS03
     ],
   },
 };

@@ -4,21 +4,13 @@ import { MOVES_DATABASE } from "../../moves/moves.database.js";
 
 export const VENOMOTH_SPECIES = {
   id: "venomoth",
-
   pokedexId: "049",
-
   name: "AÉROMITE",
-
   types: ["BUG", "POISON"],
-
   femaleRate: 50,
-
   catchRate: 75,
-
   growthRate: GROWTH_RATES_DATABASE.MEDIUM_FAST,
-
   baseExp: 138,
-
   baseStats: {
     hp: 70,
     attack: 65,
@@ -27,55 +19,44 @@ export const VENOMOTH_SPECIES = {
     specialDef: 75,
     speed: 90,
   },
-
   animations: {
     idle: {
       front: "venomoth_front_idle",
       back: "venomoth_back_idle",
     },
   },
-
   evolutions: [],
-
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      { level: 1, move: MOVES_DATABASE.silverWind },
       { level: 1, move: MOVES_DATABASE.disable },
-      { level: 1, move: MOVES_DATABASE.foresight },
-      { level: 1, move: MOVES_DATABASE.supersonic },
-      { level: 9, move: MOVES_DATABASE.supersonic },
-      { level: 17, move: MOVES_DATABASE.confusion },
-      { level: 20, move: MOVES_DATABASE.poisonPowder },
-      { level: 25, move: MOVES_DATABASE.leechLife },
-      { level: 28, move: MOVES_DATABASE.stunSpore },
-      { level: 31, move: MOVES_DATABASE.gust },
-      { level: 36, move: MOVES_DATABASE.psybeam },
-      { level: 42, move: MOVES_DATABASE.sleepPowder },
-      { level: 52, move: MOVES_DATABASE.psychic },
+      { level: 1, move: MOVES_DATABASE.leechLife },
+      { level: 1, move: MOVES_DATABASE.poisonPowder },
+      { level: 24, move: MOVES_DATABASE.poisonPowder },
+      { level: 27, move: MOVES_DATABASE.leechLife },
+      { level: 30, move: MOVES_DATABASE.stunSpore },
+      { level: 38, move: MOVES_DATABASE.psybeam },
+      { level: 43, move: MOVES_DATABASE.sleepPowder },
+      { level: 50, move: MOVES_DATABASE.psychic },
+      { level: 58, move: MOVES_DATABASE.gust },
     ],
 
     tmhm: [
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Ultralaser",
-      "Abri",
-      "Giga-Sangsue",
-      "Frustration",
-      "Lance-Soleil",
-      "Retour",
-      "Psyko",
-      "Reflet",
-      "Bomb-Beurk",
-      "Aéropique",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Larcin",
-      "Échange",
-      "Flash",
+      { move: MOVES_DATABASE.razorWind },
+      { move: MOVES_DATABASE.whirlwind },
+      { move: MOVES_DATABASE.toxic },
+      { move: MOVES_DATABASE.takeDown },
+      { move: MOVES_DATABASE.doubleEdge },
+      { move: MOVES_DATABASE.hyperBeam },
+      { move: MOVES_DATABASE.megaDrain },
+      { move: MOVES_DATABASE.solarBeam },
+      { move: MOVES_DATABASE.psychic },
+      { move: MOVES_DATABASE.teleport },
+      { move: MOVES_DATABASE.doubleTeam },
+      { move: MOVES_DATABASE.reflect },
+      { move: MOVES_DATABASE.swift },
+      { move: MOVES_DATABASE.rest },
+      { move: MOVES_DATABASE.psywave },
     ],
   },
 };

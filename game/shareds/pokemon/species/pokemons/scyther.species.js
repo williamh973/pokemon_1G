@@ -32,7 +32,6 @@ export const SCYTHER_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.quickAttack },
-      { level: 1, move: MOVES_DATABASE.harden },
       { level: 17, move: MOVES_DATABASE.focusEnergy },
       { level: 20, move: MOVES_DATABASE.doubleTeam },
       { level: 25, move: MOVES_DATABASE.furyCutter },
@@ -43,21 +42,16 @@ export const SCYTHER_SPECIES = {
     ],
 
     tmhm: [
-      "Ultimapoing",
-      "Danse Lames",
-      "Aeropique",
-      "Toxik",
-      "Plaquage",
-      "Bélier",
-      "Damoclès",
-      "Mimique",
-      "Reflet",
-      "Protection",
-      "Détection",
-      "Repos",
-      "Clonage",
-      "Coupe",
-      "Force",
+      { move: MOVES_DATABASE.swordsDance }, // CT03
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.cut }, // CS01
     ],
   },
 };

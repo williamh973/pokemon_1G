@@ -33,14 +33,8 @@ export const MAGIKARP_SPECIES = {
   ],
   learnset: {
     levelUp: [
-      {
-        level: 1,
-        move: MOVES_DATABASE.splash,
-      },
-      {
-        level: 15,
-        move: MOVES_DATABASE.tackle,
-      },
+      { level: 1, move: MOVES_DATABASE.splash },
+      { level: 15, move: MOVES_DATABASE.tackle },
     ],
     tmhm: [],
   },

@@ -27,7 +27,7 @@ export const DITTO_SPECIES = {
   },
   evolutions: [],
   learnset: {
-    levelUp: [{ level: 1, move: MOVES_DATABASE.transform }],
+    levelUp: [{ level: 1, move: MOVES_DATABASE.transform }], // à faire
     tmhm: [],
   },
 };

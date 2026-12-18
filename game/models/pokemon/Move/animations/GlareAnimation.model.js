@@ -1,4 +1,4 @@
-export class ScaryFaceAnimation {
+export class GlareAnimation {
   constructor(game, viewers, turnAction) {
     this.game = game;
     this.viewers = viewers;

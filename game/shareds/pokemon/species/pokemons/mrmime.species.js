@@ -29,48 +29,39 @@ export const MR_MIME_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.acid },
+      { level: 1, move: MOVES_DATABASE.barrier },
       { level: 5, move: MOVES_DATABASE.confusion },
-      { level: 8, move: MOVES_DATABASE.substitute },
       { level: 12, move: MOVES_DATABASE.meditate },
       { level: 15, move: MOVES_DATABASE.doubleSlap },
       { level: 19, move: MOVES_DATABASE.lightScreen },
       { level: 19, move: MOVES_DATABASE.reflect },
-      { level: 22, move: MOVES_DATABASE.magicalLeaf },
-      { level: 26, move: MOVES_DATABASE.encore },
       { level: 29, move: MOVES_DATABASE.psybeam },
-      { level: 33, move: MOVES_DATABASE.recycle },
-      { level: 36, move: MOVES_DATABASE.trick },
-      { level: 40, move: MOVES_DATABASE.rolePlay },
       { level: 43, move: MOVES_DATABASE.psychic },
-      { level: 47, move: MOVES_DATABASE.batonPass },
-      { level: 50, move: MOVES_DATABASE.safeguard },
     ],
     tmhm: [
-      "Mitra-Poing",
-      "Plénitude",
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Provoc",
-      "Laser Glace",
-      "Protection",
-      "Mur Lumière",
-      "Danse Pluie",
-      "Frustration",
-      "Retour",
-      "Psyko",
-      "Ball'Ombre",
-      "Casse-Brique",
-      "Reflet",
-      "Onde de Choc",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Larcin",
-      "Échange",
-      "Vantardise",
-      "Flash",
+      { move: MOVES_DATABASE.megaPunch }, // CT01
+      { move: MOVES_DATABASE.megaKick }, // CT05
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.submission }, // CT17
+      { move: MOVES_DATABASE.counter }, // CT18
+      { move: MOVES_DATABASE.seismictoss }, // CT19
+      { move: MOVES_DATABASE.solarBeam }, // CT22
+      { move: MOVES_DATABASE.thunderBolt }, // CT24
+      { move: MOVES_DATABASE.thunder }, // CT25
+      { move: MOVES_DATABASE.psychic }, // CT29
+      { move: MOVES_DATABASE.teleport }, // CT30
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.metronome }, // CT35
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.thunderWave }, // CT45
+      { move: MOVES_DATABASE.psywave }, // CT46
+      { move: MOVES_DATABASE.flash }, // CS05
     ],
   },
 };

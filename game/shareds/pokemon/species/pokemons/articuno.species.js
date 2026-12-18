@@ -29,38 +29,29 @@ export const ARTICUNO_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.gust },
-      { level: 1, move: MOVES_DATABASE.powderSnow },
       { level: 13, move: MOVES_DATABASE.mist },
       { level: 25, move: MOVES_DATABASE.agility },
-      { level: 37, move: MOVES_DATABASE.mindReader },
+      { level: 33, move: MOVES_DATABASE.ancientPower },
       { level: 49, move: MOVES_DATABASE.iceBeam },
       { level: 61, move: MOVES_DATABASE.reflect },
       { level: 73, move: MOVES_DATABASE.blizzard },
-      { level: 85, move: MOVES_DATABASE.sheerCold },
     ],
     tmhm: [
-      "Onde Boréale",
-      "Hurlement",
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Zénith",
-      "Ultralaser",
-      "Laser Glace",
-      "Blizzard",
-      "Abri",
-      "Danse Pluie",
-      "Frustration",
-      "Retour",
-      "Reflet",
-      "Tempête de Sable",
-      "Aéropique",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Aile d'Acier",
-      "Vol",
-      "Éclate-Roc",
+      { move: MOVES_DATABASE.razorWind }, // CT02
+      { move: MOVES_DATABASE.whirlwind }, // CT04
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.fly }, // CS02
     ],
   },
 };

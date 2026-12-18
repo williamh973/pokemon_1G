@@ -24,8 +24,8 @@ export const WEEDLE_SPECIES = {
   evolutions: [{ method: "level", level: 7, target: "kakuna" }],
   learnset: {
     levelUp: [
-      { level: 1, move: MOVES_DATABASE.acid },
-      // { level: 1, move: MOVES_DATABASE.stringShot },
+      { level: 1, move: MOVES_DATABASE.poisonSting },
+      { level: 1, move: MOVES_DATABASE.stringShot },
     ],
     tmhm: [],
   },

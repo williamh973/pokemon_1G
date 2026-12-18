@@ -29,39 +29,33 @@ export const JOLTEON_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      //   { level: 1, move: MOVES_DATABASE.helpingHand },
-      //   { level: 1, move: MOVES_DATABASE.tailWhip },
-      //   { level: 8, move: MOVES_DATABASE.sandAttack },
-      //   { level: 16, move: MOVES_DATABASE.thunderShock },
-      //   { level: 23, move: MOVES_DATABASE.quickAttack },
-      //   { level: 30, move: MOVES_DATABASE.doubleKick },
-      //   { level: 36, move: MOVES_DATABASE.pinMissile },
-      //   { level: 42, move: MOVES_DATABASE.thunderWave },
-      //   { level: 47, move: MOVES_DATABASE.agility },
-      //   { level: 52, move: MOVES_DATABASE.thunder },
+      { level: 1, move: MOVES_DATABASE.tailWhip },
+      { level: 8, move: MOVES_DATABASE.sandAttack },
+      { level: 16, move: MOVES_DATABASE.thundershock },
+      { level: 23, move: MOVES_DATABASE.quickAttack },
+      { level: 30, move: MOVES_DATABASE.doubleEdge },
+      { level: 36, move: MOVES_DATABASE.pinMissile },
+      { level: 42, move: MOVES_DATABASE.thunderWave },
+      { level: 47, move: MOVES_DATABASE.agility },
+      { level: 52, move: MOVES_DATABASE.thunder },
+      { level: 58, move: MOVES_DATABASE.doublekick },
     ],
     tmhm: [
-      "Hurlement",
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Ultralaser",
-      "Abri",
-      "Danse Pluie",
-      "Frustration",
-      "Queue de Fer",
-      "Tonnerre",
-      "Fatal-Foudre",
-      "Retour",
-      "Tunnel",
-      "Ball'Ombre",
-      "Reflet",
-      "Onde de Choc",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Flash",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.thundershock }, // CT12
+      { move: MOVES_DATABASE.thunderBolt }, // CT13
+      { move: MOVES_DATABASE.thunder }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.thunderWave }, // CS03
     ],
   },
 };

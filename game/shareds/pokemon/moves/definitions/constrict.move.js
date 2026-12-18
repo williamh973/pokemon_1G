@@ -11,7 +11,7 @@ export const CONSTRICT_MOVE = {
   effect: {
     type: "STAT_STAGE",
     stat: "speed",
-    amount: 1,
+    amount: -1,
     percentage: 10,
     selfTarget: false,
   },

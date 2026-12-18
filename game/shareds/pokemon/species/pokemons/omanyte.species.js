@@ -37,35 +37,25 @@ export const OMANYTE_SPECIES = {
       { level: 1, move: MOVES_DATABASE.constrict },
       { level: 1, move: MOVES_DATABASE.withdraw },
       { level: 13, move: MOVES_DATABASE.bite },
-      { level: 19, move: MOVES_DATABASE.waterGun },
-      { level: 25, move: MOVES_DATABASE.mudShot },
+      { level: 19, move: MOVES_DATABASE.watergun },
       { level: 31, move: MOVES_DATABASE.leer },
-      { level: 37, move: MOVES_DATABASE.protect },
       { level: 43, move: MOVES_DATABASE.tackle },
       { level: 49, move: MOVES_DATABASE.ancientPower },
       { level: 55, move: MOVES_DATABASE.hydroPump },
     ],
     tmhm: [
-      "Toxik",
-      "Grêle",
-      "Puissance Cachée",
-      "Laser Glace",
-      "Blizzard",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Retour",
-      "Tunnel",
-      "Reflet",
-      "Tomberoche",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Larcin",
-      "Surf",
-      "Éclate-Roc",
-      "Cascade",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.surf }, // CS03
     ],
   },
 };

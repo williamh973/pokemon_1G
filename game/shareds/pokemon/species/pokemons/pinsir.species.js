@@ -31,37 +31,25 @@ export const PINSIR_SPECIES = {
       { level: 1, move: MOVES_DATABASE.viceGrip },
       { level: 1, move: MOVES_DATABASE.focusEnergy },
       { level: 7, move: MOVES_DATABASE.bind },
-      { level: 13, move: MOVES_DATABASE.seismicToss },
+      { level: 13, move: MOVES_DATABASE.seismictoss },
       { level: 19, move: MOVES_DATABASE.harden },
-      { level: 25, move: MOVES_DATABASE.revenge },
-      { level: 31, move: MOVES_DATABASE.brickBreak },
       { level: 37, move: MOVES_DATABASE.guillotine },
       { level: 43, move: MOVES_DATABASE.submission },
       { level: 49, move: MOVES_DATABASE.swordsDance },
     ],
     tmhm: [
-      "Poing-Focus",
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Ultralaser",
-      "Abri",
-      "Danse Pluie",
-      "Frustration",
-      "Séisme",
-      "Retour",
-      "Tunnel",
-      "Casse-Brique",
-      "Reflet",
-      "Tomberoche",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Larcin",
-      "Coupe",
-      "Force",
-      "Éclate-Roc",
+      { move: MOVES_DATABASE.swordsDance }, // CT03
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.submission }, // CT17
+      { move: MOVES_DATABASE.seismictoss }, // CT19
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.cut }, // CS01
+      { move: MOVES_DATABASE.strength }, // CS04
     ],
   },
 };

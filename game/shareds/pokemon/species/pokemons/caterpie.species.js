@@ -5,16 +5,11 @@ export const CATERPIE_SPECIES = {
   id: "caterpie",
   pokedexId: "010",
   name: "CHENIPAN",
-
   types: ["BUG"],
-
   femaleRate: 50,
   catchRate: 255,
-
   growthRate: GROWTH_RATES_DATABASE.MEDIUM_FAST,
-
   baseExp: 39,
-
   baseStats: {
     hp: 45,
     attack: 30,
@@ -23,14 +18,12 @@ export const CATERPIE_SPECIES = {
     specialDef: 20,
     speed: 45,
   },
-
   animations: {
     idle: {
       front: "caterpie_front_idle",
       back: "caterpie_back_idle",
     },
   },
-
   evolutions: [
     {
       method: "level",
@@ -38,15 +31,11 @@ export const CATERPIE_SPECIES = {
       target: "metapod",
     },
   ],
-
   learnset: {
     levelUp: [
-      {
-        level: 1,
-        move: MOVES_DATABASE.tackle,
-      },
+      { level: 1, move: MOVES_DATABASE.tackle },
+      { level: 1, move: MOVES_DATABASE.stringShot },
     ],
-
     tmhm: [],
   },
 };

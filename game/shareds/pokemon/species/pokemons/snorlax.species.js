@@ -29,51 +29,44 @@ export const SNORLAX_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      //   { level: 6, move: MOVES_DATABASE.amnesia },
-      //   { level: 10, move: MOVES_DATABASE.defenseCurl },
-      //   { level: 15, move: MOVES_DATABASE.bellyDrum },
-      //   { level: 19, move: MOVES_DATABASE.headbutt },
-      //   { level: 24, move: MOVES_DATABASE.yawn },
-      //   { level: 28, move: MOVES_DATABASE.rest },
-      //   { level: 28, move: MOVES_DATABASE.snore },
-      //   { level: 33, move: MOVES_DATABASE.bodySlam },
-      //   { level: 37, move: MOVES_DATABASE.block },
-      //   { level: 42, move: MOVES_DATABASE.covet },
-      //   { level: 46, move: MOVES_DATABASE.rollout },
-      //   { level: 51, move: MOVES_DATABASE.hyperBeam },
+      { level: 10, move: MOVES_DATABASE.defensecurl },
+      { level: 19, move: MOVES_DATABASE.headbutt },
+      { level: 28, move: MOVES_DATABASE.rest },
+      { level: 33, move: MOVES_DATABASE.bodySlam },
+      { level: 51, move: MOVES_DATABASE.hyperBeam },
     ],
     tmhm: [
-      "Poing-Focus",
-      "Vibraqua",
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Laser Glace",
-      "Blizzard",
-      "Ultralaser",
-      "Abri",
-      "Danse Pluie",
-      "Frustration",
-      "Lance-Soleil",
-      "Tonnerre",
-      "Fatal-Foudre",
-      "Séisme",
-      "Retour",
-      "Psyko",
-      "Ball'Ombre",
-      "Casse-Brique",
-      "Reflet",
-      "Onde de Choc",
-      "Tempête de Sable",
-      "Lance-Flammes",
-      "Déflagration",
-      "Tomberoche",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
-      "Surf",
-      "Force",
+      { move: MOVES_DATABASE.megaPunch }, // CT01
+      { move: MOVES_DATABASE.megaKick }, // CT05
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.bubbleBeam }, // CT11
+      { move: MOVES_DATABASE.watergun }, // CT12
+      { move: MOVES_DATABASE.iceBeam }, // CT13
+      { move: MOVES_DATABASE.blizzard }, // CT14
+      { move: MOVES_DATABASE.hyperBeam }, // CT15
+      { move: MOVES_DATABASE.payday }, // CT16
+      { move: MOVES_DATABASE.submission }, // CT17
+      { move: MOVES_DATABASE.counter }, // CT18
+      { move: MOVES_DATABASE.seismictoss }, // CT19
+      { move: MOVES_DATABASE.solarBeam }, // CT22
+      { move: MOVES_DATABASE.thunderBolt }, // CT24
+      { move: MOVES_DATABASE.thunder }, // CT25
+      { move: MOVES_DATABASE.earthquake }, // CT26
+      { move: MOVES_DATABASE.psychic }, // CT29
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.metronome }, // CT35
+      { move: MOVES_DATABASE.selfDestruct }, // CT36
+      { move: MOVES_DATABASE.fireBlast }, // CT38
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
+      { move: MOVES_DATABASE.psywave }, // CT46
+      { move: MOVES_DATABASE.rockSlide }, // CT48
+      { move: MOVES_DATABASE.surf }, // CS03
+      { move: MOVES_DATABASE.strength }, // CS04
     ],
   },
 };

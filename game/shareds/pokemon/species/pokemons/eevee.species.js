@@ -45,31 +45,23 @@ export const EEVEE_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
-      //   { level: 1, move: MOVES_DATABASE.tailWhip },
-      //   { level: 1, move: MOVES_DATABASE.helpingHand },
-      //   { level: 8, move: MOVES_DATABASE.sandAttack },
-      //   { level: 16, move: MOVES_DATABASE.growl },
-      //   { level: 23, move: MOVES_DATABASE.quickAttack },
-      //   { level: 30, move: MOVES_DATABASE.bite },
-      //   { level: 36, move: MOVES_DATABASE.batonPass },
-      //   { level: 42, move: MOVES_DATABASE.takeDown },
+      { level: 1, move: MOVES_DATABASE.tailWhip },
+      { level: 8, move: MOVES_DATABASE.sandAttack },
+      { level: 16, move: MOVES_DATABASE.growl },
+      { level: 23, move: MOVES_DATABASE.quickAttack },
+      { level: 30, move: MOVES_DATABASE.bite },
+      { level: 42, move: MOVES_DATABASE.takeDown },
     ],
     tmhm: [
-      "Toxik",
-      "Puissance Cachée",
-      "Zénith",
-      "Protection",
-      "Danse Pluie",
-      "Frustration",
-      "Queue de Fer",
-      "Retour",
-      "Tunnel",
-      "Ball'Ombre",
-      "Reflet",
-      "Façade",
-      "Force Secrète",
-      "Repos",
-      "Attraction",
+      { move: MOVES_DATABASE.toxic }, // CT06
+      { move: MOVES_DATABASE.bodySlam }, // CT08
+      { move: MOVES_DATABASE.takeDown }, // CT09
+      { move: MOVES_DATABASE.doubleEdge }, // CT10
+      { move: MOVES_DATABASE.doubleTeam }, // CT32
+      { move: MOVES_DATABASE.reflect }, // CT33
+      { move: MOVES_DATABASE.swift }, // CT39
+      { move: MOVES_DATABASE.skullBash }, // CT40
+      { move: MOVES_DATABASE.rest }, // CT44
     ],
   },
 };
