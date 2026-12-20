@@ -49,7 +49,7 @@ export class EncounterManager {
     // dev only
 
     const pokemonTest = {
-      id: POKEDEX_DATABASE[Math.floor(Math.random() * 155)].id,
+      id: SPECIES_DATABASE.clefable.id, // POKEDEX_DATABASE[Math.floor(Math.random() * 155)].id
       level: Math.floor(randomBetween(20, 50)),
     };
 

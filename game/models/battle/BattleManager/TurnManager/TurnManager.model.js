@@ -209,7 +209,12 @@ export class TurnManager {
     const isRamping = pokemon.volatils.lockedMove;
     const isMultiHitProgress = pokemon.volatils.multiHitTurns > 0;
 
-    if (this.isPPDeducted || isRamping || isMultiHitProgress)
+    if (
+      this.isPPDeducted ||
+      this.isRandomMoveEffectProcessed ||
+      isRamping ||
+      isMultiHitProgress
+    )
       return console.log(
         `[PP] ${move.name} | ${move.currentPP}/${move.maxPP} `
       );
@@ -239,10 +244,6 @@ export class TurnManager {
 
   attemptMove(sequence, action) {
     const pokemon = action.pokemon;
-
-    this.checkMoveTypeRandomEffect(sequence, action);
-
-    this.isRandomMoveEffectProcessed = false;
 
     if (this.checkMoveFailure(sequence)) return;
 
@@ -277,6 +278,14 @@ export class TurnManager {
 
       return;
     }
+
+    if (
+      action.move.effect?.type === "RANDOM_MOVE" &&
+      !this.isRandomMoveEffectProcessed
+    )
+      return this.checkMoveTypeRandomEffect(sequence, action);
+
+    this.isRandomMoveEffectProcessed = false;
 
     if (
       action.move.effect?.type === "MIRROR" &&
