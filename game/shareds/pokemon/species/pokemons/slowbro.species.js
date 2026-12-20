@@ -29,18 +29,13 @@ export const SLOWBRO_SPECIES = {
   learnset: {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.growl },
-      { level: 1, move: MOVES_DATABASE.curse },
       { level: 1, move: MOVES_DATABASE.tackle },
-      { level: 1, move: MOVES_DATABASE.yawn },
-      { level: 6, move: MOVES_DATABASE.growl },
-      { level: 13, move: MOVES_DATABASE.waterGun },
+      { level: 13, move: MOVES_DATABASE.watergun },
       { level: 17, move: MOVES_DATABASE.confusion },
       { level: 24, move: MOVES_DATABASE.disable },
       { level: 29, move: MOVES_DATABASE.headbutt },
-      { level: 36, move: MOVES_DATABASE.amnesia },
       { level: 37, move: MOVES_DATABASE.withdraw },
       { level: 44, move: MOVES_DATABASE.psychic },
-      { level: 55, move: MOVES_DATABASE.psychUp },
     ],
     tmhm: [
       { move: MOVES_DATABASE.iceBeam },

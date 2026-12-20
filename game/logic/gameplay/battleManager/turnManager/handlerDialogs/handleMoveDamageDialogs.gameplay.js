@@ -3,15 +3,16 @@ import { processMovesEffect } from "../moves/processMovesEffect.gameplay.js";
 
 export const handleMoveDamageDialogs = (
   turnManager,
-  damageResult,
+  applyMoveDamageResult,
   action,
   sequence
 ) => {
-  const { moveDamagesResult, criticalHitResult, efficiency } = damageResult;
+  const { moveDamagesResult, criticalHitResult, efficiency } =
+    applyMoveDamageResult;
 
   if (moveDamagesResult.wasHitByOHKO && efficiency !== 0) {
     turnManager.waitForAction(() => {
-      processMovesEffect(turnManager, moveDamagesResult, action, sequence);
+      processMovesEffect(turnManager, applyMoveDamageResult, action, sequence);
     }, turnManager.state);
 
     turnManager.battleManager.openDialogBox(
@@ -42,14 +43,24 @@ export const handleMoveDamageDialogs = (
     console.log(DIALOGS_DATABASE.BATTLE_DIALOGS.criticalHit());
   }
 
-  if (efficiency < 1) {
+  if (efficiency === 0)
+    dialogs.push(() => {
+      turnManager.battleManager.openDialogBox(
+        DIALOGS_DATABASE.BATTLE_DIALOGS.noEffect()
+      );
+      console.log(DIALOGS_DATABASE.BATTLE_DIALOGS.noEffect());
+    });
+
+  if (efficiency > 0 && efficiency < 1) {
     dialogs.push(() => {
       turnManager.battleManager.openDialogBox(
         DIALOGS_DATABASE.BATTLE_DIALOGS.notVeryEffective()
       );
       console.log(DIALOGS_DATABASE.BATTLE_DIALOGS.notVeryEffective());
     });
-  } else if (efficiency > 1) {
+  }
+
+  if (efficiency > 1) {
     dialogs.push(() => {
       turnManager.battleManager.openDialogBox(
         DIALOGS_DATABASE.BATTLE_DIALOGS.superEffective()
@@ -69,7 +80,7 @@ export const handleMoveDamageDialogs = (
         return;
       }
 
-      processMovesEffect(turnManager, moveDamagesResult, action, sequence);
+      processMovesEffect(turnManager, applyMoveDamageResult, action, sequence);
     }, turnManager.state);
   };
 

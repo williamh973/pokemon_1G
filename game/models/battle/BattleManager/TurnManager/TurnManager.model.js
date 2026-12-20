@@ -239,15 +239,10 @@ export class TurnManager {
 
   attemptMove(sequence, action) {
     const pokemon = action.pokemon;
-    const move = action.move;
 
     this.checkMoveTypeRandomEffect(sequence, action);
 
     this.isRandomMoveEffectProcessed = false;
-
-    this.checkMoveMirrorEffect(sequence, action);
-
-    this.isMirrorMoveEffectProcessed = false;
 
     if (this.checkMoveFailure(sequence)) return;
 
@@ -282,6 +277,15 @@ export class TurnManager {
 
       return;
     }
+
+    if (
+      action.move.effect?.type === "MIRROR" &&
+      !this.isMirrorMoveEffectProcessed
+    ) {
+      return this.checkMoveMirrorEffect(sequence, action);
+    }
+
+    this.isMirrorMoveEffectProcessed = false;
 
     sequence.startPokemonActionEffectSequence(action, "MOVE", action.move.id);
   }
@@ -402,27 +406,22 @@ export class TurnManager {
     )
       return false;
 
-    if (action.move.power <= 0) {
-      this.isDamageApplied = true;
-
-      return processMovesEffect(this, 0, action, sequence);
-    }
-
     const applyMoveDamageResult = applyMoveDamage(
       this,
       action,
       this.battleManager.weather
     );
 
+    if (action.move.power <= 0) {
+      this.isDamageApplied = true;
+
+      return processMovesEffect(this, applyMoveDamageResult, action, sequence);
+    }
+
     if (handleMoveDamageDialogs(this, applyMoveDamageResult, action, sequence))
       return true;
 
-    return processMovesEffect(
-      this,
-      applyMoveDamageResult.moveDamagesResult,
-      action,
-      sequence
-    );
+    return processMovesEffect(this, applyMoveDamageResult, action, sequence);
   }
 
   handleTargetKO(action) {

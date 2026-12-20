@@ -14,26 +14,15 @@ export const applyMoveDamage = (turnManager, action, weather) => {
 
   const { TYPE1, TYPE2 } = moveDamagesResult.efficiencies;
   const efficiency = TYPE1 * TYPE2;
-
-  if (efficiency !== 0) deductStatHP(action.target, moveDamagesResult.damages);
-
-  turnManager.isDamageApplied = true;
-
-  if (
-    efficiency !== 0 &&
-    action.target === turnManager.battleManager.currentPlayerPokemon
-  )
-    checkDialogBoxShakeAnimation(
-      turnManager.battleManager,
-      moveDamagesResult.damages
-    );
+  const move = action.move;
+  const target = action.target;
 
   console.log(
-    `[EFFICACITÉ] ${action.move.name} | sur TYPE1 : ${moveDamagesResult.efficiencies.TYPE1} | TYPE2 : ${moveDamagesResult.efficiencies.TYPE2} | résultat : ${efficiency}`
+    `[EFFICACITÉ] ${move.name} | sur TYPE1 : ${moveDamagesResult.efficiencies.TYPE1} | TYPE2 : ${moveDamagesResult.efficiencies.TYPE2} | résultat : ${efficiency}`
   );
   console.log(
     "[DÉGATS] ",
-    action.move.name,
+    move.name,
     " | dommages infligés ",
     moveDamagesResult.damages,
     " | résultat formule basique ",
@@ -51,6 +40,20 @@ export const applyMoveDamage = (turnManager, action, weather) => {
     "| Coup Critique ? ",
     criticalHitResult.isCriticalHit
   );
+
+  if (move.power > 0 && efficiency > 0)
+    deductStatHP(target, moveDamagesResult.damages);
+
+  turnManager.isDamageApplied = true;
+
+  if (
+    move.power > 0 &&
+    target === turnManager.battleManager.currentPlayerPokemon
+  )
+    checkDialogBoxShakeAnimation(
+      turnManager.battleManager,
+      moveDamagesResult.damages
+    );
 
   return {
     moveDamagesResult,

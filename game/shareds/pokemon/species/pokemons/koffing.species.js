@@ -36,6 +36,7 @@ export const KOFFING_SPECIES = {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.tackle },
       { level: 1, move: MOVES_DATABASE.smog },
+      { level: 24, move: MOVES_DATABASE.poisonGas },
       { level: 32, move: MOVES_DATABASE.sludge },
       { level: 37, move: MOVES_DATABASE.smokescreen },
       { level: 40, move: MOVES_DATABASE.selfDestruct },

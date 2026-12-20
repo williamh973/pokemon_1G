@@ -34,7 +34,7 @@ export const calculateBasicDamage = (
   const MOD2 = 1;
   const MOD3 = calculateMod3();
   const STAB = checkStab(move, pokemon);
-  const RAND = randomBetween(217, 255);
+  const RAND = randomBetween(117, 155);
 
   const attackStage =
     pokemon.statStages[isPhysical ? "attack" : "specialAtt"] ?? 0;

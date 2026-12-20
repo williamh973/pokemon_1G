@@ -1,10 +1,12 @@
 import { generatePokemon } from "../../logic/gameplay/encounters/generatePokemon.gameplay.js";
 import { OP_CONFIG_DATABASE } from "../../shareds/character/op/op.database.js";
 import { POKEDEX_DATABASE } from "../../shareds/pokedex/pokedex.database.js";
+import { SPECIES_DATABASE } from "../../shareds/pokemon/species/species.database.js";
 import {
   getSpawnAroundPlayer,
   spawnOP,
 } from "../../shareds/utils/character/op/spawnOverworldPokemon.utils.js";
+import { randomBetween } from "../../shareds/utils/math/math.utils.js";
 
 export class EncounterManager {
   tryDoWildEncounter(game, tile, timeManager) {
@@ -47,9 +49,11 @@ export class EncounterManager {
     // dev only
 
     const pokemonTest = {
-      id: POKEDEX_DATABASE[155].id,
-      level: 5,
+      id: POKEDEX_DATABASE[Math.floor(Math.random() * 155)].id,
+      level: Math.floor(randomBetween(20, 50)),
     };
+
+    console.log("pokemonTest : ", pokemonTest);
     game.player.party.slots = [];
     game.player.party.initSlots();
     game.player.party.addPokemonToFirstEmptySlot(
@@ -59,8 +63,8 @@ export class EncounterManager {
     //
 
     const wildPokemon = {
-      id: POKEDEX_DATABASE[155].id, // - 1
-      level: 5,
+      id: POKEDEX_DATABASE[Math.floor(Math.random() * 155)].id,
+      level: Math.floor(randomBetween(20, 50)),
     };
 
     const BATTLE_TYPES = {

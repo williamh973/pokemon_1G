@@ -31,7 +31,6 @@ export const PARAS_SPECIES = {
       { level: 1, move: MOVES_DATABASE.scratch },
       { level: 13, move: MOVES_DATABASE.stunSpore },
       { level: 20, move: MOVES_DATABASE.leechLife },
-      { level: 27, move: MOVES_DATABASE.spore },
       { level: 34, move: MOVES_DATABASE.slash },
       { level: 41, move: MOVES_DATABASE.growth },
     ],

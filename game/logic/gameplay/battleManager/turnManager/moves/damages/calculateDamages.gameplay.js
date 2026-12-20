@@ -43,8 +43,6 @@ export const calculateMoveDamages = (turnManager, action, CC, weather) => {
     damages = target.stats.hp;
   }
 
-  damages = 3; // ONLY DEV
-
   return {
     basicDamage: getBasicDamages,
     variableDamage: getSpecialDamages,

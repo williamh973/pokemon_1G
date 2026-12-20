@@ -13,7 +13,7 @@ const canTargetAlteredStatus = (
 ) => {
   return (
     (moveEffect?.type === "STATUS" ||
-      moveEffectsContainStatusType.length > 0) &&
+      moveEffectsContainStatusType?.length > 0) &&
     target.status === POKEMON_STATUS.NONE
   );
 };

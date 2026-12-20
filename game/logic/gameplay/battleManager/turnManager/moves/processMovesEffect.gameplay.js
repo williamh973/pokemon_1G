@@ -7,13 +7,12 @@ import { handlerConfusionEffectDialogs } from "../handlerDialogs/moves/handlerCo
 import { handlerDrainEffectDialogs } from "../handlerDialogs/moves/handlerDrainEffectDialogs.gameplay.js";
 import { handlerFocusEnergyEffectDialogs } from "../handlerDialogs/moves/handlerFocusEnergyEffectDialogs.gameplay.js";
 import { handlerTeamProtectDialogs } from "../handlerDialogs/moves/handlerTeamProtectDialogs.gameplay.js";
-import { TURN_STATES } from "../states/turnManager.states.js";
 import { applyMoveEffect } from "./applyMoveEffect.gameplay.js";
 import { processMoveConsequence } from "./processMoveConsequence.gameplay.js";
 
 export const processMovesEffect = (
   turnManager,
-  moveDamagesResult,
+  applyMoveDamageResult,
   action,
   sequence
 ) => {
@@ -21,7 +20,13 @@ export const processMovesEffect = (
 
   const target = action.target;
   const move = action.move;
+
+  const { moveDamagesResult, efficiency } = applyMoveDamageResult;
+
+  if (efficiency === 0) return false;
+
   const damages = moveDamagesResult.damages;
+
   const moveEffectResult = applyMoveEffect(damages, action, sequence);
 
   if (move.effect?.type === "STAT_STAGE" && moveEffectResult === null) {

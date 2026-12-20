@@ -30,11 +30,9 @@ export const POLIWAG_SPECIES = {
     levelUp: [
       { level: 1, move: MOVES_DATABASE.bubble },
       { level: 7, move: MOVES_DATABASE.hypnosis },
-      { level: 13, move: MOVES_DATABASE.waterGun },
+      { level: 13, move: MOVES_DATABASE.watergun },
       { level: 19, move: MOVES_DATABASE.doubleSlap },
-      { level: 25, move: MOVES_DATABASE.rainDance },
       { level: 31, move: MOVES_DATABASE.bodySlam },
-      { level: 37, move: MOVES_DATABASE.bellyDrum },
       { level: 43, move: MOVES_DATABASE.hydroPump },
     ],
     tmhm: [

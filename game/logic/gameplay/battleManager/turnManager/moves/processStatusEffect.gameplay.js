@@ -3,6 +3,7 @@ import { randomBetween } from "../../../../../shareds/utils/math/math.utils.js";
 import { POKEMON_STATUS } from "../../../pokemon/status/pokemonStatus.state.js";
 import { handlerStatusEffectDialogs } from "../handlerDialogs/status/handlerStatusEffectDialogs.gameplay.js";
 import { applyStatusEffect } from "./applyStatusEffect.gameplay.js";
+import { calculateType } from "./damages/basical/formulas/calculateType.gameplay.js";
 
 export const processStatusEffect = (turnManager, sequence, action) => {
   if (turnManager.isStatusEffectProcessed) return false;
@@ -12,6 +13,12 @@ export const processStatusEffect = (turnManager, sequence, action) => {
 
   const effectConsequence = moveEffect?.consequence;
   const target = moveEffect?.selfTarget ? action.pokemon : action.target;
+
+  const TYPE1 = calculateType(action, target.types[0]);
+  const TYPE2 = calculateType(action, target.types[1]);
+  const efficiency = TYPE1 * TYPE2;
+
+  if (efficiency === 0) return false;
 
   const statusEffectResult = applyStatusEffect(
     moveEffect,

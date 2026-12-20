@@ -150,8 +150,14 @@ export const POKEDEX_DATABASE = [
     desc: "Sa carapace s’est renforcée avec l’âge. Il utilise des attaques d’eau puissantes et rapides. Fidèle et protecteur envers ses alliés.",
     img: "pokemon008Img",
     cry: "pokemon008Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: charizardPrint,
+    animations: {
+      idle: {
+        front: "wartortle_front_idle",
+        back: "wartortle_back_idle",
+      },
+    },
   },
   {
     id: "blastoise",
@@ -163,8 +169,14 @@ export const POKEDEX_DATABASE = [
     desc: "Ses canons d’eau tirent des jets à grande pression. Il détruit des obstacles massifs et protège ses alliés. Sa puissance est redoutée dans toutes les batailles.",
     img: "pokemon009Img",
     cry: "pokemon009Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: charizardPrint,
+    animations: {
+      idle: {
+        front: "blastoise_front_idle",
+        back: "blastoise_back_idle",
+      },
+    },
   },
   {
     id: "caterpie",
@@ -214,8 +226,8 @@ export const POKEDEX_DATABASE = [
     desc: "Ses grandes ailes colorées lui permettent de voler gracieusement. Il fend l’air avec agilité et esquive aisément ses ennemis. Sa beauté attire souvent l’attention.",
     img: "pokemon012Img",
     cry: "pokemon012Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [kantoRoute1.worldMap],
+    print: bulbasaurPrint,
     animations: {
       idle: {
         front: "butterfree_front_idle",
@@ -233,8 +245,14 @@ export const POKEDEX_DATABASE = [
     desc: "Ce petit Pokémon pique avec ses épines quand on l’approche. Il explore sans cesse la végétation. Sa vitesse surprend souvent ses ennemis.",
     img: "pokemon013Img",
     cry: "pokemon013Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "weedle_front_idle",
+        back: "weedle_back_idle",
+      },
+    },
   },
   {
     id: "kakuna",
@@ -246,8 +264,14 @@ export const POKEDEX_DATABASE = [
     desc: "Son corps est couvert d’épines tranchantes. Il peut se défendre avec rapidité. Il se déplace agilement sur le terrain herbeux.",
     img: "pokemon014Img",
     cry: "pokemon014Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "kakuna_front_idle",
+        back: "kakuna_back_idle",
+      },
+    },
   },
   {
     id: "beedrill",
@@ -259,8 +283,14 @@ export const POKEDEX_DATABASE = [
     desc: "Rapide et dangereux, il attaque avec ses dards. Il chasse en essaim et submerge ses proies par le nombre. Il inspire la peur dans les hautes herbes.",
     img: "pokemon015Img",
     cry: "pokemon015Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "beedrill_front_idle",
+        back: "beedrill_back_idle",
+      },
+    },
   },
   {
     id: "pidgey",
@@ -271,6 +301,7 @@ export const POKEDEX_DATABASE = [
     weight: "1.8",
     desc: "Ce petit oiseau vole avec\nhabileté dans le ciel. Il\nobserve le sol à la recher-\nche de graines et d’insec-\ntes. Agile, il peut éviter\nla majorité des attaques.",
     img: "pokemon015Img",
+    cry: "pokemon015Cry",
     worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
     print: bulbasaurPrint,
     animations: {
@@ -290,8 +321,14 @@ export const POKEDEX_DATABASE = [
     desc: "Plus grand et plus fort que Roucool, il fend l’air à grande vitesse. Il harcèle ses adversaires avec des attaques rapides. Son cri perce les oreilles.",
     img: "pokemon017Img",
     cry: "pokemon017Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "pidgeotto_front_idle",
+        back: "pidgeotto_back_idle",
+      },
+    },
   },
   {
     id: "pidgeot",
@@ -303,8 +340,14 @@ export const POKEDEX_DATABASE = [
     desc: "Son envergure est imposante et ses serres très puissantes. Il domine le ciel et attaque sans relâche. Ce Pokémon ne recule devant rien.",
     img: "pokemon018Img",
     cry: "pokemon018Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "pidgeot_front_idle",
+        back: "pidgeot_back_idle",
+      },
+    },
   },
   {
     id: "rattata",
@@ -335,8 +378,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il a des incisives très puissantes. Il est capable de ronger des objets très durs. Sa vitesse et son agressivité sont redoutables.",
     img: "pokemon020Img",
     cry: "pokemon020Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "raticate_front_idle",
+        back: "raticate_back_idle",
+      },
+    },
   },
   {
     id: "spearow",
@@ -348,8 +397,14 @@ export const POKEDEX_DATABASE = [
     desc: "Petit mais courageux, il attaque en piqué. Il vit en petites bandes et se nourrit de graines. Agile et rapide, il échappe facilement aux prédateurs.",
     img: "pokemon021Img",
     cry: "pokemon021Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "spearow_front_idle",
+        back: "spearow_back_idle",
+      },
+    },
   },
   {
     id: "fearow",
@@ -361,8 +416,14 @@ export const POKEDEX_DATABASE = [
     desc: "Sa vision perçante lui permet de repérer les proies de très loin. Il attaque avec des coups rapides de bec et de serres. Agile et stratégique, il chasse en solitaire.",
     img: "pokemon022Img",
     cry: "pokemon022Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "fearow_front_idle",
+        back: "fearow_back_idle",
+      },
+    },
   },
   {
     id: "ekans",
@@ -374,8 +435,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il attaque en sifflant et en enroulant sa proie. Il est prudent et préfère se cacher dans l’herbe. Ses yeux rouges font peur aux adversaires.",
     img: "pokemon023Img",
     cry: "pokemon023Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "ekans_front_idle",
+        back: "ekans_back_idle",
+      },
+    },
   },
   {
     id: "arbok",
@@ -387,8 +454,14 @@ export const POKEDEX_DATABASE = [
     desc: "Sa morsure est redoutable et il est très territorial. Le dessin sur son ventre effraie ses ennemis. Il se déplace silencieusement dans les herbes.",
     img: "pokemon024Img",
     cry: "pokemon024Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "arbok_front_idle",
+        back: "arbok_back_idle",
+      },
+    },
   },
   {
     id: "pikachu",
@@ -419,8 +492,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il libère de puissantes décharges électriques. Sa queue sert aussi d’antenne pour se repérer. Redoutable en combat, il maîtrise parfaitement l’électricité.",
     img: "pokemon026Img",
     cry: "pokemon026Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "raichu_front_idle",
+        back: "raichu_back_idle",
+      },
+    },
   },
   {
     id: "sandshrew",
@@ -432,8 +511,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il vit dans le désert et creuse des terriers. Ses griffes sont puissantes pour creuser ou attaquer. Craintif, il se protège rapidement.",
     img: "pokemon027Img",
     cry: "pokemon027Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "sandshrew_front_idle",
+        back: "sandshrew_back_idle",
+      },
+    },
   },
   {
     id: "sandslash",
@@ -445,8 +530,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il creuse des tunnels avec aisance. Il attaque en surgissant de terre. Très territorial, il protège son domaine contre tout intrus.",
     img: "pokemon028Img",
     cry: "pokemon028Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "sandslash_front_idle",
+        back: "sandslash_back_idle",
+      },
+    },
   },
   {
     id: "nidoranf",
@@ -458,8 +549,14 @@ export const POKEDEX_DATABASE = [
     desc: "Petit et agile, il attaque avec ses piquants. Il vit en groupes et se protège mutuellement. Ses attaques sont précises mais pas très puissantes.",
     img: "pokemon029Img",
     cry: "pokemon029Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "nidoranf_front_idle",
+        back: "nidoranf_back_idle",
+      },
+    },
   },
   {
     id: "nidorina",
@@ -471,8 +568,14 @@ export const POKEDEX_DATABASE = [
     desc: "Elle est plus forte et rapide que Nidoran♀. Elle utilise ses cornes pour attaquer efficacement. Protégée et prudente, elle évite les dangers.",
     img: "pokemon030Img",
     cry: "pokemon030Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "nidorina_front_idle",
+        back: "nidorina_back_idle",
+      },
+    },
   },
   {
     id: "nidoqueen",
@@ -484,8 +587,14 @@ export const POKEDEX_DATABASE = [
     desc: "Puissante et protectrice, elle maîtrise parfaitement ses attaques. Son corps est recouvert d’une carapace solide. Redoutable contre tout adversaire.",
     img: "pokemon031Img",
     cry: "pokemon031Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "nidoqueen_front_idle",
+        back: "nidoqueen_back_idle",
+      },
+    },
   },
   {
     id: "nidoranm",
@@ -497,8 +606,14 @@ export const POKEDEX_DATABASE = [
     desc: "Agressif et rapide, il utilise ses cornes pour se défendre. Il est souvent seul et patrouille son territoire. Ses attaques sont rapides et précises.",
     img: "pokemon032Img",
     cry: "pokemon032Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "nidoranm_front_idle",
+        back: "nidoranm_back_idle",
+      },
+    },
   },
   {
     id: "nidorino",
@@ -510,8 +625,14 @@ export const POKEDEX_DATABASE = [
     desc: "Plus rapide et plus agressif que Nidoran♂. Il attaque sans hésitation pour protéger son territoire. Ses cornes sont redoutables.",
     img: "pokemon033Img",
     cry: "pokemon033Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "nidorino_front_idle",
+        back: "nidorino_back_idle",
+      },
+    },
   },
   {
     id: "nidoking",
@@ -523,8 +644,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il est puissant et impressionne par sa force. Ses attaques de poison sont redoutables. Roi de son territoire, il inspire respect et crainte.",
     img: "pokemon034Img",
     cry: "pokemon034Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "nidoking_front_idle",
+        back: "nidoking_back_idle",
+      },
+    },
   },
   {
     id: "clefairy",
@@ -536,11 +663,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il adore chanter et danser. Ses mains sont sensibles et agiles. Il attire les Pokémon et les humains par sa gentillesse.",
     img: "pokemon035Img",
     cry: "pokemon035Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "clefairy_front_idle",
+        back: "clefairy_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "clefable",
     no: "036",
     name: "MELODELFE",
     category: "Étoile",
@@ -549,11 +682,17 @@ export const POKEDEX_DATABASE = [
     desc: "Élégant et gracieux, il utilise ses pouvoirs pour protéger ses alliés. Son chant apaise ceux qui l’entourent. Très intelligent et sensible.",
     img: "pokemon036Img",
     cry: "pokemon036Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "clefable_front_idle",
+        back: "clefable_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "vulpix",
     no: "037",
     name: "GOUPIX",
     category: "Renard",
@@ -562,11 +701,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il a une queue magnifique et peut lancer des flammes de petite intensité. Rusé et agile, il aime explorer son environnement. Ses flammes sont un avertissement pour les intrus.",
     img: "pokemon037Img",
     cry: "pokemon037Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "vulpix_front_idle",
+        back: "vulpix_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "ninetales",
     no: "038",
     name: "FEUNARD",
     category: "Renard",
@@ -575,11 +720,17 @@ export const POKEDEX_DATABASE = [
     desc: "Majestueux et puissant, il peut maîtriser des flammes très fortes. Intelligent et rapide, il élabore des stratégies pour se défendre. Il inspire la crainte grâce à sa vitesse et sa puissance.",
     img: "pokemon038Img",
     cry: "pokemon038Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "ninetales_front_idle",
+        back: "ninetales_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "jigglypuff",
     no: "039",
     name: "RONDOUDOU",
     category: "Boule",
@@ -588,11 +739,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il chante pour endormir ses ennemis. Il peut gonfler son corps pour se défendre. Il aime la compagnie et la musique.",
     img: "pokemon039Img",
     cry: "pokemon039Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "jigglypuff_front_idle",
+        back: "jigglypuff_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "wigglytuff",
     no: "040",
     name: "GRODOUDOU",
     category: "Boule",
@@ -601,8 +758,14 @@ export const POKEDEX_DATABASE = [
     desc: "Avec sa taille imposante, il intimide ses adversaires. Son chant puissant endort tout autour. Il aime la tranquillité et les câlins.",
     img: "pokemon040Img",
     cry: "pokemon040Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "wigglytuff_front_idle",
+        back: "wigglytuff_back_idle",
+      },
+    },
   },
   {
     id: "zubat",
@@ -624,7 +787,7 @@ export const POKEDEX_DATABASE = [
     },
   },
   {
-    id: "",
+    id: "golbat",
     no: "042",
     name: "NOSFERALTO",
     category: "Chauve-Souris",
@@ -633,11 +796,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il attaque en essaim et utilise l’écho pour localiser sa proie. Puissant et rapide, il est difficile à attraper. Il est craint par les autres Pokémon nocturnes.",
     img: "pokemon042Img",
     cry: "pokemon042Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "golbat_front_idle",
+        back: "golbat_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "oddish",
     no: "043",
     name: "MYSTHERBE",
     category: "Graine",
@@ -646,11 +815,17 @@ export const POKEDEX_DATABASE = [
     desc: "Sa tête est recouverte de feuilles et il peut libérer des spores toxiques. Il vit dans les forêts humides et ombragées. Sa patience est sa force.",
     img: "pokemon043Img",
     cry: "pokemon043Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "oddish_front_idle",
+        back: "oddish_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "gloom",
     no: "044",
     name: "ORTIDE",
     category: "Graine",
@@ -659,11 +834,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses pétales puissants attaquent lorsqu’il est menacé. Il absorbe la lumière du soleil pour se renforcer. Il est très stable et résistant.",
     img: "pokemon044Img",
     cry: "pokemon044Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "gloom_front_idle",
+        back: "gloom_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "vileplume",
     no: "045",
     name: "RAFFLESIA",
     category: "Graine",
@@ -672,11 +853,17 @@ export const POKEDEX_DATABASE = [
     desc: "Sa grande fleur diffuse une odeur nauséabonde pour éloigner les ennemis. Il attaque avec ses lianes massives. Il est lent mais très puissant.",
     img: "pokemon045Img",
     cry: "pokemon045Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "vileplume_front_idle",
+        back: "vileplume_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "paras",
     no: "046",
     name: "PARAS",
     category: "Champignon",
@@ -685,11 +872,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il est recouvert de champignons qui lui fournissent de l’énergie. Il attaque en piquant ses ennemis avec ses pattes. Il se déplace lentement mais sûrement.",
     img: "pokemon046Img",
     cry: "pokemon046Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "paras_front_idle",
+        back: "paras_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "parasect",
     no: "047",
     name: "PARASECT",
     category: "Champignon",
@@ -698,11 +891,17 @@ export const POKEDEX_DATABASE = [
     desc: "Le champignon sur son dos domine son corps. Il contrôle ce Pokémon avec ses spores. Très fort et résistant, il attaque rapidement quand il le faut.",
     img: "pokemon047Img",
     cry: "pokemon047Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "parasect_front_idle",
+        back: "parasect_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "venonat",
     no: "048",
     name: "MIMITOSS",
     category: "Insecte",
@@ -711,11 +910,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il est couvert de poils urticants et de spores toxiques. Il attaque en lançant des piqûres et des spores. Il est souvent mal vu par les autres Pokémon.",
     img: "pokemon048Img",
     cry: "pokemon048Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "venonat_front_idle",
+        back: "venonat_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "venomoth",
     no: "049",
     name: "AEROMITE",
     category: "Insecte",
@@ -724,11 +929,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses ailes lui permettent de voler avec précision. Il attaque avec des piqûres rapides et des spores. Très vif et difficile à toucher.",
     img: "pokemon049Img",
     cry: "pokemon049Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "venomoth_front_idle",
+        back: "venomoth_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "diglett",
     no: "050",
     name: "TAUPIQUEUR",
     category: "Taupe",
@@ -737,11 +948,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il creuse des tunnels pour se cacher ou surprendre ses ennemis. Ses griffes sont puissantes. Il est très prudent et stratégique.",
     img: "pokemon050Img",
     cry: "pokemon050Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "diglett_front_idle",
+        back: "diglett_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "dugtrio",
     no: "051",
     name: "TRIOPIKEUR",
     category: "Taupe",
@@ -750,11 +967,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il creuse rapidement pour attaquer ses adversaires. Puissant et agressif, il domine ses terriers. Ses attaques sont précises et rapides.",
     img: "pokemon051Img",
     cry: "pokemon051Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "dugtrio_front_idle",
+        back: "dugtrio_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "meowth",
     no: "052",
     name: "MIAOUSS",
     category: "Chat",
@@ -763,11 +986,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il adore l’or et chasse pour le collectionner. Agile et rusé, il peut grimper facilement. Il utilise ses griffes pour défendre ses trésors.",
     img: "pokemon052Img",
     cry: "pokemon052Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "meowth_front_idle",
+        back: "meowth_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "persian",
     no: "053",
     name: "PERSIAN",
     category: "Chat",
@@ -776,11 +1005,17 @@ export const POKEDEX_DATABASE = [
     desc: "Élégant et rapide, il attaque avec ses griffes tranchantes. Il protège son territoire avec fierté. Sa vitesse et sa souplesse sont redoutables.",
     img: "pokemon053Img",
     cry: "pokemon053Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "persian_front_idle",
+        back: "persian_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "psyduck",
     no: "054",
     name: "PSYKOKWAK",
     category: "Canard",
@@ -789,11 +1024,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il garde constamment la tête vide et souffre de maux de tête. Ses attaques sont imprévisibles. Sa maladresse le rend attachant mais dangereux en combat.",
     img: "pokemon054Img",
     cry: "pokemon054Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "psyduck_front_idle",
+        back: "psyduck_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "golduck",
     no: "055",
     name: "AKWAKWAK",
     category: "Canard",
@@ -802,11 +1043,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il attaque avec ses pouvoirs psychiques et ses attaques d’eau. Les maux de tête peuvent parfois le rendre incontrôlable. Intelligent et puissant, il reste imprévisible.",
     img: "pokemon055Img",
     cry: "pokemon055Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "golduck_front_idle",
+        back: "golduck_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "mankey",
     no: "056",
     name: "FEROSINGE",
     category: "Singe",
@@ -815,9 +1062,17 @@ export const POKEDEX_DATABASE = [
     desc: "Toujours prêt à se battre, il utilise ses poings pour attaquer. Il est agile et rapide. Son tempérament agressif peut lui causer des ennuis.",
     img: "pokemon056Img",
     cry: "pokemon056Cry",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "mankey_front_idle",
+        back: "mankey_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "primeape",
     no: "057",
     name: "COLOSSINGE",
     category: "Porsinge",
@@ -826,8 +1081,14 @@ export const POKEDEX_DATABASE = [
     desc: "Toujours furieux, il attaque sans réfléchir. Sa colère ne retombe jamais. Même inconscient, ses muscles restent tendus.",
     img: "pokemon057Img",
     cry: "pokemon057Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "primeape_front_idle",
+        back: "primeape_back_idle",
+      },
+    },
   },
   {
     id: "growlithe",
@@ -839,8 +1100,14 @@ export const POKEDEX_DATABASE = [
     desc: "Fidèle et courageux, il protège son dresseur à tout prix. Son odorat est extrêmement développé. Il aboie pour intimider ses ennemis.",
     img: "pokemon058Img",
     cry: "pokemon058Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "growlithe_front_idle",
+        back: "growlithe_back_idle",
+      },
+    },
   },
   {
     id: "arcanine",
@@ -852,11 +1119,17 @@ export const POKEDEX_DATABASE = [
     desc: "Sa vitesse est impressionnante. Il parcourt de longues distances en peu de temps. Ce Pokémon inspire le respect et l’admiration.",
     img: "pokemon059Img",
     cry: "pokemon059Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "arcanine_front_idle",
+        back: "arcanine_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "poliwag",
     no: "060",
     name: "PTITARD",
     category: "Têtard",
@@ -865,11 +1138,17 @@ export const POKEDEX_DATABASE = [
     desc: "Sa spirale ventrale est un organe interne visible. Il nage très bien malgré ses petites pattes. Il préfère vivre près de l’eau.",
     img: "pokemon060Img",
     cry: "pokemon060Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "poliwag_front_idle",
+        back: "poliwag_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "poliwhirl",
     no: "061",
     name: "TETARTE",
     category: "Têtard",
@@ -878,11 +1157,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses membres se sont développés pour le combat. Il peut vivre aussi bien sur terre que dans l’eau. Il est très résistant.",
     img: "pokemon061Img",
     cry: "pokemon061Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "poliwhirl_front_idle",
+        back: "poliwhirl_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "poliwrath",
     no: "062",
     name: "TARTARD",
     category: "Têtard",
@@ -891,11 +1176,17 @@ export const POKEDEX_DATABASE = [
     desc: "Expert en arts martiaux aquatiques, il frappe rapidement. Ses muscles sont extrêmement développés. Il excelle en combat rapproché.",
     img: "pokemon062Img",
     cry: "pokemon062Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "poliwrath_front_idle",
+        back: "poliwrath_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "abra",
     no: "063",
     name: "ABRA",
     category: "Psy",
@@ -904,11 +1195,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il dort presque en permanence. Même endormi, il peut se téléporter pour fuir le danger. Il est difficile à attraper.",
     img: "pokemon063Img",
     cry: "pokemon063Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "abra_front_idle",
+        back: "abra_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "kadabra",
     no: "064",
     name: "KADABRA",
     category: "Psy",
@@ -917,11 +1214,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses pouvoirs psychiques se sont développés. Il attaque avec des ondes mentales puissantes. Sa cuillère amplifie ses capacités.",
     img: "pokemon064Img",
     cry: "pokemon064Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "kadabra_front_idle",
+        back: "kadabra_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "alakazam",
     no: "065",
     name: "ALAKAZAM",
     category: "Psy",
@@ -930,11 +1233,17 @@ export const POKEDEX_DATABASE = [
     desc: "Son intelligence dépasse celle d’un superordinateur. Il anticipe les attaques ennemies. Sa mémoire est infaillible.",
     img: "pokemon065Img",
     cry: "pokemon065Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "alakazam_front_idle",
+        back: "alakazam_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "machop",
     no: "066",
     name: "MACHOC",
     category: "Colosse",
@@ -943,11 +1252,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il s’entraîne sans relâche pour devenir plus fort. Son corps est déjà très robuste. Il adore tester sa force.",
     img: "pokemon066Img",
     cry: "pokemon066Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "machop_front_idle",
+        back: "machop_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "machoke",
     no: "067",
     name: "MACHOPEUR",
     category: "Colosse",
@@ -956,11 +1271,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses muscles sont extrêmement puissants. Il peut soulever des objets très lourds. Il aime les combats équitables.",
     img: "pokemon067Img",
     cry: "pokemon067Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "machoke_front_idle",
+        back: "machoke_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "machamp",
     no: "068",
     name: "MACKOGNEUR",
     category: "Colosse",
@@ -969,11 +1290,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il maîtrise toutes les techniques de combat. Ses quatre bras attaquent sans relâche. Il est craint par tous les combattants.",
     img: "pokemon068Img",
     cry: "pokemon068Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "machamp_front_idle",
+        back: "machamp_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "bellsprout",
     no: "069",
     name: "CHETIFLOR",
     category: "Fleur",
@@ -982,11 +1309,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il se nourrit de petits insectes. Sa liane est très flexible. Il préfère les zones humides et ensoleillées.",
     img: "pokemon069Img",
     cry: "pokemon069Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "bellsprout_front_idle",
+        back: "bellsprout_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "weepinbell",
     no: "070",
     name: "BOUSTIFLOR",
     category: "Carnivore",
@@ -995,11 +1328,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il piège ses proies avec sa bouche béante. Ses attaques sont rapides et imprévisibles. Il est difficile à approcher.",
     img: "pokemon070Img",
     cry: "pokemon070Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "weepinbell_front_idle",
+        back: "weepinbell_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "victreebel",
     no: "071",
     name: "EMPIFLOR",
     category: "Carnivore",
@@ -1008,11 +1347,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il avale ses proies entières. Ses lianes sont tranchantes. Une fois attrapé, il est presque impossible de s’échapper.",
     img: "pokemon071Img",
     cry: "pokemon071Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "victreebel_front_idle",
+        back: "victreebel_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "tentacool",
     no: "072",
     name: "TENTACOOL",
     category: "Mollusque",
@@ -1021,11 +1366,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il flotte dans les mers peu profondes. Ses tentacules sont venimeux. Il est souvent confondu avec une méduse.",
     img: "pokemon072Img",
     cry: "pokemon072Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "tentacool_front_idle",
+        back: "tentacool_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "tentacruel",
     no: "073",
     name: "TENTACRUEL",
     category: "Mollusque",
@@ -1034,8 +1385,14 @@ export const POKEDEX_DATABASE = [
     desc: "Ses tentacules sont extrêmement puissants. Il attaque les navires imprudents. Très intelligent, il chasse en stratégie.",
     img: "pokemon073Img",
     cry: "pokemon073Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "tentacruel_front_idle",
+        back: "tentacruel_back_idle",
+      },
+    },
   },
   {
     id: "geodude",
@@ -1056,7 +1413,7 @@ export const POKEDEX_DATABASE = [
     },
   },
   {
-    id: "",
+    id: "graveler",
     no: "075",
     name: "GRAVALANCH",
     category: "Roche",
@@ -1065,8 +1422,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il dévale les montagnes en roulant. Il détruit tout sur son passage. Son corps devient de plus en plus solide.",
     img: "pokemon075Img",
     cry: "pokemon075Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "graveler_front_idle",
+        back: "graveler_back_idle",
+      },
+    },
   },
   {
     id: "golem",
@@ -1078,11 +1441,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il s’enroule et se laisse rouler comme un boulet. Son corps est aussi dur que l’acier. Il est presque indestructible.",
     img: "pokemon076Img",
     cry: "pokemon076Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "golem_front_idle",
+        back: "golem_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "ponyta",
     no: "077",
     name: "PONYTA",
     category: "Cheval Feu",
@@ -1091,11 +1460,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il galope à grande vitesse. Ses flammes ne brûlent que ses ennemis. Il est très méfiant envers les étrangers.",
     img: "pokemon077Img",
     cry: "pokemon077Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "ponyta_front_idle",
+        back: "ponyta_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "rapidash",
     no: "078",
     name: "GALOPA",
     category: "Cheval Feu",
@@ -1104,11 +1479,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il court plus vite qu’une voiture. Sa crinière enflammée est impressionnante. Il aime les grandes plaines.",
     img: "pokemon078Img",
     cry: "pokemon078Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "rapidash_front_idle",
+        back: "rapidash_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "slowpoke",
     no: "079",
     name: "RAMOLOSS",
     category: "Crétin",
@@ -1117,11 +1498,17 @@ export const POKEDEX_DATABASE = [
     desc: "Très lent, il ne ressent la douleur qu’après un long moment. Il pêche en laissant tremper sa queue. Son air absent est trompeur.",
     img: "pokemon079Img",
     cry: "pokemon079Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "slowpoke_front_idle",
+        back: "slowpoke_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "slowbro",
     no: "080",
     name: "FLAGADOSS",
     category: "Symbiose",
@@ -1130,11 +1517,17 @@ export const POKEDEX_DATABASE = [
     desc: "L’interaction avec le Kokiyas a éveillé son intelligence. Il est maintenant capable d’utiliser de puissants pouvoirs psychiques.",
     img: "pokemon080Img",
     cry: "pokemon080Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "slowbro_front_idle",
+        back: "slowbro_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "magnemite",
     no: "081",
     name: "MAGNETI",
     category: "Magnétique",
@@ -1143,11 +1536,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il flotte en utilisant le magnétisme. Il se colle aux lignes électriques. Il émet de faibles ondes magnétiques.",
     img: "pokemon081Img",
     cry: "pokemon081Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "magnemite_front_idle",
+        back: "magnemite_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "magneton",
     no: "082",
     name: "MAGNETON",
     category: "Magnétique",
@@ -1156,11 +1555,17 @@ export const POKEDEX_DATABASE = [
     desc: "Formé de trois Magnéti, il émet de puissantes ondes. Il perturbe les appareils électroniques. Il est instable par nature.",
     img: "pokemon082Img",
     cry: "pokemon082Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "magneton_front_idle",
+        back: "magneton_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "farfetchd",
     no: "083",
     name: "CANARTICHO",
     category: "Canard Fou",
@@ -1169,11 +1574,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il se bat avec un poireau. Cet objet améliore ses attaques. Il est rare et difficile à trouver.",
     img: "pokemon083Img",
     cry: "pokemon083Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "farfetchd_front_idle",
+        back: "farfetchd_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "doduo",
     no: "084",
     name: "DODUO",
     category: "Duoiseau",
@@ -1182,11 +1593,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses deux têtes pensent indépendamment. Il court très vite. Il fuit plutôt que voler.",
     img: "pokemon084Img",
     cry: "pokemon084Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "doduo_front_idle",
+        back: "doduo_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "dodrio",
     no: "085",
     name: "DODRIO",
     category: "Trioiseau",
@@ -1195,11 +1612,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses trois têtes attaquent à tour de rôle. Il est extrêmement agressif. Sa vitesse est impressionnante.",
     img: "pokemon085Img",
     cry: "pokemon085Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "dodrio_front_idle",
+        back: "dodrio_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "seel",
     no: "086",
     name: "OTARIA",
     category: "Otarie",
@@ -1208,11 +1631,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il adore les eaux froides. Son épaisse couche de graisse le protège. Il nage avec élégance.",
     img: "pokemon086Img",
     cry: "pokemon086Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "seel_front_idle",
+        back: "seel_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "dewgong",
     no: "087",
     name: "LAMANTINE",
     category: "Otarie",
@@ -1221,11 +1650,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il nage gracieusement dans les eaux glacées. Sa corne est très dure. Il protège les siens avec calme.",
     img: "pokemon087Img",
     cry: "pokemon087Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "dewgong_front_idle",
+        back: "dewgong_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "grimer",
     no: "088",
     name: "TADMORV",
     category: "Dégueu",
@@ -1234,11 +1669,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il se nourrit de déchets toxiques. Son corps est composé de boue polluée. Il dégage une odeur insupportable.",
     img: "pokemon088Img",
     cry: "pokemon088Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "grimer_front_idle",
+        back: "grimer_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "muk",
     no: "089",
     name: "GROTADMORV",
     category: "Dégueu",
@@ -1247,11 +1688,17 @@ export const POKEDEX_DATABASE = [
     desc: "Encore plus toxique, il est extrêmement dangereux. Le simple contact est fatal. Il contamine tout ce qu’il touche.",
     img: "pokemon089Img",
     cry: "pokemon089Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "muk_front_idle",
+        back: "muk_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "shellder",
     no: "090",
     name: "KOKIYAS",
     category: "Bivalve",
@@ -1260,11 +1707,17 @@ export const POKEDEX_DATABASE = [
     desc: "Sa coquille est très résistante. Il se protège en se refermant. Il utilise sa langue pour attaquer.",
     img: "pokemon090Img",
     cry: "pokemon090Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "shellder_front_idle",
+        back: "shellder_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "cloyster",
     no: "091",
     name: "CRUSTABRI",
     category: "Bivalve",
@@ -1273,11 +1726,17 @@ export const POKEDEX_DATABASE = [
     desc: "Sa coquille est plus dure que le diamant. Il attaque en libérant des pics glacés. Il est très agressif.",
     img: "pokemon091Img",
     cry: "pokemon091Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "cloyster_front_idle",
+        back: "cloyster_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "gastly",
     no: "092",
     name: "FANTOMINUS",
     category: "Gaz",
@@ -1286,11 +1745,17 @@ export const POKEDEX_DATABASE = [
     desc: "Composé de gaz toxique, il effraie ses ennemis. Il se cache dans l’ombre. Il adore jouer des tours.",
     img: "pokemon092Img",
     cry: "pokemon092Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "gastly_front_idle",
+        back: "gastly_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "haunter",
     no: "093",
     name: "SPECTRUM",
     category: "Gaz",
@@ -1299,11 +1764,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il se faufile dans les murs. Il observe ses proies avant d’attaquer. Son regard glace le sang.",
     img: "pokemon093Img",
     cry: "pokemon093Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "haunter_front_idle",
+        back: "haunter_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "gengar",
     no: "094",
     name: "ECTOPLASMA",
     category: "Ombre",
@@ -1312,8 +1783,14 @@ export const POKEDEX_DATABASE = [
     desc: "Il se cache dans l’ombre des gens. Il attaque en aspirant l’énergie vitale. Son rire est terrifiant.",
     img: "pokemon094Img",
     cry: "pokemon094Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "gengar_front_idle",
+        back: "gengar_back_idle",
+      },
+    },
   },
   {
     id: "onix",
@@ -1335,7 +1812,7 @@ export const POKEDEX_DATABASE = [
     },
   },
   {
-    id: "",
+    id: "drowzee",
     no: "096",
     name: "SOPORIFIK",
     category: "Hypnose",
@@ -1344,11 +1821,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il endort ses ennemis grâce à son pendule. Il se nourrit de rêves. Il est surtout actif la nuit.",
     img: "pokemon096Img",
     cry: "pokemon096Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "drowzee_front_idle",
+        back: "drowzee_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "hypno",
     no: "097",
     name: "HYPNOMADE",
     category: "Hypnose",
@@ -1357,11 +1840,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il contrôle totalement l’esprit de ses victimes. Son regard est hypnotique. Il manipule les rêves à volonté.",
     img: "pokemon097Img",
     cry: "pokemon097Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "hypno_front_idle",
+        back: "hypno_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "krabby",
     no: "098",
     name: "KRABBY",
     category: "Doux Crabe",
@@ -1370,11 +1859,17 @@ export const POKEDEX_DATABASE = [
     desc: "Ses pinces sont puissantes malgré sa petite taille. Il vit sur les plages. Il se défend férocement.",
     img: "pokemon098Img",
     cry: "pokemon098Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "krabby_front_idle",
+        back: "krabby_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "kingler",
     no: "099",
     name: "KRABBOSS",
     category: "Pince",
@@ -1383,11 +1878,17 @@ export const POKEDEX_DATABASE = [
     desc: "Sa pince géante est dévastatrice. Il domine les plages. Peu d’ennemis osent l’affronter.",
     img: "pokemon099Img",
     cry: "pokemon099Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "kingler_front_idle",
+        back: "kingler_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "voltorb",
     no: "100",
     name: "VOLTORBE",
     category: "Balle",
@@ -1396,11 +1897,17 @@ export const POKEDEX_DATABASE = [
     desc: "Il ressemble à une Poké Ball. Il explose au moindre choc. Il est souvent confondu avec un objet.",
     img: "pokemon100Img",
     cry: "pokemon100Cry",
-    area: ["KANTO_ROUTE_1"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "voltorb_front_idle",
+        back: "voltorb_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "electrode",
     no: "101",
     name: "ELECTRODE",
     category: "Balle",
@@ -1410,10 +1917,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon101Img",
     cry: "pokemon101Cry",
     area: ["KANTO_CENTRALE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "electrode_front_idle",
+        back: "electrode_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "exeggcute",
     no: "102",
     name: "NOEUNOEUF",
     category: "Œuf",
@@ -1423,10 +1937,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon102Img",
     cry: "pokemon102Cry",
     area: ["KANTO_SAFARI"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "exeggcute_front_idle",
+        back: "exeggcute_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "exeggutor",
     no: "103",
     name: "NOADKOKO",
     category: "Fruitpalme",
@@ -1436,10 +1957,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon103Img",
     cry: "pokemon103Cry",
     area: ["KANTO_SAFARI"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "exeggutor_front_idle",
+        back: "exeggutor_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "cubone",
     no: "104",
     name: "OSSELAIT",
     category: "Solitaire",
@@ -1449,10 +1977,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon104Img",
     cry: "pokemon104Cry",
     area: ["KANTO_LAVANVILLE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "cubone_front_idle",
+        back: "cubone_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "marowak",
     no: "105",
     name: "OSSATUEUR",
     category: "Gard'Os",
@@ -1462,10 +1997,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon105Img",
     cry: "pokemon105Cry",
     area: ["KANTO_LAVANVILLE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "marowak_front_idle",
+        back: "marowak_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "hitmonlee",
     no: "106",
     name: "KICKLEE",
     category: "Latteur",
@@ -1475,10 +2017,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon106Img",
     cry: "pokemon106Cry",
     area: ["KANTO_DOJO"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "hitmonlee_front_idle",
+        back: "hitmonlee_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "hitmonchan",
     no: "107",
     name: "TYGNON",
     category: "Puncheur",
@@ -1488,10 +2037,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon107Img",
     cry: "pokemon107Cry",
     area: ["KANTO_DOJO"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "hitmonchan_front_idle",
+        back: "hitmonchan_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "lickitung",
     no: "108",
     name: "EXCELANGUE",
     category: "Lécheur",
@@ -1501,10 +2057,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon108Img",
     cry: "pokemon108Cry",
     area: ["KANTO_ROUTE_18"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "lickitung_front_idle",
+        back: "lickitung_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "koffing",
     no: "109",
     name: "SMOGO",
     category: "Gaz",
@@ -1514,10 +2077,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon109Img",
     cry: "pokemon109Cry",
     area: ["KANTO_USINE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "koffing_front_idle",
+        back: "koffing_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "weezing",
     no: "110",
     name: "SMOGOGO",
     category: "Gaz",
@@ -1527,7 +2097,14 @@ export const POKEDEX_DATABASE = [
     img: "pokemon110Img",
     cry: "pokemon110Cry",
     area: ["KANTO_USINE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "weezing_front_idle",
+        back: "weezing_back_idle",
+      },
+    },
   },
   {
     id: "rhyhorn",
@@ -1549,7 +2126,7 @@ export const POKEDEX_DATABASE = [
     },
   },
   {
-    id: "",
+    id: "rhydon",
     no: "112",
     name: "RHINOFEROS",
     category: "Perceur",
@@ -1559,10 +2136,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon112Img",
     cry: "pokemon112Cry",
     area: ["KANTO_SAFARI"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "rhydon_front_idle",
+        back: "rhydon_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "chansey",
     no: "113",
     name: "LEVEINARD",
     category: "Œuf",
@@ -1572,10 +2156,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon113Img",
     cry: "pokemon113Cry",
     area: ["KANTO_SAFARI"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "chansey_front_idle",
+        back: "chansey_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "tangela",
     no: "114",
     name: "SAQUEDENEU",
     category: "Vigne",
@@ -1585,7 +2176,14 @@ export const POKEDEX_DATABASE = [
     img: "pokemon114Img",
     cry: "pokemon114Cry",
     area: ["KANTO_ROUTE_21"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "tangela_front_idle",
+        back: "tangela_back_idle",
+      },
+    },
   },
   {
     id: "kangaskhan",
@@ -1598,10 +2196,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon115Img",
     cry: "pokemon115Cry",
     area: ["KANTO_SAFARI"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "kangaskhan_front_idle",
+        back: "kangaskhan_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "horsea",
     no: "116",
     name: "HYPOTREMPE",
     category: "Dragon",
@@ -1611,10 +2216,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon116Img",
     cry: "pokemon116Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "horsea_front_idle",
+        back: "horsea_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "seadra",
     no: "117",
     name: "HYPOCEAN",
     category: "Dragon",
@@ -1624,10 +2236,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon117Img",
     cry: "pokemon117Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "seadra_front_idle",
+        back: "seadra_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "goldeen",
     no: "118",
     name: "POISSIRENE",
     category: "Poisson",
@@ -1637,10 +2256,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon118Img",
     cry: "pokemon118Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "goldeen_front_idle",
+        back: "goldeen_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "seaking",
     no: "119",
     name: "POISSOROY",
     category: "Poisson",
@@ -1650,10 +2276,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon119Img",
     cry: "pokemon119Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "seaking_front_idle",
+        back: "seaking_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "staryu",
     no: "120",
     name: "STARI",
     category: "Étoile",
@@ -1663,10 +2296,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon120Img",
     cry: "pokemon120Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "staryu_front_idle",
+        back: "staryu_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "starmie",
     no: "121",
     name: "STAROSS",
     category: "Mystérieux",
@@ -1676,10 +2316,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon121Img",
     cry: "pokemon121Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "starmie_front_idle",
+        back: "starmie_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "mrmime",
     no: "122",
     name: "M.MIME",
     category: "Bloqueur",
@@ -1689,7 +2336,14 @@ export const POKEDEX_DATABASE = [
     img: "pokemon122Img",
     cry: "pokemon122Cry",
     area: ["KANTO_ROUTE_2"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "mrmime_front_idle",
+        back: "mrmime_back_idle",
+      },
+    },
   },
   {
     id: "scyther",
@@ -1711,7 +2365,7 @@ export const POKEDEX_DATABASE = [
     },
   },
   {
-    id: "",
+    id: "jynx",
     no: "124",
     name: "LIPPOUTOU",
     category: "Humanoïde",
@@ -1721,10 +2375,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon124Img",
     cry: "pokemon124Cry",
     area: ["KANTO_CAVE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "jynx_front_idle",
+        back: "jynx_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "electabuzz",
     no: "125",
     name: "ELEKTEK",
     category: "Électrique",
@@ -1734,10 +2395,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon125Img",
     cry: "pokemon125Cry",
     area: ["KANTO_CENTRALE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "electabuzz_front_idle",
+        back: "electabuzz_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "magmar",
     no: "126",
     name: "MAGMAR",
     category: "Crache-Feu",
@@ -1747,10 +2415,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon126Img",
     cry: "pokemon126Cry",
     area: ["KANTO_VOLCAN"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "magmar_front_idle",
+        back: "magmar_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "pinsir",
     no: "127",
     name: "SCARABRUTE",
     category: "Scarabée",
@@ -1760,10 +2435,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon127Img",
     cry: "pokemon127Cry",
     area: ["KANTO_SAFARI"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "pinsir_front_idle",
+        back: "pinsir_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "tauros",
     no: "128",
     name: "TAUROS",
     category: "Buffle",
@@ -1773,7 +2455,14 @@ export const POKEDEX_DATABASE = [
     img: "pokemon128Img",
     cry: "pokemon128Cry",
     area: ["KANTO_SAFARI"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "tauros_front_idle",
+        back: "tauros_back_idle",
+      },
+    },
   },
   {
     id: "magikarp",
@@ -1813,7 +2502,7 @@ export const POKEDEX_DATABASE = [
     },
   },
   {
-    id: "",
+    id: "lapras",
     no: "131",
     name: "LOKHLASS",
     category: "Transport",
@@ -1823,10 +2512,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon131Img",
     cry: "pokemon131Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "lapras_front_idle",
+        back: "lapras_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "ditto",
     no: "132",
     name: "METAMORPH",
     category: "Morphing",
@@ -1836,10 +2532,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon132Img",
     cry: "pokemon132Cry",
     area: ["KANTO_ROUTE_13"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "ditto_front_idle",
+        back: "ditto_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "eevee",
     no: "133",
     name: "EVOLI",
     category: "Évolutif",
@@ -1849,10 +2552,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon133Img",
     cry: "pokemon133Cry",
     area: ["KANTO_CITY"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "eevee_front_idle",
+        back: "eevee_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "vaporeon",
     no: "134",
     name: "AQUALI",
     category: "Bulleur",
@@ -1862,10 +2572,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon134Img",
     cry: "pokemon134Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "vaporeon_front_idle",
+        back: "vaporeon_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "jolteon",
     no: "135",
     name: "VOLTALI",
     category: "Orage",
@@ -1875,10 +2592,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon135Img",
     cry: "pokemon135Cry",
     area: ["KANTO_CENTRALE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "jolteon_front_idle",
+        back: "jolteon_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "flareon",
     no: "136",
     name: "PYROLI",
     category: "Flamme",
@@ -1888,10 +2612,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon136Img",
     cry: "pokemon136Cry",
     area: ["KANTO_VOLCAN"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "flareon_front_idle",
+        back: "flareon_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "porygon",
     no: "137",
     name: "PORYGON",
     category: "Virtuel",
@@ -1901,10 +2632,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon137Img",
     cry: "pokemon137Cry",
     area: ["KANTO_LABO"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "porygon_front_idle",
+        back: "porygon_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "omanyte",
     no: "138",
     name: "AMONITA",
     category: "Spirale",
@@ -1914,10 +2652,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon138Img",
     cry: "pokemon138Cry",
     area: ["KANTO_CAVE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "omanyte_front_idle",
+        back: "omanyte_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "omastar",
     no: "139",
     name: "AMONISTAR",
     category: "Spirale",
@@ -1927,10 +2672,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon139Img",
     cry: "pokemon139Cry",
     area: ["KANTO_CAVE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "omastar_front_idle",
+        back: "omastar_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "kabuto",
     no: "140",
     name: "KABUTO",
     category: "Carapace",
@@ -1940,10 +2692,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon140Img",
     cry: "pokemon140Cry",
     area: ["KANTO_CAVE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "kabuto_front_idle",
+        back: "kabuto_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "kabutops",
     no: "141",
     name: "KABUTOPS",
     category: "Carapace",
@@ -1953,10 +2712,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon141Img",
     cry: "pokemon141Cry",
     area: ["KANTO_CAVE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "kabutops_front_idle",
+        back: "kabutops_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "aerodactyl",
     no: "142",
     name: "PTERA",
     category: "Fossile",
@@ -1966,10 +2732,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon142Img",
     cry: "pokemon142Cry",
     area: ["KANTO_CAVE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "aerodactyl_front_idle",
+        back: "aerodactyl_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "snorlax",
     no: "143",
     name: "RONFLEX",
     category: "Somnolence",
@@ -1979,10 +2752,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon143Img",
     cry: "pokemon143Cry",
     area: ["KANTO_ROUTE_12"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "snorlax_front_idle",
+        back: "snorlax_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "articuno",
     no: "144",
     name: "ARTIKODIN",
     category: "Glaciaire",
@@ -1992,10 +2772,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon144Img",
     cry: "pokemon144Cry",
     area: ["KANTO_ILES"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "articuno_front_idle",
+        back: "articuno_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "zapdos",
     no: "145",
     name: "ELECTHOR",
     category: "Électrique",
@@ -2005,7 +2792,14 @@ export const POKEDEX_DATABASE = [
     img: "pokemon145Img",
     cry: "pokemon145Cry",
     area: ["KANTO_CENTRALE"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "zapdos_front_idle",
+        back: "zapdos_back_idle",
+      },
+    },
   },
   {
     id: "moltres",
@@ -2042,7 +2836,7 @@ export const POKEDEX_DATABASE = [
     },
   },
   {
-    id: "",
+    id: "dragonair",
     no: "148",
     name: "DRACO",
     category: "Dragon",
@@ -2052,10 +2846,17 @@ export const POKEDEX_DATABASE = [
     img: "pokemon148Img",
     cry: "pokemon148Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "dragonair_front_idle",
+        back: "dragonair_back_idle",
+      },
+    },
   },
   {
-    id: "",
+    id: "dragonite",
     no: "149",
     name: "DRACOLOSSE",
     category: "Dragon",
@@ -2065,7 +2866,14 @@ export const POKEDEX_DATABASE = [
     img: "pokemon149Img",
     cry: "pokemon149Cry",
     area: ["KANTO_MER"],
-    print: "",
+    worldMap: [palletTown.worldMap, kantoRoute1.worldMap],
+    print: bulbasaurPrint,
+    animations: {
+      idle: {
+        front: "dragonite_front_idle",
+        back: "dragonite_back_idle",
+      },
+    },
   },
   {
     id: "mewtwo",
